@@ -131,6 +131,9 @@ The chart uses a placeholder start date to show relative days across five weeks;
 4) timely client feedback
 5) support request volume is sufficiently low that generative AI is not prohibitively expensive and scaling is not a huge architectural concern.
 
+## Responsibilities
+RACI MATRIX SCREENSHOT
+
 ## Acceptance Criteria
 
 1) Client has a functional forward deployed customer support agent.

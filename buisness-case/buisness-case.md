@@ -101,7 +101,7 @@ The project recovers its start-up cost during Year 1, approximately three months
 
 ### Do nothing
 
-- opportunity cost of >~£800k
+- Opportunity cost of >~£800k
 
 ## Selected Option
 
@@ -157,8 +157,12 @@ Mitigation technique: Create a signed project brief with scope.
 
 ## Conclusions and Recommendations
 
+To conclude, creating the AI powered chatbot for John Jones is the most preferred solution because it best combines a balance of cost and time effectiveness to help the business reduce staffing costs while also being able to support customers. The return on investestment is also a reason to now implement this chatbot for John Jones. From our perspective as a business, carrying out this project is especially beneficial because we would be developing a working relationship with a large company.
+
+We would recommend to John Jones to allow us to maintain the chatbot for an agreed fee to ensure that it continues to perform well and can even be improved as a further opportunity.
+
 ## Goals
 
-- reduce support costs by reducing human staff headcount
-- provide fast and low cost customer support service
-- meet compliance goals
+- Reduce support costs by reducing human staff headcount
+- Provide fast and low cost customer support service
+- Meet compliance goals
