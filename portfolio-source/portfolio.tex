@@ -1,0 +1,3073 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  a4paper,
+]{report}
+\usepackage{xcolor}
+\usepackage[margin=22mm]{geometry}
+\setcounter{secnumdepth}{5}
+\usepackage{unicode-math}
+\defaultfontfeatures{Scale=MatchLowercase}
+\defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\usepackage{lmodern}
+\usepackage{upquote}
+\usepackage{microtype}
+\UseMicrotypeSet[protrusion]{basicmath}
+\usepackage{parskip}
+\usepackage{fancyvrb}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+\newenvironment{Shaded}{}{}
+\newcommand{\NormalTok}[1]{#1}
+\usepackage{longtable,booktabs,array}
+\newcounter{none}
+\usepackage{calc}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{\sbox\pandoc@box{#1}\Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}\Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}\ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi\ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}\else\usebox{\pandoc@box}\fi}
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{pdflscape}
+\setcounter{tocdepth}{1}
+\usepackage{bookmark}
+\usepackage{xurl}
+\urlstyle{same}
+\hypersetup{
+  pdftitle={John Jones Chatbot Project Proposal: Project Management Portfolio},
+  pdfauthor={Jake Barwell, Ali Abbas and Labib Ali Miah},
+  colorlinks=true,
+  linkcolor={black},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\definecolor{CoverNavy}{HTML}{17324D}
+\definecolor{CoverGrey}{HTML}{526170}
+\vspace*{12mm}
+{\sffamily\color{CoverGrey}\large Management of Information Technology Projects\par}
+\vspace{10mm}
+{\color{CoverNavy}\rule{\textwidth}{1.5pt}\par}
+\vspace{26mm}
+{\sffamily\bfseries\color{CoverNavy}\fontsize{34}{40}\selectfont
+John Jones Chatbot\\[3mm]Project Proposal\par}
+\vspace{12mm}
+{\sffamily\color{CoverGrey}\fontsize{21}{27}\selectfont
+Project Management Portfolio\par}
+\vspace{20mm}
+{\sffamily\color{CoverGrey}\small PREPARED BY\par}
+\vspace{4mm}
+{\sffamily\bfseries\color{CoverNavy}\fontsize{22}{28}\selectfont JAL Consulting\par}
+\vspace{7mm}
+{\sffamily\fontsize{19}{27}\selectfont Jake Barwell\par Ali Abbas\par Labib Ali Miah\par}
+\vfill
+{\color{CoverNavy}\rule{\textwidth}{0.6pt}\par}
+\vspace{5mm}
+{\sffamily\color{CoverGrey}\normalsize Group 13\par}
+\vspace*{10mm}
+\end{titlepage}
+
+\tableofcontents
+\chapter{Project Initiation Document}\label{project-initiation-document}
+
+\section{Summary}\label{summary}
+
+The goal of the project is to create a chatbot that answers customer
+support queries at a lower cost than human employees. Jon Jones wants to
+reduce customer support operating costs.
+
+\subsection{Scope}\label{scope}
+
+\subsubsection{Goals}\label{goals}
+
+\begin{itemize}
+\tightlist
+\item
+  Budget of £15,000
+\item
+  demonstrably reduce customer support costs by 25\% over a quarter,
+  compared with an agreed baseline
+\item
+  reduce the duration of support sessions by providing accurate, faster
+  responses
+\item
+  agree which queries the chatbot will handle and when to refer users to
+  human support
+\item
+  deliver within the agreed budget, deadline and quality requirements
+\item
+  reduce staffing count from 50 to 10 (80\% reduction)
+\item
+  prefer cost and time over quality
+\end{itemize}
+
+\subsubsection{Out of Scope}\label{out-of-scope}
+
+\begin{itemize}
+\tightlist
+\item
+  replacing all human customer support
+\item
+  handling queries outside the agreed support topics
+\item
+  adding channels or system integrations beyond those agreed with the
+  client
+\end{itemize}
+
+\subsection{Client Questions}\label{client-questions}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\tightlist
+\item
+  What interaction formats do we want (text, audio, etc.)?
+\item
+  Does the £15,000 budget include operating costs?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If so, how should it be split?
+  \end{itemize}
+\item
+  What is the deadline for deploying the chatbot to production?
+\item
+  Which support queries and systems should it cover?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    What support content is available?
+  \end{itemize}
+\item
+  What are the current support costs and resolution times?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    How will we measure success (metrics)?
+  \end{itemize}
+\item
+  Who will approve the chatbot?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Who will maintain it after deployment?
+  \end{itemize}
+\item
+  What is the current volume of incoming client calls?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Do you have a list of FAQs?
+  \end{itemize}
+\item
+  What kind of outcomes are expected?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Have we missed any requirements?
+  \end{itemize}
+\item
+  Do you want to handle human fallback?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If so, do you have any strict criteria or process in mind for this?
+  \item
+    Do you have an organisational topology diagram we can use to
+    implement routing?
+  \end{itemize}
+\item
+  Do you have a dataset of past support interactions we can use to train
+  the model and evaluate the overall performance of the system?
+\item
+  Are you planning to host this on prem or outsource the hosting to
+  someone else?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Do you have any exisitng infrastructure or technology stack in
+    place?
+  \end{itemize}
+\end{enumerate}
+
+\subsection{Development}\label{development}
+
+\subsubsection{Team and staffing cost}\label{team-and-staffing-cost}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2615}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.4769}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1462}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1154}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Staff
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Days over 5 weeks
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Cost
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+9 --- Dev Web & Technical lead; builds the web chatbot and integrations
+& 25 & £3,846.15 \\
+14 --- Placement Student & Application developer; builds and tests
+features & 25 & £2,403.85 \\
+3 --- Business Analyst & Defines requirements, test questions and
+acceptance criteria & 2.5 & £432.69 \\
+2 --- TDA & Reviews the solution design, data access and security & 2.5
+& £480.77 \\
+\textbf{Core team total} & & \textbf{55} & \textbf{£7,163.46} \\
+8 --- SQL DBA (optional) & Supports database access if the chatbot uses
+SQL data & 2 & £269.23 \\
+\textbf{Total including optional DBA} & & \textbf{57} &
+\textbf{£7,432.69} \\
+\end{longtable}
+}
+
+\endgroup
+
+\subsubsection{Budget}\label{budget}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}lr@{}}
+\toprule\noalign{}
+Item & Amount \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Total project budget & £15,000.00 \\
+Core staffing & −£7,163.46 \\
+Optional SQL DBA: up to 2 days & −£269.23 \\
+\textbf{Remaining, including DBA allocation} & \textbf{£7,567.31} \\
+\end{longtable}
+}
+
+\endgroup
+
+The remaining budget covers hosting, model usage, other project costs
+and contingency. Staffing costs are derived from annual salaries, not
+employer charge-out rates.
+
+\subsubsection{Five-week schedule}\label{five-week-schedule}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.0857}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.9143}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Week
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deliverable
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Agree scope, approved sources, access rules and test questions \\
+2--3 & Build the chatbot and web interface \\
+4 & Evaluate answers and fix critical failures \\
+5 & Pilot with users and hand over \\
+\end{longtable}
+}
+
+\endgroup
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{gantt}
+\NormalTok{    title Five{-}week project schedule}
+\NormalTok{    dateFormat YYYY{-}MM{-}DD}
+\NormalTok{    axisFormat Day \%j}
+\NormalTok{    tickInterval 1week}
+
+\NormalTok{    section Week 1}
+\NormalTok{    Agree scope, sources, access rules and test questions :scope, 2026{-}01{-}01, 7d}
+\NormalTok{    section Weeks 2–3}
+\NormalTok{    Build chatbot and web interface                     :build, after scope, 14d}
+\NormalTok{    section Week 4}
+\NormalTok{    Evaluate answers and fix critical failures          :evaluate, after build, 7d}
+\NormalTok{    section Week 5}
+\NormalTok{    Pilot with users and hand over                      :handover, after evaluate, 7d}
+\end{Highlighting}
+\end{Shaded}
+
+The chart uses a placeholder start date to show relative days across
+five weeks; the actual start date is to be agreed with the client.
+
+\subsection{Risk}\label{risk}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\tightlist
+\item
+  the agent could provide the wrong answer to the users question.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    AB test the support agent with a small set of users to validate
+    answers
+  \end{itemize}
+\item
+  the agent cannot be held accountable for lawsuits or legal risk.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    insurance
+  \item
+    legal review and corporate compliance
+  \end{itemize}
+\item
+  users might find the support agent frustrating to use.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    human fallback is built into the system
+  \end{itemize}
+\item
+  if the support agent experiences a system outage then the company will
+  be unable to provide customer support.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    independent FAQs page
+  \item
+    redundant deployments/replica sets
+  \item
+    backups
+  \item
+    fallback human support staff able to handle urgent queries over
+    email
+  \item
+    SLA
+  \end{itemize}
+\item
+  the results might be of a lower quality compared to the previous human
+  call centre.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    evaluations and testing to identify any weaknesses
+  \item
+    using official company sources to generate answers
+  \end{itemize}
+\item
+  the project might exceed the allocated budget
+
+  \begin{itemize}
+  \tightlist
+  \item
+    actively monitor finances
+  \item
+    keep to a strcit scope and prevent large changes without additional
+    budget increases
+  \end{itemize}
+\item
+  the project might be delayed
+
+  \begin{itemize}
+  \tightlist
+  \item
+    implement a maximum time required to wait for PR reviews
+  \item
+    keep scope well defined
+  \item
+    analyze buisness goals in advance and avoid assumptions
+  \item
+    Project manager actively monitors progress via weekly checkins
+  \end{itemize}
+\end{enumerate}
+
+\subsection{Assumptions}\label{assumptions}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\tightlist
+\item
+  no severe staff ilness/unavailability
+\item
+  client provides sufficiently clear answers to questions
+\item
+  no large scale system outages with external providers (e.g.~github)
+\item
+  timely client feedback
+\item
+  support request volume is sufficiently low that generative AI is not
+  prohibitively expensive and scaling is not a huge architectural
+  concern.
+\end{enumerate}
+
+\subsection{Responsibilities}\label{responsibilities}
+
+RACI Matrix screenshot:
+
+\begin{landscape}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.34}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.08}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.09}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.11}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.11}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.09}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.08}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.1}}@{}}\toprule
+\textbf{Deliverable} & \textbf{Work Unit} & \textbf{Web Dev} & \textbf{Placement Student} & \textbf{Business Analyst} & \textbf{TDA} & \textbf{DBA} & \textbf{Client} \\
+\midrule\endhead\bottomrule\endlastfoot
+Client meeting and requirements document & 1.1.1 & C &  & R & C &  & A \\
+Project Initiation Document (PID) & 1.1.2 & C &  & A/R & C &  & C \\
+Business Case & 1.1.3 &  &  & R &  &  & A \\
+Cost Benefit Appraisal & 1.1.3.1 &  &  & A/R &  &  & C \\
+MoSCoW Analysis document & 1.1.2.1 & C &  & R & C &  & A \\
+Risk Management Plan & 1.1.2.2 & C &  & A/R & C &  & C \\
+Low-fidelity wireframes & 1.2.1  & C &  &  & A/R &  & C \\
+High-fidelity wireframes & 1.2.2 & C &  &  & A/R &  & C \\
+Force Field Analysis & 1.1.2.3 &  &  & A/R &  &  & I \\
+COCOMO estimation document & 1.1.2.4 & C &  & A/R & C &  & I \\
+Testing plan & 1.5.1 & C & I & R & A & C &  \\
+Acceptance criteria & 1.5.1 & C &  & R & C &  & A \\
+Chatbot user interface & 1.3.1 & A/R & I &  & C &  & I \\
+API connections and integrations & 1.3.2 & R & I &  & A & C &  \\
+Approved FAQ knowledge base & 1.2.3 &  &  & R & C &  & A \\
+AI chatbot configuration and response system & 1.3.3 & R & I &  & A &  &  \\
+Chat message entry and display functionality & 1.3.1.1 & A & R &  &  &  &  \\
+Human escalation feature & 1.3.3.1 & R &  & C & A &  & C \\
+AI voice-call agent and telephone integration & 1.3.3.2 & R &  &  & A &  & C \\
+Customer enquiry category routing & 1.3.3.3 & R &  & C & A &  & C \\
+Pre-recorded instructional video integration & 3.1.2 & A & R &  &  &  & C \\
+Integrated text, voice and escalation system & 1.4.1 & R &  &  & A &  &  \\
+Security and data protection controls & 1.4.1.1 & R &  & C & A & C &  \\
+Usage and cost monitoring functionality & 1.4.1.2 & R &  &  & A & C &  \\
+Functional and integration testing results & 1.5.2 & R &  &  & A &  &  \\
+User acceptance testing and sign-off & 1.5.3 & C &  & C & I &  & A/R \\
+Critical defect fixes & 1.5.3 & R &  &  & A &  & I \\
+Deployed chatbot system using an OCI container & 1.6.1 & R &  &  & A & C & I \\
+Client handover and supporting documentation & 1.6.2 & C &  & R & C &  & A \\
+\end{longtable}\endgroup
+\end{landscape}
+
+
+\subsection{Acceptance Criteria}\label{acceptance-criteria}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\tightlist
+\item
+  Client has a functional forward deployed customer support agent.
+\item
+  The agent can answer all incoming querues either automatically or by
+  escalating to support workers for more complex queries.
+\item
+  We can measure an improved cost-per-query metric, and demonstrate that
+  the agent is cheaper to operate overall compared to the previous call
+  centre.
+\item
+  The client has successfully transitioned to the new automated agent in
+  production
+\end{enumerate}
+
+\chapter{Business Case}\label{business-case}
+
+The purpose of this document is to outline the buisness case for
+developing and deploying a customer facing support chatbot at scale.
+This document will include evaluating the available solutions, estimate
+their costs and benefits, identify associated risks, and recommend an
+appropriate approach to achieving the organisation's objectives.
+
+The purpose of this project is to reduce operating costs and streamline
+the support experience for end users by providing faster assistance. We
+have 50 human support staff which costs us upwards of £1.15 million per
+annum. If we can reduce the amount of staff to 10 (80\% reduction), we
+can lower this figure to £185k per annum, not including overhead costs
+such as office space, equipment and other expenses.
+
+\section{Management Summary}\label{management-summary}
+
+The current support process relies heavily on manual human support via a
+dedicated support team, even for the most common routine inquiries. This
+can result in long wait periods for common questions, limits the
+availability of support outside of working hours and prevents us from
+solving more complex customer inquiries.
+
+Through this project, we have an opportunity to reduce overhead costs by
+delegating the simpler routine support inquries to a lower cost AI
+support team. This will improve the operating efficiency of the support
+team and reduce the amount of human staff required.
+
+Alternative options: - Outsource customer support to a 3rd party call
+centre - Asyncronous Visual/Interactive demos - Direct customers to an
+FAQ page - Do nothing
+
+Selected option: An AI powered chatbot because it provides higher
+quality responses, has a lower operating margin and allows inhouse
+support system rather than outsourcing to another company, improving our
+resilience and reducing external dependencies.
+
+By completing this project, we can build a working client relationship
+with Johnathon Jones, who operates a multi-million dollar enterprise.
+
+\section{Description of the Problem and
+Opportunity}\label{description-of-the-problem-and-opportunity}
+
+Jon Jones currently employs 50 customer support staff, resulting in
+significant ongoing staffing expenditure. The client aims to reduce this
+workforce to 10 employees to lower operating costs while maintaining an
+effective customer support service.
+
+Many routine customer enquiries are suitable for automation, creating an
+opportunity to reduce the demand for human support. An AI-powered
+chatbot could provide faster responses to common enquiries, while
+directing more complex issues to the remaining support employees.
+
+\section{Cost Benefit Appraisal}\label{cost-benefit-appraisal}
+
+The appraisal covers a five-year period and compares the cost of
+building and operating the chatbot with the savings from reducing the
+50-person support team. The full model is in
+\texttt{Cost\ Benefit\ Appraisal.xlsx}; the figures below are taken from
+that model.
+
+\subsection{Costs}\label{costs}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Item
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Start-up
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Year 1
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Years 2--5 (per year)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Initial development & £15,000.00 & --- & --- \\
+Server hosting & £75.92 & £1,886.04 & £1,886.04 \\
+IT administrator & --- & £29,205.00 & £29,205.00 \\
+AI inference (GPT tokens) & --- & £74.41 & £74.41 \\
+Monitoring (Grafana Cloud Pro) & --- & £335.99 & £335.99 \\
+Training and change management & £5,000.00 & £1,000.00 & £1,000.00 \\
+Contingency (15\% of non-staff operating costs) & £761.39 & £494.47 &
+£494.47 \\
+\textbf{Total} & \textbf{£20,837.31} & \textbf{£32,995.90} &
+\textbf{£32,995.90} \\
+\end{longtable}
+}
+
+\endgroup
+
+The five-year cost is \textbf{£185,740.90}. The IT administrator
+accounts for around 88\% of annual running costs, while hosting,
+inference and monitoring together cost less than £2,300 per year.
+Inference is based on 250 queries per day at 10,000 tokens per query,
+which works out at approximately £0.0008 per query.
+
+\subsection{Benefits}\label{benefits}
+
+Savings are measured against the current 50-person team at £12.71 per
+hour, 8 hours per day, 5 days per week and 52 weeks per year
+(approximately £26,437 per employee per year). The headcount reduction
+is phased over the appraisal period:
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Year & Support staff remaining & Annual saving \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Year 1 & 45 & £132,184 \\
+Year 2 & 30 & £528,736 \\
+Year 3 & 15 & £925,288 \\
+Year 4 & 10 & £1,057,472 \\
+Year 5 & 10 & £1,057,472 \\
+\textbf{Total} & & \textbf{£3,701,152} \\
+\end{longtable}
+}
+
+\endgroup
+
+\subsection{Return on investment}\label{return-on-investment}
+
+\begin{landscape}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1111}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Start-up
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Year 1
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Year 2
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Year 3
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Year 4
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Year 5
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Net benefit & −£20,837 & £99,188 & £495,740 & £892,292 & £1,024,476 &
+£1,024,476 \\
+Cumulative & −£20,837 & £78,351 & £574,091 & £1,466,383 & £2,490,859 &
+£3,515,335 \\
+\end{longtable}
+}
+
+\endgroup
+
+\end{landscape}
+
+The project recovers its start-up cost during Year 1, approximately
+three months after go-live if savings accrue evenly. Over five years the
+net benefit is \textbf{£3.52 million}, a return on investment of
+approximately \textbf{1,893\%} against total costs of £185,741.
+
+\subsection{Assumptions and
+sensitivity}\label{assumptions-and-sensitivity}
+
+\begin{itemize}
+\tightlist
+\item
+  The case depends on the planned headcount reductions being achieved.
+  If displaced staff are redeployed rather than removed, the savings are
+  not realised.
+\item
+  Redundancy, severance and recruitment costs are not included in the
+  model. These would reduce the net benefit; office, equipment and other
+  overhead savings are also excluded, which offsets this to some extent.
+\item
+  The IT administrator is the largest recurring cost. If the role is
+  absorbed by existing staff, annual operating costs fall from around
+  £33,000 to around £3,800.
+\item
+  AI inference cost is highly insensitive to volume at the modelled
+  scale; even a tenfold increase in usage would add less than £700 per
+  year.
+\item
+  Revenue from improved retention or upselling is not included, so the
+  benefit case is limited to direct cost savings.
+\end{itemize}
+
+\section{Alternative Options}\label{alternative-options}
+
+\subsection{Outsource customer support to a 3rd party call
+centre}\label{outsource-customer-support-to-a-3rd-party-call-centre}
+
+\begin{itemize}
+\tightlist
+\item
+  Outsourcing may introduce challenges involving service quality
+\item
+  Data protection
+\item
+  Higher operational costs compared to inhouse soloution.
+\item
+  Call centres might be unavailable during buisness hours (timezone
+  differences)
+\item
+  customer support experience is more generic and less tailored to our
+  company
+\end{itemize}
+
+\section{Asyncronous Visual/Interactive
+demos}\label{asyncronous-visualinteractive-demos}
+
+\begin{itemize}
+\tightlist
+\item
+  Costly to produce
+\item
+  Need to be reproduced if a product has a design change
+\item
+  Not accessible to impared customers
+\item
+  More suitable for product tutorials rather than general customer
+  support
+\end{itemize}
+
+\subsection{Direct customers to an FAQ
+page}\label{direct-customers-to-an-faq-page}
+
+\begin{itemize}
+\tightlist
+\item
+  Too generic to accomodate the unique experience of each customer
+\item
+  No way to upsell clients on additional support
+\end{itemize}
+
+\subsection{Do nothing}\label{do-nothing}
+
+\begin{itemize}
+\tightlist
+\item
+  Opportunity cost of \textgreater\textasciitilde£800k
+\end{itemize}
+
+\section{Selected Option}\label{selected-option}
+
+Our client has decided to create an AI powered chatbot because it
+provides higher quality responses, has a lower operating margin and
+allows us to maintain an inhouse support system rather than outsourcing
+to another company, improving our resilience and reducing external
+dependencies.
+
+\section{Force Field}\label{force-field}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={diagram}]{force-field.pdf}}
+\caption{Force field analysis}
+\end{figure}
+
+We can mitigate the impact of development costs by allocationg a portion
+of the budget as a reserve for any unexpected costs.
+
+In order to address any privacy concerns we can audit the software for
+regulatory compliace with GDPR, DPA, and ensure we do not log any
+unnecessary information.
+
+Low situation specific support and lack of human interaction are low
+impact forces during the inial project scope as we are retaining 10
+fallback support staff to handle this specific situation.
+
+\section{Impacts and Risks}\label{impacts-and-risks}
+
+Once the project has been completed, the impacts will be:
+
+\begin{itemize}
+\tightlist
+\item
+  Working environment The working environment will change significantly
+  as the number of staff will be reduced, so the remaining staff will
+  work closer together and the culture inside may start to feel as a
+  family.
+\item
+  Financially From a financial aspect, there will be a significant
+  amount of money saved, which means that John Jones can use that money
+  in other areas to improve the business. One way could be to raise the
+  salary's of the remaining staff to give them more responsibility, make
+  them work harder and have more disposable income for them to enjoy.
+\item
+  Quality The quality of the customer service delivered will change in
+  the positive. This is because any common, simple questions can be
+  answered quickly and with a very trained answer. If there are any
+  other more complicated questions they can be answered by the few
+  experts that still remain, meaning again they will get quality
+  answers.
+\item
+  Efficiency The efficiency of the answers delivered once the project is
+  complete will improve because the chatbot will have the answers ready
+  because of all the training that it has been through and can help a
+  customer understand in the optimal way. Whereas if it was a random
+  staff member from the original 50, they will be more versed in certain
+  areas than others, so may not necessarily answer all the questions
+  well.
+\item
+  Customer satisfaction The customer satisfaction will definitely be
+  impacted because there will be some people that just want to get
+  straight to the point, meaning they will be more satisfied that the
+  chatbot can quickly answer their questions. However, there will be
+  people that want to feel heard when they have a problem and will
+  appreciate speaking with a human. This is not an issue as John Jones
+  is not as concerned about this part.
+\item
+  Workload on remaining staff The workload on the remaining staff will
+  be impacted. It will decrease because the chatbot can be used as a
+  filter to only pass on the few complex questions, meaning that the
+  staff won't have to deal with passing over questions to certain
+  departments and they can just focus on answering the few questions
+  that go to them.
+\end{itemize}
+
+Here are the likely and more important risks with ways to mitigate them:
+
+\begin{itemize}
+\tightlist
+\item
+  Risk of poor software visibility and observability. Mitigation
+  technique: Create grafana dashboards and utilise them during
+  development.
+\item
+  Risk of customer requirments changing as the project developes (hidden
+  requirements or incorrect assumptions). Mitigation technique: Create a
+  signed project brief with scope.
+\item
+  Risk of not meeting customer requirements. Mitigation technique:
+  Ensure client is involved in many stages of development.
+\item
+  Risk of potential security concerns. Mitigation technique: Ensure we
+  use up to date libraries for security critical code paths and consider
+  security during design.
+\item
+  Risk of misunderstanding customer requirements Mitigation technique:
+  Create a signed project brief with scope.
+\end{itemize}
+
+\section{Conclusions and
+Recommendations}\label{conclusions-and-recommendations}
+
+To conclude, creating the AI powered chatbot for John Jones is the most
+preferred solution because it best combines a balance of cost and time
+effectiveness to help the business reduce staffing costs while also
+being able to support customers. The return on investestment is also a
+reason to now implement this chatbot for John Jones. From our
+perspective as a business, carrying out this project is especially
+beneficial because we would be developing a working relationship with a
+large company.
+
+We would recommend to John Jones to allow us to maintain the chatbot for
+an agreed fee to ensure that it continues to perform well and can even
+be improved as a further opportunity.
+
+\section{Goals}\label{goals-1}
+
+\begin{itemize}
+\tightlist
+\item
+  Reduce support costs by reducing human staff headcount
+\item
+  Provide fast and low cost customer support service
+\item
+  Meet compliance goals
+\end{itemize}
+
+\begin{landscape}
+\section{Detailed Investment Appraisal}
+\subsection{Costs}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.25}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}@{}}\toprule
+\textbf{Item} & \textbf{Start-up} & \textbf{Year 1} & \textbf{Year 2} & \textbf{Year 3} & \textbf{Year 4} & \textbf{Year 5} & \textbf{Total} \\
+\midrule\endhead\bottomrule\endlastfoot
+Initial Development Cost & 15,000.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 15,000.00 \\
+Server Hosting & 75.92 & 1,886.04 & 1,886.04 & 1,886.04 & 1,886.04 & 1,886.04 & 9,430.20 \\
+IT Administrator & 0.00 & 29,205.00 & 29,205.00 & 29,205.00 & 29,205.00 & 29,205.00 & 146,025.00 \\
+GPT-6-tokens & 0.00 & 74.41 & 74.41 & 74.41 & 74.41 & 74.41 & 372.03 \\
+Grafana Cloud Pro & 0.00 & 335.99 & 335.99 & 335.99 & 335.99 & 335.99 & 1,679.96 \\
+Training \& Change Management & 5,000.00 & 1,000.00 & 1,000.00 & 1,000.00 & 1,000.00 & 1,000.00 & 10,000.00 \\
+Contingency (15\% non-staff ops) & 761.39 & 494.47 & 494.47 & 494.47 & 494.47 & 494.47 & 3,233.72 \\
+Total & 20,837.31 & 32,995.90 & 32,995.90 & 32,995.90 & 32,995.90 & 32,995.90 & 185,740.90 \\
+Cummulative Total & 20,837.31 & 53,833.21 & 86,829.11 & 119,825.02 & 152,820.92 & 185,816.82 &  \\
+\end{longtable}\endgroup
+\subsection{Benefits}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.25}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}@{}}\toprule
+\textbf{Item} & \textbf{Start-up} & \textbf{Year 1} & \textbf{Year 2} & \textbf{Year 3} & \textbf{Year 4} & \textbf{Year 5} & \textbf{Total} \\
+\midrule\endhead\bottomrule\endlastfoot
+Revenue & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Savings & 0.00 & 132,184.00 & 528,736.00 & 925,288.00 & 1,057,472.00 & 1,057,472.00 & 3,701,152.00 \\
+Other & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 & 0.00 \\
+Total & 0.00 & 132,184.00 & 528,736.00 & 925,288.00 & 1,057,472.00 & 1,057,472.00 & 3,701,152.00 \\
+Cumulative Total & 0.00 & 132,184.00 & 660,920.00 & 1,586,208.00 & 2,643,680.00 & 3,701,152.00 &  \\
+\end{longtable}\endgroup
+\subsection{Return on investment}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.25}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.107142857}}@{}}\toprule
+\textbf{Item} & \textbf{Start-up} & \textbf{Year 1} & \textbf{Year 2} & \textbf{Year 3} & \textbf{Year 4} & \textbf{Year 5} & \textbf{Total} \\
+\midrule\endhead\bottomrule\endlastfoot
+Yearly & -20,837.31 & 99,188.10 & 495,740.10 & 892,292.10 & 1,024,476.10 & 1,024,476.10 & 3,515,335.18 \\
+Cumulative & -20,837.31 & 78,350.79 & 574,090.89 & 1,466,382.98 & 2,490,859.08 & 3,515,335.18 &  \\
+\end{longtable}\endgroup
+\end{landscape}
+\subsection{Appraisal notes and source links}
+\textbf{Server Hosting:} \url{https://www.hetzner.com/dedicated-rootserver/ex63/configurator/}
+
+\textbf{IT Administrator:} \url{https://uk.indeed.com/career/it-administrator/salaries}
+
+\textbf{GPT-6-tokens:} \url{https://www.hej.chat/articles/what-it-actually-costs-to-run-ai-in-production}
+
+\textbf{Grafana Cloud Pro:} \url{https://grafana.com/pricing/}
+
+\textbf{Training \& Change Management:} Assumption: £5,000 initial rollout/training, then £1,000/year refresher/process overhead.
+
+\textbf{Contingency (15\% non-staff ops):} 15\% contingency on hosting, AI API, monitoring and training/change-management costs.
+
+\textbf{Savings:} Savings vs 50 person support team baseline costs
+
+
+\chapter{MoSCoW Analysis}\label{moscow-analysis}
+
+\section{Must}\label{must}
+
+\begin{itemize}
+\tightlist
+\item
+  Text-based chatbot
+\item
+  AI voice call agent
+\item
+  AI responses about the agreed support topics
+\item
+  Human escalation for complex enquiries
+\item
+  Security and data protection
+\item
+  Answers must be quality tested against an agreed acceptance criteria
+\item
+  Measure chatbot usage and cost per enquiry
+\item
+  Have the business branding
+\item
+  Application feels responsive
+\item
+  Be deployed as an OCI container
+\item
+  Detect invalid responses and delegate to human
+\end{itemize}
+
+\section{Should}\label{should}
+
+\begin{itemize}
+\tightlist
+\item
+  Independent FAQ fallback
+\item
+  Send pre-recorded instruction videos in chat when necessary
+\item
+  Operational monitoring dashboard and alerts
+\item
+  Customer feedback on responses
+\item
+  Structured escalation details for support staff
+\end{itemize}
+
+\section{Could}\label{could}
+
+\begin{itemize}
+\tightlist
+\item
+  Suggested questions and quick reply buttons
+\item
+  Multilingual support
+\item
+  Additional usage analytics
+\item
+  Provide data export for AI training
+\end{itemize}
+
+\section{Won't have}\label{wont-have}
+
+\begin{itemize}
+\tightlist
+\item
+  Complete replacement of human support
+\item
+  Support for topics outside agreed scope
+\item
+  AI-generated video responses and live video support
+\item
+  Email or SMS integration
+\item
+  Support user account management
+\item
+  Legacy browser support
+\end{itemize}
+
+\chapter{Project Planning}\label{project-planning}
+
+\section{All tasks}\label{all-tasks}
+
+\begin{itemize}
+\tightlist
+\item
+  Have a client meeting, create requirements
+\item
+  Create the PID
+\item
+  Create the Business Case
+\item
+  Create a Cost Benefit Appraisal
+\item
+  Create a MoSCoW Analysis document
+\item
+  Create a Risk management document
+\item
+  Create a low fidelity wire frame
+\item
+  Create a high fidelity wire frame
+\item
+  Create the Force field analysis
+\item
+  Create the COCOMO
+\item
+  Create a testing document
+\item
+  Create the UI
+\item
+  Create API links
+\item
+  Train the AI chatbot with FAQ's
+\item
+  Create a human escalation feature
+\item
+  Create AI assistant and embedded AI messages
+\item
+  Create chat message entry
+\item
+\item
+\end{itemize}
+
+\section{Table}\label{table}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0568}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2273}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.6477}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0682}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+No.
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Predecessor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Activity
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Days
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & --- & Client meeting and gather requirements & 0.5 \\
+2 & 1 & Create PID & 1 \\
+3 & 1 & Create Business Case & 2 \\
+4 & 3 & Create Cost Benefit Appraisal & 1 \\
+5 & 1 & Create MoSCoW Analysis & 0.5 \\
+6 & 2, 5 & Create Risk Management Plan & 0.5 \\
+7 & 5 & Create low-fidelity wireframes & 1 \\
+8 & 7 & Create high-fidelity wireframes & 2 \\
+9 & 3 & Create Force Field Analysis & 0.5 \\
+10 & 5 & Create COCOMO estimate & 0.5 \\
+11 & 5 & Create testing plan and acceptance tests & 2 \\
+12 & 8 & Develop chatbot UI & 2 \\
+13 & 5 & Develop API integrations & 1 \\
+14 & 5 & Prepare FAQs and approved knowledge sources & 2 \\
+15 & 13, 14 & Integrate and configure AI chatbot & 2 \\
+16 & 12, 15 & Create chat message entry and display & 0.5 \\
+17 & 15 & Develop human escalation feature & 1 \\
+18 & 15 & Develop AI voice call pipeline & 2 \\
+19 & 15 & Implement support category routing & 1 \\
+20 & 16, 19 & Integrate pre-recorded support videos & 1 \\
+21 & 16, 17, 18, 19, 20 & Integrate text, voice and escalation features
+& 1 \\
+22 & 21 & Implement security and data protection controls & 1 \\
+23 & 21 & Implement usage and cost monitoring & 1 \\
+24 & 11, 22, 23 & Conduct functional and integration testing & 2 \\
+25 & 24 & Conduct user acceptance testing and fix critical issues & 2 \\
+26 & 25 & Deploy chatbot as OCI container & 1 \\
+27 & 26 & Client demonstration, documentation and handover & 1 \\
+\end{longtable}
+}
+
+\endgroup
+
+\section{Gantt Chart}\label{gantt-chart}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Project Gantt chart}]{project-gantt.pdf}}
+\caption{Project Gantt chart}
+\end{figure}
+
+
+\subsection{Resource assignments}\label{resource-assignments}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2109}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.7891}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Owner
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Work packages
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Business Analyst} & 1.1.1, 1.1.2, 1.1.3, 1.1.3.1, 1.1.2.1,
+1.1.2.2, 1.1.2.3, 1.1.2.4, 1.5.1, 1.2.3, 1.6.2, schedule contingency
+buffer \\
+\textbf{TDA} & 1.2.1, 1.2.2 \\
+\textbf{Web Developer} & 1.3.1, 1.3.2, 1.3.3, 1.3.3.1, 1.3.3.2, 1.3.3.3,
+1.4.1, 1.4.1.1, 1.4.1.2, 1.5.2, 1.6.1 \\
+\textbf{Placement Student} & 1.3.1.1, 1.3.1.2 \\
+\textbf{Client / Business Analyst} & 1.5.3 \\
+\end{longtable}
+}
+
+\endgroup
+
+\section{Product Descriptions}\label{product-descriptions}
+\textbf{Format:}
+\begin{itemize}
+\item Purpose: Why is the product required?
+\item Composition: What makes up the product?
+\item Derivation: Which, if any, previous products is it based upon? Where will information needed to develop it come from?
+\item Quality/completion criteria
+\end{itemize}
+
+\subsection{1. Project Initiation Document
+(PID)}\label{project-initiation-document-pid}
+
+\textbf{Purpose:} To define the project's objectives, scope, budget,
+timescale and responsibilities so that everyone understands what needs
+to be delivered.
+
+\textbf{Composition:} Project objectives, scope, stakeholders,
+resources, budget, schedule, risks and acceptance criteria.
+
+\textbf{Derivation:} Based on the client meeting, project requirements
+and information provided in the case study.
+
+\textbf{Quality/Completion Criteria:} The PID clearly defines the
+project and its constraints, with the relevant information reviewed and
+agreed by the project team and client.
+
+\subsection{2. Business Case and Cost Benefit
+Appraisal}\label{business-case-and-cost-benefit-appraisal}
+
+\textbf{Purpose:} To justify why the project should go ahead and
+determine whether the expected financial benefits outweigh the costs.
+
+\textbf{Composition:} Business objectives, alternative solutions,
+estimated costs, expected benefits, financial calculations and
+identified risks.
+
+\textbf{Derivation:} Based on the client's cost-reduction objectives,
+staffing estimates, project costs and available business information.
+
+\textbf{Quality/Completion Criteria:} The calculations are accurate,
+assumptions are clearly identified, and the document demonstrates
+whether the proposed solution is financially worthwhile.
+
+\subsection{3. MoSCoW Analysis}\label{moscow-analysis-1}
+
+\textbf{Purpose:} To prioritise the project requirements so that the
+most important functionality is delivered within the available time and
+budget.
+
+\textbf{Composition:} Requirements separated into Must Have, Should
+Have, Could Have and Won't Have categories.
+
+\textbf{Derivation:} Based on the client requirements, PID and agreed
+project scope.
+
+\textbf{Quality/Completion Criteria:} All identified requirements have
+been considered, priorities are justified, and the Must Have
+requirements reflect the minimum acceptable solution.
+
+\subsection{4. Risk Management Plan}\label{risk-management-plan}
+
+\textbf{Purpose:} To identify potential problems that could affect the
+project and establish how they will be managed.
+
+\textbf{Composition:} Risk descriptions, likelihood, impact, mitigation
+strategies, responsibilities and contingency actions.
+
+\textbf{Derivation:} Based on the project requirements, technical
+complexity, schedule, budget and risks identified during planning.
+
+\textbf{Quality/Completion Criteria:} The main project risks have been
+identified and assessed, with realistic actions in place to reduce their
+likelihood or impact.
+
+\subsection{5. Force Field Analysis}\label{force-field-analysis}
+
+\textbf{Purpose:} To identify the factors supporting and resisting the
+introduction of the AI customer-support system.
+
+\textbf{Composition:} Driving forces, restraining forces, their relative
+strengths and possible actions to manage resistance.
+
+\textbf{Derivation:} Based on the Business Case, client objectives and
+expected organisational changes, including the proposed reduction in
+support staff.
+
+\textbf{Quality/Completion Criteria:} The analysis identifies relevant
+forces on both sides and explains how the project could strengthen
+supporting factors and reduce resistance.
+
+\subsection{6. COCOMO Estimate}\label{cocomo-estimate}
+
+\textbf{Purpose:} To estimate the effort and development costs involved
+in creating the system.
+
+\textbf{Composition:} Estimated software size, model assumptions, effort
+calculations, development time and estimated staffing costs.
+
+\textbf{Derivation:} Based on the proposed system functionality,
+technical requirements and assumptions about the development work.
+
+\textbf{Quality/Completion Criteria:} The calculations use an
+appropriate COCOMO model, assumptions are explained, and the results can
+be used to support project planning.
+
+\subsection{7. Low-Fidelity
+Wireframes}\label{low-fidelity-wireframes}
+
+\textbf{Purpose:} To provide an early visual representation of the
+chatbot interface before detailed design and development begin.
+
+\textbf{Composition:} Basic layouts showing the chat interface, message
+entry, navigation, buttons and main user interactions.
+
+\textbf{Derivation:} Based on the MoSCoW analysis, client requirements
+and intended customer interactions.
+
+\textbf{Quality/Completion Criteria:} The wireframes demonstrate the
+main functionality and allow the layout and user experience to be
+reviewed before further development.
+
+\subsection{8. High-Fidelity
+Wireframes}\label{high-fidelity-wireframes}
+
+\textbf{Purpose:} To show a more realistic version of the final chatbot
+interface, including its appearance and how customers will interact with
+it.
+
+\textbf{Composition:} Detailed interface designs, business branding,
+colours, typography, chat messages, buttons and instructional video
+presentation.
+
+\textbf{Derivation:} Based on the approved low-fidelity wireframes,
+client branding and feedback received during design.
+
+\textbf{Quality/Completion Criteria:} The designs clearly demonstrate
+the intended final interface, follow the agreed requirements and are
+suitable for development.
+
+\subsection{9. Text Chatbot Interface}\label{text-chatbot-interface}
+
+\textbf{Purpose:} To allow customers to ask questions and receive
+AI-generated support through a website.
+
+\textbf{Composition:} Chat window, message input, send button, message
+display, loading indicators, business branding and responsive layout.
+
+\textbf{Derivation:} Based on the high-fidelity wireframes, MoSCoW
+analysis and agreed customer support requirements.
+
+\textbf{Quality/Completion Criteria:} Customers can send messages and
+receive readable responses, the interface works on the agreed devices
+and browsers, and the design matches the approved requirements.
+
+\subsection{10. AI Response System and Knowledge
+Base}\label{ai-response-system-and-knowledge-base}
+
+\textbf{Purpose:} To provide automated answers to customer enquiries
+using approved information about the company's products and support
+procedures.
+
+\textbf{Composition:} AI model integration, approved FAQs, knowledge
+sources, response instructions and support category handling.
+
+\textbf{Derivation:} Based on existing company FAQs, product
+documentation, support information and the agreed enquiry topics.
+
+\textbf{Quality/Completion Criteria:} The system provides relevant
+answers to supported questions, uses approved information and handles
+questions it cannot confidently answer through the agreed escalation
+process.
+
+\subsection{11. AI Voice Call Agent}\label{ai-voice-call-agent}
+
+\textbf{Purpose:} To allow customers to telephone the company and speak
+directly with an AI agent instead of relying entirely on human support
+employees.
+
+\textbf{Composition:} Telephone service integration, speech recognition,
+AI response generation, text-to-speech functionality and call
+escalation.
+
+\textbf{Derivation:} Based on the agreed voice-support requirements, AI
+knowledge base and the chosen telephone integration service.
+
+\textbf{Quality/Completion Criteria:} The agent can receive calls
+through the agreed telephone route, understand spoken enquiries, provide
+understandable spoken responses and escalate unresolved calls
+appropriately.
+
+\subsection{12. Human Escalation
+System}\label{human-escalation-system}
+
+\textbf{Purpose:} To ensure customers can receive assistance from a
+human employee when the AI cannot resolve their enquiry.
+
+\textbf{Composition:} Escalation triggers, referral process, relevant
+conversation details and a method of directing customers to human
+support.
+
+\textbf{Derivation:} Based on the client's existing support procedures,
+agreed escalation rules and the limitations of the AI system.
+
+\textbf{Quality/Completion Criteria:} Complex or unresolved enquiries
+can be referred to human support, with the relevant information passed
+on where appropriate and in line with data protection requirements.
+
+\subsection{13. Instructional Video
+Support}\label{instructional-video-support}
+
+\textbf{Purpose:} To help customers resolve specific problems by
+providing relevant pre-recorded instructional videos through the
+chatbot.
+
+\textbf{Composition:} Existing instructional videos, video links or
+embedded playback, and functionality for selecting and sharing relevant
+videos.
+
+\textbf{Derivation:} Based on the company's existing support videos,
+FAQs and agreed customer support topics.
+
+\textbf{Quality/Completion Criteria:} The chatbot can identify when a
+relevant video is available, share the correct video and allow customers
+to access it successfully.
+
+\subsection{14. API Integrations and Support Category
+Routing}\label{api-integrations-and-support-category-routing}
+
+\textbf{Purpose:} To connect the different parts of the system and
+ensure customer enquiries are handled by the appropriate functionality.
+
+\textbf{Composition:} API connections, communication between the
+interface and AI services, category identification and routing logic.
+
+\textbf{Derivation:} Based on the technical design, selected services,
+approved support categories and project requirements.
+
+\textbf{Quality/Completion Criteria:} The required services communicate
+successfully, enquiries are routed correctly, and integration errors are
+handled appropriately.
+
+\subsection{15. Security and Data
+Protection}\label{security-and-data-protection}
+
+\textbf{Purpose:} To protect customer information and reduce security
+and privacy risks when using the AI customer-support system.
+
+\textbf{Composition:} Secure communications, access controls, data
+handling rules, appropriate storage arrangements and protection of
+sensitive information.
+
+\textbf{Derivation:} Based on the project's security requirements, the
+types of customer information being processed and applicable data
+protection obligations.
+
+\textbf{Quality/Completion Criteria:} The agreed security controls have
+been implemented and tested, customer information is handled
+appropriately, and identified critical security issues are resolved
+before deployment.
+
+\subsection{16. Usage and Cost
+Monitoring}\label{usage-and-cost-monitoring}
+
+\textbf{Purpose:} To measure how the AI customer-support system is being
+used and evaluate whether it is helping reduce support costs.
+
+\textbf{Composition:} Enquiry counts, usage records, estimated cost per
+enquiry and relevant operational information.
+
+\textbf{Derivation:} Based on the project's financial objectives,
+Business Case and available usage information from the AI and telephone
+services.
+
+\textbf{Quality/Completion Criteria:} The system can record the agreed
+usage measures and produce information that can be used to compare
+support costs against the established baseline.
+
+\subsection{17. Testing Plan and Test
+Results}\label{testing-plan-and-test-results}
+
+\textbf{Purpose:} To confirm that the system works correctly, meets the
+agreed requirements and is suitable for deployment.
+
+\textbf{Composition:} Test cases, expected results, actual results,
+identified defects, functional testing, integration testing and user
+acceptance testing.
+
+\textbf{Derivation:} Based on the MoSCoW requirements, product
+descriptions, acceptance criteria and implemented system functionality.
+
+\textbf{Quality/Completion Criteria:} The agreed tests have been
+completed, results have been recorded, critical defects have been
+resolved and the system meets the agreed acceptance criteria.
+
+\subsection{18. Deployed AI Customer Support
+System}\label{deployed-ai-customer-support-system}
+
+\textbf{Purpose:} To deliver a working AI customer-support solution that
+can be used by the company to handle customer enquiries.
+
+\textbf{Composition:} Integrated chatbot interface, AI response system,
+voice agent, escalation functionality, supporting services and
+OCI-compatible container deployment.
+
+\textbf{Derivation:} Based on the completed and tested system
+components, technical design and agreed deployment requirements.
+
+\textbf{Quality/Completion Criteria:} The system is successfully
+deployed in the agreed environment, the required features operate
+correctly, and the client can access and use the solution.
+
+\subsection{19. Documentation and Client
+Handover}\label{documentation-and-client-handover}
+
+\textbf{Purpose:} To provide the client with the information needed to
+operate, maintain and manage the AI customer-support system after
+delivery.
+
+\textbf{Composition:} User guidance, technical documentation, deployment
+information, support procedures, known limitations and handover records.
+
+\textbf{Derivation:} Based on the completed system, testing results,
+deployment configuration and agreed operational procedures.
+
+\textbf{Quality/Completion Criteria:} The documentation is complete and
+understandable, the client has received the necessary information, and
+the agreed handover and acceptance activities have been completed.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Work Packages}\label{work-packages}
+
+\begin{landscape}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0677}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.3835}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1353}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0752}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2030}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1353}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Package
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Product Description
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Estimated Effort
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Start
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Responsibility (R)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Accountable (A)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1.1.1 & Client meeting and requirements document & 0.5 days & Week 1 &
+Business Analyst & Client \\
+1.1.2 & Project Initiation Document (PID) & 1 day & Week 1 & Business
+Analyst & Business Analyst \\
+1.1.3 & Business Case & 2 days & Week 1 & Business Analyst & Client \\
+1.1.3.1 & Cost Benefit Appraisal & 1 day & Week 1 & Business Analyst &
+Business Analyst \\
+1.1.2.1 & MoSCoW Analysis document & 0.5 days & Week 1 & Business
+Analyst & Client \\
+1.1.2.2 & Risk Management Plan & 0.5 days & Week 1 & Business Analyst &
+Business Analyst \\
+1.2.1 & Low-fidelity wireframes & 1 day & Week 1 & TDA & TDA \\
+1.2.2 & High-fidelity wireframes & 2 days & Week 1 & TDA & TDA \\
+1.1.2.3 & Force Field Analysis & 0.5 days & Week 1 & Business Analyst &
+Business Analyst \\
+1.1.2.4 & COCOMO estimation document & 0.5 days & Week 1 & Business
+Analyst & Business Analyst \\
+1.5.1 & Testing plan and acceptance criteria & 2 days & Week 1 &
+Business Analyst & TDA \\
+1.3.1 & Chatbot user interface & 2 days & Week 1-2 & Web Developer & Web
+Developer \\
+1.3.2 & API connections and integrations & 1 day & Week 1 & Web
+Developer & TDA \\
+1.2.3 & Approved FAQ knowledge base & 2 days & Week 1 & Business Analyst
+& Client \\
+1.3.3 & AI chatbot configuration and response system & 2 days & Week 1-2
+& Web Developer & TDA \\
+1.3.1.1 & Chat message entry and display functionality & 0.5 days & Week
+2 & Placement Student & Web Developer \\
+1.3.3.1 & Human escalation feature & 1 day & Week 2 & Web Developer &
+TDA \\
+1.3.3.2 & AI voice-call agent and telephone integration & 2 days & Week
+2 & Web Developer & TDA \\
+1.3.3.3 & Customer enquiry category routing & 1 day & Week 2 & Web
+Developer & TDA \\
+1.3.1.2 & Pre-recorded instructional video integration & 1 day & Week 2
+& Placement Student & Web Developer \\
+1.4.1 & Integrated text, voice and escalation system & 1 day & Week 2 &
+Web Developer & TDA \\
+1.4.1.1 & Security and data protection controls & 1 day & Week 2 & Web
+Developer & TDA \\
+1.4.1.2 & Usage and cost monitoring functionality & 1 day & Week 2 & Web
+Developer & TDA \\
+1.5.2 & Functional and integration testing results & 2 days & Week 3 &
+Web Developer & TDA \\
+1.5.3 & User acceptance testing and critical defect fixes & 2 days &
+Week 3 & Client / Business Analyst & Client \\
+1.6.1 & Deployed chatbot system using an OCI container & 1 day & Week
+3-4 & Web Developer & TDA \\
+1.6.2 & Client handover and supporting documentation & 1 day & Week 4 &
+Business Analyst & Client \\
+\end{longtable}
+}
+
+\endgroup
+
+\end{landscape}
+
+
+\begin{landscape}
+\section{Work Breakdown Structure}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wbs.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\section{Product Breakdown Structure}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{pbs.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\section{Saved ProjectLibre Schedule}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.06}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.44}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.07}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.215}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.215}}@{}}\toprule
+\textbf{ID} & \textbf{Task} & \textbf{Hours} & \textbf{Start (UTC)} & \textbf{Finish (UTC)} \\
+\midrule\endhead\bottomrule\endlastfoot
+117 & Client meeting and requirements document & 4 & 28 Sep 2026 08:00 & 28 Sep 2026 13:00 \\
+120 & Project Initiation Document (PID) & 8 & 28 Sep 2026 08:00 & 28 Sep 2026 17:00 \\
+123 & Business Case & 16 & 29 Sep 2026 08:00 & 30 Sep 2026 17:00 \\
+128 & Cost Benefit Appraisal & 8 & 29 Sep 2026 08:00 & 29 Sep 2026 17:00 \\
+131 & MoSCoW Analysis document & 4 & 29 Sep 2026 08:00 & 29 Sep 2026 13:00 \\
+134 & Risk Management Plan & 4 & 30 Sep 2026 08:00 & 30 Sep 2026 13:00 \\
+137 & Low-fidelity wireframes & 8 & 05 Oct 2026 08:00 & 05 Oct 2026 17:00 \\
+140 & High-fidelity wireframes & 16 & 06 Oct 2026 08:00 & 07 Oct 2026 17:00 \\
+143 & Force Field Analysis & 4 & 29 Sep 2026 08:00 & 29 Sep 2026 13:00 \\
+146 & COCOMO estimation document & 4 & 30 Sep 2026 08:00 & 30 Sep 2026 13:00 \\
+149 & Testing plan and acceptance criteria & 16 & 07 Oct 2026 08:00 & 08 Oct 2026 17:00 \\
+152 & Chatbot user interface & 16 & 12 Oct 2026 08:00 & 13 Oct 2026 17:00 \\
+155 & API connections and integrations & 8 & 13 Oct 2026 08:00 & 13 Oct 2026 17:00 \\
+158 & Approved FAQ knowledge base & 16 & 13 Oct 2026 08:00 & 14 Oct 2026 17:00 \\
+161 & AI chatbot configuration and response system & 16 & 14 Oct 2026 08:00 & 15 Oct 2026 17:00 \\
+164 & Chat message entry and display functionality & 4 & 16 Oct 2026 08:00 & 16 Oct 2026 13:00 \\
+167 & Human escalation feature & 8 & 17 Oct 2026 08:00 & 19 Oct 2026 17:00 \\
+170 & AI voice-call agent and telephone integration & 16 & 18 Oct 2026 08:00 & 20 Oct 2026 17:00 \\
+173 & Customer enquiry category routing & 8 & 20 Oct 2026 08:00 & 20 Oct 2026 17:00 \\
+176 & Pre-recorded instructional video integration & 8 & 21 Oct 2026 08:00 & 21 Oct 2026 17:00 \\
+179 & Integrated text, voice and escalation system & 8 & 22 Oct 2026 08:00 & 22 Oct 2026 17:00 \\
+182 & Security and data protection controls & 8 & 23 Oct 2026 08:00 & 23 Oct 2026 17:00 \\
+185 & Usage and cost monitoring functionality & 8 & 24 Oct 2026 08:00 & 26 Oct 2026 17:00 \\
+188 & Functional and integration testing results & 16 & 26 Oct 2026 09:00 & 28 Oct 2026 09:00 \\
+191 & User acceptance testing and critical defect fixes & 16 & 28 Oct 2026 09:00 & 30 Oct 2026 09:00 \\
+194 & Deployed chatbot system using an OCI container & 8 & 30 Oct 2026 09:00 & 02 Nov 2026 09:00 \\
+197 & Client handover and supporting documentation & 8 & 02 Nov 2026 09:00 & 03 Nov 2026 09:00 \\
+\end{longtable}\endgroup
+\end{landscape}
+
+\chapter{COCOMO Estimate}\label{cocomo-estimate-1}
+
+\section{Estimate Summary}
+\begin{center}
+\begin{tabular}{@{}ll@{}}\toprule
+\textbf{Measure} & \textbf{Estimate} \\
+Effort & 3.7 person-months \\
+Schedule & 3.6 months \\
+Cost & £8,457.81 \\
+\bottomrule\end{tabular}
+\end{center}
+
+\section{Model Inputs}
+\begin{center}
+\begin{tabular}{@{}ll@{}}\toprule
+\textbf{Input} & \textbf{Value} \\
+Size measure & Source lines of code (SLOC) \\
+New code & 9,000 lines \\
+Reused code & 7,000 lines \\
+IM (reused) & 0 \\
+AA (reused) & 0 \\
+Labour cost per person-month & 3,000 \\
+Effort adjustment factor & 0.16 \\
+Size exponent & 0.9365 \\
+Schedule exponent & 0.285 \\
+Software maintenance & Off \\
+Monte Carlo & Off \\
+Automatic calculation & On \\
+\bottomrule\end{tabular}
+\end{center}
+
+\clearpage
+\section{Model Ratings}
+\begin{center}
+\begin{tabular}{@{}ll@{}}\toprule
+\textbf{Parameter} & \textbf{Rating} \\
+PREC & Very high \\
+FLEX & Extra high \\
+RELY & Low \\
+DATA & Low \\
+CPLX & Low \\
+RUSE & Nominal \\
+DOCU & Nominal \\
+RESL & Very high \\
+TEAM & Extra high \\
+ACAP & Very high \\
+PCAP & Very high \\
+PCON & Very high \\
+APEX & Very high \\
+PEXP & Very high \\
+LTEX & Very high \\
+PMAT & Extra high \\
+TIME & Nominal \\
+STOR & Nominal \\
+PVOL & Nominal \\
+TOOL & Very high \\
+SITE & Extra high \\
+SCED & Very low \\
+\bottomrule\end{tabular}
+\end{center}
+
+\section{Acquisition Phase Distribution}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.2}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.2}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.2}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.16}}>{\raggedright\arraybackslash}p{(\linewidth-8\tabcolsep)*\real{0.24}}@{}}\toprule
+\textbf{Phase} & \textbf{Effort (Person-months)} & \textbf{Schedule (Months)} & \textbf{Average Staff} & \textbf{Cost (Dollars)} \\
+\midrule\endhead\bottomrule\endlastfoot
+Inception & 0.2 & 0.5 & 0.5 & \$673 \\
+Elaboration & 0.9 & 1.4 & 0.7 & \$2692 \\
+Construction & 2.8 & 2.3 & 1.3 & \$8526 \\
+Transition & 0.4 & 0.5 & 1 & \$1346 \\
+\end{longtable}\endgroup
+
+\clearpage
+\subsection{Software effort distribution and confidence levels}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{cocomo-original-chart.png}\end{center}
+
+\begin{landscape}
+
+\chapter{Risk Management}\label{risk-management}
+
+\section{Risk Register}\label{risk-register}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.055}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.300}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.085}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.070}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.120}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.370}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+RiskID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Risk Description
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Probability
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Impact
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Category
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Response
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Team might not operate well and achieve the goal & Medium & Medium &
+Team & Ensure workplace professionalism standards \\
+2 & Risk of not meeting customer requirements & Medium & High &
+Requirements & Ensure client is involved in many stages of
+development \\
+3 & Risk of poor customer communication & Low & High & Communication &
+Ask clarifying questions with clear answers \\
+4 & Risk of budget overrun & Low & High & Financial & Allocate finanical
+buffer of 20\% of budget \\
+5 & Risk of external inference provider outage (openai) & Low & High &
+Third-party dependency & Have a failover openai api compatible
+provider \\
+6 & Risk of poor quality answers to client questions & Medium & Medium &
+Quality & A/B testing with common issues \\
+7 & Risk of poor quality initial seed data when constructing the answers
+& Medium & Medium & Data quality & Filter low quality data when building
+the system, augment data with external LLM \\
+8 & Risk of missing project delivery deadline & Low & Medium & Schedule
+& Allocate buffer for unexpected delays \\
+9 & Risk of artifact delivery and deployment issues or incompatibilities
+& Low & Medium & Deployment & Use a standardised delivery mechanism (OCI
+containers) \\
+10 & Risk of potential security concerns & Medium & High & Security &
+Ensure we use up to date libraries for security critical code paths and
+consider security during design \\
+11 & Risk of underestimating the scale of load on the platform & Medium
+& Medium & Performance and scalability & Load test with an additional
+margin of RPS, and ensure the platform can scale horizontally across
+nodes \\
+12 & Risk of scope creep and additional features during development &
+Medium & Medium & Scope & Create and sign a formal project brief with a
+strict scope \\
+13 & Risk of missing tooling required to develop project (vscode, neovim
+etc) & Low & High & Development tooling & Ensure required tools are
+installed on the developer's computer prior to development \\
+14 & Risk of misallocating work amongst team members & Low & High &
+Resource management & Ensure all developers have a similar amount of
+story points and have work that fits their expertise \\
+15 & Risk of openai increasing costs of inference & Low & Low &
+Financial & Utilise an alternative inference provider/model \\
+16 & Risk of server host increasing price of VPS instances (hetzner) &
+Low & Low & Financial & Utilise an alternative hosting provider \\
+17 & Risk of outage with external 3rd party VPS provider (hetzner) & Low
+& Low & Third-party dependency & Utilise uptime monitoring such as
+uptime kuma to detect and respond to outages \\
+18 & Risk of potential GDPR violations if people supply personal data &
+Low & High & Compliance & Consider GDPR compliance during design and
+ensure we have a legal contact on the website \\
+19 & Risk of failing to meet accessibility standards & Low & Medium &
+Accessibility & Consider accesibility during design and use lighthouse
+testing \\
+20 & Risk of biased or unrepresentative user testing results & Low &
+Medium & Quality assurance & Use random samples of users when testing,
+and ensure a diverse representative sample \\
+21 & Risk of poor database backup implementation & Medium & Low & Data
+protection and recovery & Test the backup recovery plan in a staging
+environment and prior to launch of the application \\
+22 & Risk of poor disaster recovery plan & Low & High & Business
+continuity & Test disaster recovery plan with simulated outages \\
+23 & Risk of poor software visibility and observability & High & High &
+Operations & Create grafana dashboards and utilise them during
+development \\
+24 & Team members might be unavailable do to ilness or external
+obligations & Low & Medium & Resource management & Reallocate work to
+other team members and utilise the buffer zone \\
+25 & Staff might lack skills in chosen tech stack (we have placement
+student as an eng) & Low & Low & Skills and expertise & Chose a tech
+stack we are familiar with \\
+26 & Estimations might be inaccurate & Low & Medium & Planning and
+estimation & Utilise the allocated buffer zone to account for any
+inaccuracies, and use proven estimation models like COCOMO \\
+27 & Risk of misunderstanding customer requirements & Medium & High &
+Requirements & Create a signed project brief with scope \\
+28 & Risk of customer requirments changing as the project developes
+(hidden requirements or incorrect assumptions) & High & High &
+Requirements & Create a signed project brief with scope \\
+29 & Risk of supply chain attacks on critical dependencies & Very Low &
+High & Security & Only use dependencies with large commerical backing
+and published \textgreater{} 1 week ago \\
+30 & Risk of software vulnerability in the final artifact & Medium &
+Medium & Security & Consider security during design and use best
+practices during development such as seperation of concerns to reduce
+impact \\
+31 & Risk of vulnerability in the underlying VPS software & Low & High &
+Security & Ensure the VPS operating system is up to date when setting up
+the server, and use rootless docker deployments \\
+\end{longtable}
+}
+
+\endgroup
+
+\end{landscape}
+
+\section{Risk Map}\label{risk-map}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={Risk map showing risk IDs by probability and impact}]{risk-map.pdf}}
+\caption{Risk map showing risk IDs by probability and impact}
+\end{figure}
+
+\section{RAID Log}\label{raid-log}
+
+\subsection{Risks}\label{risks}
+
+see above
+
+\subsection{Assumptions}\label{assumptions-1}
+
+\begin{itemize}
+\tightlist
+\item
+  AI inference provider will remain available for the duration of the
+  project
+\item
+  AI inference provider will continue to expose a compatible API for the
+  duration of the project
+\item
+  server host is reliable and will not have major outages during the
+  deployment of the project
+\item
+  Software team will not have a major illness during the development
+  portion of the project
+\item
+  there will be no large scale socioeconomic changes during the duration
+  of the project (covid pandemic, long term power grid instability)
+\item
+  customer will be available to provide timely input and feedback during
+  development
+\item
+  no sudden legislative changes will impact the project
+\item
+  our developer staff will not seek to terminate their employment until
+  the project has completed
+\item
+  the client follows through on their commitment to provide seed data,
+  and that seed data is in a computationally readable format
+\item
+  change management cost of £5,000 for the initial rollout/training,
+  then £1,000/year refresher/process overhead to deploy
+\end{itemize}
+
+\subsection{Issues}\label{issues}
+
+\begin{itemize}
+\tightlist
+\item
+  Hardware cost increases due to AI
+\item
+  Placement student is not always available due to uni work
+\item
+  Placement student has some unexpected skill deficits and lack of
+  experience
+\item
+  Web developer is training placement student on the job which might
+  cause delays
+\end{itemize}
+
+\subsection{Dependencies}\label{dependencies}
+
+\begin{itemize}
+\tightlist
+\item
+  Server hosting provider
+\item
+  AI inference provider
+\item
+  Reliable client communication
+\end{itemize}
+
+\clearpage
+\section{RAID Dashboard}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.75}}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.25}}@{}}\toprule
+\textbf{Measure} & \textbf{Saved value} \\
+\midrule\endhead\bottomrule\endlastfoot
+Open items & 44 \\
+High-impact open items & 25 \\
+Items without an owner & 44 \\
+Highest risk RPN & 80 \\
+\end{longtable}\endgroup
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.75}}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.25}}@{}}\toprule
+\textbf{Category} & \textbf{Open items} \\
+\midrule\endhead\bottomrule\endlastfoot
+Risk & 29 \\
+Assumption & 9 \\
+Issue & 3 \\
+Dependency & 3 \\
+\end{longtable}\endgroup
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.75}}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.25}}@{}}\toprule
+\textbf{Impact} & \textbf{Open items} \\
+\midrule\endhead\bottomrule\endlastfoot
+High & 25 \\
+Medium & 14 \\
+Low & 5 \\
+\end{longtable}\endgroup
+RPN uses a project-specific 1–125 scale. Detection scores are draft estimates; proposed controls are not assumed implemented.
+
+Open risks ordered by RPN; high-impact risks still need independent review.
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-4\tabcolsep)*\real{0.08}}>{\raggedright\arraybackslash}p{(\linewidth-4\tabcolsep)*\real{0.82}}>{\raggedright\arraybackslash}p{(\linewidth-4\tabcolsep)*\real{0.1}}@{}}\toprule
+\textbf{ID} & \textbf{Risks to review first} & \textbf{RPN} \\
+\midrule\endhead\bottomrule\endlastfoot
+40 & Risk of poor software visibility and observability & 80 \\
+27 & Security weaknesses or vulnerabilities in the delivered application may expose client data or compromise the service. & 60 \\
+29 & Scope creep and changing or previously hidden customer requirements may add features and rework during development. & 60 \\
+19 & Risk of not meeting customer requirements & 45 \\
+44 & Risk of misunderstanding customer requirements & 45 \\
+\end{longtable}\endgroup
+\section{Complete RAID Log}
+\subsection*{Item 1 — Issue}
+\textbf{Description:} Hardware cost increases due to AI
+
+\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Higher procurement costs may exceed the hardware budget or reduce available equipment.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Certain
+
+\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 15
+
+\textbf{Response:} Proposed: refresh supplier quotes, review essential hardware needs and agree a procurement contingency.
+
+\medskip\hrule\medskip
+\subsection*{Item 2 — Dependency}
+\textbf{Description:} Server hosting provider
+
+\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Hosting service is required to deploy and operate the chatbot.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: confirm hosting requirements, service availability, access and an alternative deployment option.
+
+\medskip\hrule\medskip
+\subsection*{Item 3 — Issue}
+\textbf{Description:} Placement student is not always available due to uni work
+
+\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Reduced developer availability limits capacity and may delay milestones.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Certain
+
+\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 15
+
+\textbf{Response:} Proposed: plan work around university commitments and reassign time-critical tasks when necessary.
+
+\medskip\hrule\medskip
+\subsection*{Item 4 — Dependency}
+\textbf{Description:} AI inference provider
+
+\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Inference service is required to generate chatbot responses.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: confirm API access, service limits, billing and a tested fallback provider.
+
+\medskip\hrule\medskip
+\subsection*{Item 5 — Assumption}
+\textbf{Description:} AI inference provider will remain available for the duration of the project
+
+\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} An inference outage would interrupt chatbot responses and require failover.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: monitor provider availability and test failover to an alternative provider.
+
+\medskip\hrule\medskip
+\subsection*{Item 6 — Dependency}
+\textbf{Description:} Reliable client communication
+
+\textbf{Category:} Communication\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Delayed or unclear client decisions may block development and acceptance.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
+
+\textbf{Response:} Proposed: agree a client contact, response times, decision log and escalation route.
+
+\medskip\hrule\medskip
+\subsection*{Item 7 — Assumption}
+\textbf{Description:} server host is reliable and will not have major outages during the deployment of the project
+
+\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Hosting outages may make the chatbot unavailable and delay deployment.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: monitor uptime and test backup and recovery procedures.
+
+\medskip\hrule\medskip
+\subsection*{Item 9 — Issue}
+\textbf{Description:} Placement student's skill and experience gaps require on-the-job training by the web developer, reducing development capacity and potentially delaying delivery.
+
+\textbf{Category:} Skills and expertise\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Training consumes senior developer capacity and may delay delivery or introduce defects.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Certain
+
+\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 25
+
+\textbf{Response:} Proposed: schedule mentoring, assign work to demonstrated skills and account for training time.
+
+\medskip\hrule\medskip
+\subsection*{Item 10 — Assumption}
+\textbf{Description:} AI inference provider will continue to expose a compatible API for the duration of the project
+
+\textbf{Category:} API compatibility\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} API incompatibility may break integrations and require unplanned changes.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
+
+\textbf{Response:} Proposed: pin supported API versions and run integration checks before provider changes.
+
+\medskip\hrule\medskip
+\subsection*{Item 12 — Assumption}
+\textbf{Description:} Software team will not have a major illness during the development portion of the project - there will be no large scale socioeconomic changes during the duration of the project (covid pandemic, long term power grid instability)
+
+\textbf{Category:} Business continuity\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Staff absence or wider disruption may reduce capacity and interrupt delivery.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 24
+
+\textbf{Response:} Proposed: review staffing contingency, share project knowledge and retain schedule buffer.
+
+\medskip\hrule\medskip
+\subsection*{Item 13 — Assumption}
+\textbf{Description:}  customer will be available to provide timely input and feedback during development
+
+\textbf{Category:} Communication\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Late client feedback may cause rework and delay acceptance.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: schedule regular feedback sessions and agree approval deadlines.
+
+\medskip\hrule\medskip
+\subsection*{Item 14 — Assumption}
+\textbf{Description:} no sudden legislative changes will impact the project
+
+\textbf{Category:} Compliance\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Changed legal requirements may require redesign, additional controls or increased costs.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: review relevant requirements at design and release checkpoints; escalate changes for assessment.
+
+\medskip\hrule\medskip
+\subsection*{Item 15 — Assumption}
+\textbf{Description:}  our developer staff will not seek to terminate their employment until the project has completed
+
+\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Staff departures may remove project knowledge and reduce delivery capacity.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: document the system, share critical knowledge and prepare handover arrangements.
+
+\medskip\hrule\medskip
+\subsection*{Item 16 — Assumption}
+\textbf{Description:} the client follows through on their commitment to provide seed data, and that seed data is in a computationally readable format
+
+\textbf{Category:} Data quality\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Late or unreadable seed data may block ingestion, testing and useful responses.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 30
+
+\textbf{Response:} Proposed: agree the data owner, delivery date, file format and ingestion acceptance checks.
+
+\medskip\hrule\medskip
+\subsection*{Item 17 — Assumption}
+\textbf{Description:} change management cost of £5,000 for the initial rollout/training, then £1,000/year refresher/process overhead to deploy
+
+\textbf{Category:} Change management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Underestimated training and rollout costs may exceed the change-management budget.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
+
+\textbf{Response:} Proposed: validate the cost estimate with the client and confirm rollout and refresher-training scope.
+
+\medskip\hrule\medskip
+\subsection*{Item 18 — Risk}
+\textbf{Description:} Team might not operate well and achieve the goal
+
+\textbf{Category:} Team\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Poor collaboration may cause rework, missed tasks and failure to deliver agreed outcomes.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
+
+\textbf{Response:} Ensure workplace professionalism standards
+
+\medskip\hrule\medskip
+\subsection*{Item 19 — Risk}
+\textbf{Description:} Risk of not meeting customer requirements
+
+\textbf{Category:} Requirements\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Unmet acceptance criteria may cause rejection, rework or project cancellation.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 45
+
+\textbf{Response:} Ensure client is involved in many stages of development
+
+\medskip\hrule\medskip
+\subsection*{Item 20 — Risk}
+\textbf{Description:} Risk of poor customer communication
+
+\textbf{Category:} Communication\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Misunderstood or delayed client decisions may produce incorrect requirements and rework.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
+
+\textbf{Response:} Ask clarifying questions with clear answers
+
+\medskip\hrule\medskip
+\subsection*{Item 21 — Risk}
+\textbf{Description:} Risk of budget overrun
+
+\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Expenditure may exceed approved funding, forcing scope reductions or additional funding.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
+
+\textbf{Response:} Allocate finanical buffer of 20\% of budget
+
+\medskip\hrule\medskip
+\subsection*{Item 22 — Risk}
+\textbf{Description:} Risk of external inference provider outage (openai)
+
+\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Inference outages may prevent the chatbot from answering users.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
+
+\textbf{Response:} Have a failover openai api compatible provider
+
+\medskip\hrule\medskip
+\subsection*{Item 23 — Risk}
+\textbf{Description:} Risk of poor quality answers to client questions
+
+\textbf{Category:} Quality\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Incorrect or unhelpful answers may reduce user trust and increase manual support work.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 36
+
+\textbf{Response:} A/B testing with common issues
+
+\medskip\hrule\medskip
+\subsection*{Item 24 — Risk}
+\textbf{Description:} Risk of poor quality initial seed data when constructing the answers
+
+\textbf{Category:} Data quality\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Poor source data may cause inaccurate, incomplete or misleading chatbot answers.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
+
+\textbf{Response:} Filter low quality data when building the system, augment data with external LLM
+
+\medskip\hrule\medskip
+\subsection*{Item 25 — Risk}
+\textbf{Description:} Risk of missing project delivery deadline
+
+\textbf{Category:} Schedule\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Late delivery may delay client benefits and breach agreed milestones.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 12
+
+\textbf{Response:} Allocate buffer for unexpected delays
+
+\medskip\hrule\medskip
+\subsection*{Item 26 — Risk}
+\textbf{Description:} Risk of artifact delivery and deployment issues or incompatibilities
+
+\textbf{Category:} Deployment\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Incompatible deployment artifacts may prevent installation or interrupt rollout.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 12
+
+\textbf{Response:} Use a standardised delivery mechanism (OCI containers)
+
+\medskip\hrule\medskip
+\subsection*{Item 27 — Risk}
+\textbf{Description:} Security weaknesses or vulnerabilities in the delivered application may expose client data or compromise the service.
+
+\textbf{Category:} Security\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Application vulnerabilities may expose confidential data or allow unauthorised access.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 60
+
+\textbf{Response:} Keep security-critical libraries up to date; consider security during design and apply separation of concerns to limit impact.
+
+\medskip\hrule\medskip
+\subsection*{Item 28 — Risk}
+\textbf{Description:} Risk of underestimating the scale of load on the platform
+
+\textbf{Category:} Performance and scalability\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Unexpected demand may increase latency, errors and service outages.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
+
+\textbf{Response:} Load test with an additional margin of RPS, and ensure the platform can scale horizontally across nodes
+
+\medskip\hrule\medskip
+\subsection*{Item 29 — Risk}
+\textbf{Description:} Scope creep and changing or previously hidden customer requirements may add features and rework during development.
+
+\textbf{Category:} Scope / Requirements\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Additional requirements may increase cost, rework and delivery time.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} High
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 60
+
+\textbf{Response:} Create and sign a formal project brief with explicit scope.
+
+\medskip\hrule\medskip
+\subsection*{Item 30 — Risk}
+\textbf{Description:} Risk of missing tooling required to develop project (vscode, neovim etc)
+
+\textbf{Category:} Development tooling\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Missing development tools may block implementation or create inconsistent environments.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 10
+
+\textbf{Response:} Ensure required tools are installed on the developer's computer prior to development
+
+\medskip\hrule\medskip
+\subsection*{Item 31 — Risk}
+\textbf{Description:} Risk of misallocating work amongst team members
+
+\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Uneven or unsuitable assignments may create bottlenecks and reduce delivery quality.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
+
+\textbf{Response:} Ensure all developers have a similar amount of story points and have work that fits their expertise
+
+\medskip\hrule\medskip
+\subsection*{Item 32 — Risk}
+\textbf{Description:} Risk of openai increasing costs of inference
+
+\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Higher inference prices may increase operating costs and reduce affordability.
+
+\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 4
+
+\textbf{Response:} Utilise an alternative inference provider/model
+
+\medskip\hrule\medskip
+\subsection*{Item 33 — Risk}
+\textbf{Description:} Risk of server host increasing price of VPS instances (hetzner)
+
+\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Higher hosting prices may increase recurring operating costs.
+
+\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 4
+
+\textbf{Response:} Utilise an alternative hosting provider
+
+\medskip\hrule\medskip
+\subsection*{Item 34 — Risk}
+\textbf{Description:} Risk of outage with external 3rd party VPS provider (hetzner)
+
+\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Hosting outages may make the application and its data inaccessible.
+
+\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 6
+
+\textbf{Response:} Utilise uptime monitoring such as uptime kuma to detect and respond to outages
+
+\medskip\hrule\medskip
+\subsection*{Item 35 — Risk}
+\textbf{Description:} Risk of potential GDPR violations if people supply personal data
+
+\textbf{Category:} Compliance\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Improper personal-data handling may require remediation and undermine user trust.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 40
+
+\textbf{Response:} Consider GDPR compliance during design and ensure we have a legal contact on the website
+
+\medskip\hrule\medskip
+\subsection*{Item 36 — Risk}
+\textbf{Description:} Risk of failing to meet accessibility standards
+
+\textbf{Category:} Accessibility\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Inaccessible interfaces may prevent some users from using the chatbot.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 18
+
+\textbf{Response:} Consider accesibility during design and use lighthouse testing
+
+\medskip\hrule\medskip
+\subsection*{Item 37 — Risk}
+\textbf{Description:} Risk of biased or unrepresentative user testing results
+
+\textbf{Category:} Quality assurance\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Unrepresentative tests may conceal usability and quality problems until release.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 18
+
+\textbf{Response:} Use random samples of users when testing, and ensure a diverse representative sample
+
+\medskip\hrule\medskip
+\subsection*{Item 38 — Risk}
+\textbf{Description:} Risk of poor database backup implementation
+
+\textbf{Category:} Data protection and recovery\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Unusable backups may prevent restoration of lost or corrupted data.
+
+\textbf{Impact rating:} Low\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 12
+
+\textbf{Response:} Test the backup recovery plan in a staging environment and prior to launch of the application
+
+\medskip\hrule\medskip
+\subsection*{Item 39 — Risk}
+\textbf{Description:} Risk of poor disaster recovery plan
+
+\textbf{Category:} Business continuity\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} An ineffective recovery plan may prolong outages and increase data loss.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 40
+
+\textbf{Response:} Test disaster recovery plan with simulated outages
+
+\medskip\hrule\medskip
+\subsection*{Item 40 — Risk}
+\textbf{Description:} Risk of poor software visibility and observability
+
+\textbf{Category:} Operations\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Missing telemetry may prevent detection and diagnosis of failures and poor answers.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} High
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 80
+
+\textbf{Response:} Create grafana dashboards and utilise them during development
+
+\medskip\hrule\medskip
+\subsection*{Item 41 — Risk}
+\textbf{Description:} Team members might be unavailable do to ilness or external obligations
+
+\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Unexpected absence may reduce capacity and delay milestones.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 24
+
+\textbf{Response:} Reallocate work to other team members and utilise the buffer zone
+
+\medskip\hrule\medskip
+\subsection*{Item 42 — Risk}
+\textbf{Description:} Staff might lack skills in chosen tech stack (we have placement student as an eng)
+
+\textbf{Category:} Skills and expertise\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Skills gaps may slow development, introduce defects and increase training effort.
+
+\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 6
+
+\textbf{Response:} Chose a tech stack we are familiar with
+
+\medskip\hrule\medskip
+\subsection*{Item 43 — Risk}
+\textbf{Description:} Estimations might be inaccurate
+
+\textbf{Category:} Planning and estimation\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Inaccurate estimates may produce unrealistic schedules and budget overruns.
+
+\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 12
+
+\textbf{Response:} Utilise the allocated buffer zone to account for any inaccuracies, and use proven estimation models like COCOMO
+
+\medskip\hrule\medskip
+\subsection*{Item 44 — Risk}
+\textbf{Description:} Risk of misunderstanding customer requirements
+
+\textbf{Category:} Requirements\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Incorrect interpretation of requirements may produce unsuitable functionality and rework.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
+
+\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 45
+
+\textbf{Response:} Create a signed project brief with scope
+
+\medskip\hrule\medskip
+\subsection*{Item 46 — Risk}
+\textbf{Description:} Risk of supply chain attacks on critical dependencies
+
+\textbf{Category:} Security\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} Compromised dependencies may introduce malicious code or expose client data.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Very Low
+
+\textbf{Detection difficulty (1–5):} 5\quad\textbf{RPN:} 25
+
+\textbf{Response:} Only use dependencies with large commerical backing and published > 1 week ago
+
+\medskip\hrule\medskip
+\subsection*{Item 48 — Risk}
+\textbf{Description:} Risk of vulnerability in the underlying VPS software
+
+\textbf{Category:} Security\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
+
+\textbf{Impact:} VPS vulnerabilities may allow host compromise, service disruption or data exposure.
+
+\textbf{Impact rating:} High\quad\textbf{Probability:} Low
+
+\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 40
+
+\textbf{Response:} Ensure the VPS operating system is up to date when setting up the server, and use rootless docker deployments
+
+\medskip\hrule\medskip
+
+\chapter{Quality Plan}\label{quality-plan}
+
+\section{Project overview}\label{project-overview}
+
+The purpose of the project is to develop a customer support chatbot to
+reduce the operational overheads.
+
+\section{Glossary of terms}\label{glossary-of-terms}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}
+
+{\def\LTcaptype{none} \begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1527}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8473}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Term
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Definition
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Quality assurance (QA) & Planned activities, such as requirements
+reviews and agreed development practices, used to prevent quality
+problems. \\
+Quality control (QC) & Checks on the delivered work, such as reviews and
+testing, used to identify defects and confirm that requirements are
+met. \\
+Quality requirement & A measurable expectation for the chatbot, such as
+answer accuracy, response time, reliability or accessibility. \\
+Acceptance criteria & Agreed conditions that the chatbot must satisfy
+before the client accepts it. \\
+Defect & A fault that causes the system to behave incorrectly or fail to
+meet an agreed requirement. \\
+Test case & A defined input, set of steps and expected result used to
+check a specific behaviour or requirement. \\
+Regression testing & Repeating relevant tests after a change to check
+that existing functionality still works. \\
+User acceptance testing (UAT) & Testing by the client or representative
+users to confirm that the chatbot meets the agreed business needs. \\
+Load testing & Testing the chatbot under expected and increased demand
+to assess response times, stability and capacity. \\
+Answer accuracy & The proportion of evaluated answers judged correct
+against agreed support information and marking criteria. \\
+Hallucination & An AI-generated statement that presents invented or
+unsupported information as fact. \\
+Human escalation & Passing an enquiry to a human support worker when the
+chatbot cannot resolve it reliably or the enquiry requires human
+judgement. \\
+Fallback & An alternative support route, such as an independent FAQ page
+or human support, when the chatbot is unavailable or cannot help. \\
+Response time & The elapsed time between a user submitting an enquiry
+and the chatbot returning a response; tests must specify whether this
+means the first output or the complete answer. \\
+Availability & The proportion of an agreed measurement period during
+which the chatbot is operational and accessible. \\
+Accessibility & The extent to which people with different abilities and
+assistive technologies can use the chatbot. \\
+Baseline & An agreed starting measurement used for comparison, such as
+support costs before the chatbot is introduced. \\
+Cost per enquiry & The support costs included in the agreed measurement
+scope divided by the number of enquiries handled during the same
+period. \\
+\end{longtable}
+}
+
+\endgroup
+
+\section{Product requirement}\label{product-requirement}
+
+The chatbot will answer customer enquiries through text and voice, using
+approved company information on topics agreed with the client. It should
+help reduce support costs and must pass enquiries to human support when
+it cannot give a reliable answer.
+
+\section{Project organisation and
+responsibilities}\label{project-organisation-and-responsibilities}
+
+The project manager keeps the work on schedule, the web developer leads
+development, and the placement student helps build and test the chatbot.
+The business analyst agrees what the client needs, while the technical
+design authority checks the system design, data access and security.
+
+\section{Quality requirements}\label{quality-requirements}
+
+The chatbot must give accurate answers, pass enquiries it cannot handle
+to human support, and protect customer information. Before acceptance
+testing, the team and client will agree how accurate and fast it needs
+to be, how much downtime is acceptable, and what accessibility
+requirements it must meet.
+
+\section{Quality management
+responsibilities}\label{quality-management-responsibilities}
+
+The project manager checks that reviews and testing are completed and
+keeps track of outstanding issues, while developers fix defects. The
+business analyst keeps the acceptance criteria up to date, the technical
+design authority checks that the system meets the agreed design, and the
+client decides whether it is ready to accept.
+
+\section{Quality control methods to be
+used}\label{quality-control-methods-to-be-used}
+
+Team members will review each other's code and check the chatbot's
+behaviour and answers against the requirements and approved support
+information. They will record problems, fix the most serious ones first
+and test the fixes, then check whether any remaining issues prevent
+release.
+
+\section{Testing}\label{testing}
+
+The team will test individual components, text and voice conversations,
+handovers to human support, accessibility and security, including what
+happens with invalid inputs, heavy usage or service outages. They will
+repeat relevant tests after changes, and the client and a sample of
+users will try agreed support scenarios before release.
+
+\section{Project risks}\label{project-risks}
+
+The main risks are wrong answers, exposed customer data, provider
+outages, overspending and late delivery. The team will check these risks
+regularly, test answers and access controls, keep alternative support
+available, track spending and allow extra time for unexpected problems.
+
+\section{Quality objectives}\label{quality-objectives}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Provide accurate customer support
+
+  \begin{itemize}
+  \tightlist
+  \item
+    we will used a fixed set of evaluation prompts and validate the
+    responses are accurate
+  \item
+    we will require this dataset to be built in advance, and a
+    functional deployed staging environment
+  \item
+    this will validate the requirement that the chatbot provides high
+    quality customer support by checking if questions are answered
+    properly
+  \item
+    this goal must be completed before delivery of the system to the
+    client
+  \item
+    the TDA is resposible for architecting a system capable of providing
+    the required level of customer support
+  \end{itemize}
+\item
+  Integrate with external APIs reliably
+
+  \begin{itemize}
+  \tightlist
+  \item
+    we will evaluate the API integration
+  \end{itemize}
+\end{enumerate}
+
+\chapter{Envisioned Solution}\label{envisioned-solution}
+
+\begin{landscape}
+\section{System Context}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{01-system-context.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\section{Low-fidelity Wireframe}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{low-fidelity-wireframe.png}\end{center}
+\end{landscape}
+\begin{landscape}
+\section{Clickable Wireframe}
+\subsection{Welcome}
+\begin{center}\includegraphics[width=\linewidth,height=.70\textheight,keepaspectratio]{wireframe-welcome.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Live chat}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-chat.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Product results}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-products.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{No reliable answer}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-no-answer.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Transferring to a human}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-transferring.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Human joined}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-human-joined.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Humans offline}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-humans-offline.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Assistant offline}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-offline.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Voice call}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-voice.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Help centre}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-faq.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Transfer unable / address change}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-address.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Returns}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-returns.png}\end{center}
+\end{landscape}
+
+\begin{landscape}
+\subsection{Video answer}
+\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-video.png}\end{center}
+\end{landscape}
+\section{Design Reference}
+\url{https://www.figma.com/design/O314U99aRMM3hxPU1oXbZr/John-Jones-Printers?node-id=0-1}
+\chapter{Ethics}\label{ethics}
+
+\section{Public}\label{public}
+
+The project has a negative ethical impact on customers by sacrificing
+human connection and the high specificity of technical support for a
+potenitally lower quality automated system. The customers might be
+exposed to additional privacy risks or find the system harder to access,
+so we have an ethical resposibility to ensure the accessibility and
+security of the final implementation.
+
+There are some instances however where we can deliver on our ethical
+contract with more success, by providing faster turn around times for
+support inquiries for a more global audience.
+
+\section{Employer (John Jones)}\label{employer-john-jones}
+
+During the rollout of this project, John Jones will have an ethical
+obligation to his existing staff during the layoff process. Since
+layoffs can cause significant financial hardship and put staff at risk
+of poverty or destitution, loose health insurance benefits and other
+dependencies, special care must be taken to handle this responsibility
+in an ethical manner. It is important that John Jones will provide staff
+with a notice period and support seeking alternative employment, and
+that staff have financial support such as unemployment benefits and
+redundancy pay available if required.
+
+Outside of the duty of care to employees, John Jones also has an ethical
+responsbility to customers to maintain and support the ongoing
+operations of the chatbot by ensuring the technical responses are
+accurate and up to date, that data is secure and that there is no
+discrimination.
+
+If John Jones moves to a more international market, there is risk that
+the english only chatbot will cause indirect cultural discrimination
+though its inaccessibility to foreign speakers.
+
+\section{Product}\label{product}
+
+The project has an ethical obligation to ensure the product meets the
+acceptance criteria agreed for an acceptable cost. The chatbot should
+only answer the questions that it is capable of answering and not assume
+anything. The chatbot should ensure adequate: testing, debugging,
+documentation and review of software. When taking into consideration the
+future ethical impact of the software, we should ensure the chatbot is
+maintaniable.
+
+\section{Judgement}\label{judgement}
+
+All parties involved in the project have an ethical responsibility to
+support and maintain human values when making decisions. We should
+maintain professional objectivity and ensure that decisions are not
+influenced solely by the financial benefits of the project, but also
+take into consideration the impact on both customers and existing
+employees.
+
+All parties should avoid deceptive financial practices, such as double
+billing or misrepresenting the costs and expected financial benefits of
+the project. It is also important that any conflicts of interest that
+can't reasonably be avoided are disclosed to all relevant parties.
+
+When making professional judgements throughout the project, we should be
+honest about the capabilities and limitations of the chatbot and ensure
+that the decisions being made do not compromise the security,
+accessibility or quality of the final product for the purpose of
+reducing costs.
+
+\section{Management - Jake}\label{management---jake}
+
+\section{Profession}\label{profession}
+
+Throughout the project, we have an ethical responsibility to create a
+working environment that encourages all members of the team to act
+ethically and support one another. We should ensure that decisions are
+made in the best interests of the project and its stakeholders rather
+than promoting our own personal interests.
+
+We also have a responsibility to promote public knowledge of the
+software engineering profession by being transparent about the
+capabilities and limitations of the AI chatbot, ensuring that customers
+have a realistic understanding of the technology.
+
+All members of the development team should take responsibility for
+identifying, correcting and reporting errors within the software. This
+is particularly important for the chatbot as incorrect technical advice
+could cause further problems for customers. Any significant violations
+of the Code of Ethics should be reported to the appropriate authorities
+rather than being ignored for the purpose of meeting deadlines or
+reducing costs.
+
+\section{Colleagues - Jake}\label{colleagues---jake}
+
+\section{Self}\label{self}
+
+Throughout the project, we have an ethical responsibility to further our
+knowledge of recent developments in AI and relevant professional
+standards. We should improve our ability to develop safe, reliable and
+useful software whilst ensuring that the documentation is accurate and
+informative to support the future maintenance of the chatbot.
+
+All members of the team should avoid influencing others to breach the
+Code of Ethics, regardless of the financial or time constraints of the
+project.
+
+\chapter{Meeting Plan}\label{meeting-plan}
+
+PM: 2, 3, 5, 6 web dev: 1, 7, 9 Placement student (Developer): 4, 8, 10,
+11
+
+\section{Flow}\label{flow}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\tightlist
+\item
+  Introductions/hand shakes
+\item
+  ``We know that you want a chatbot, but can you tell us what you were
+  visualising in your mind?''
+\item
+  ask follow up questions not already answered (see
+  \hyperref[client-questions]{Client Questions})
+\item
+  speak about expected timeline
+\end{enumerate}
+
+\section{Summary}\label{summary-1}
+
+\section{Notes}\label{notes}
+
+\chapter{Meeting Minutes}\label{meeting-minutes}
+
+\section{Meeting details}\label{meeting-details}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Client:} Name to be confirmed; recorded in the original notes
+  as ``Johnathon Johnes''.
+\item
+  \textbf{Meeting date:} Not recorded.
+\item
+  \textbf{Attendees:} Not recorded.
+\item
+  \textbf{Purpose:} Discuss the client's objectives and expectations for
+  an automated customer support system.
+\end{itemize}
+
+These notes summarise the client's stated intentions. They do not
+constitute an agreed delivery scope or a commitment to achieve the
+proposed staffing reductions.
+
+\section{Business context and
+objectives}\label{business-context-and-objectives}
+
+The client currently has 50 support staff and operates internationally,
+providing support 24 hours a day. Customers contact the business by
+telephone, with approximately 100--200 calls received each day.
+
+The client expressed dissatisfaction with the current staffing
+arrangements and wants to reduce support costs and increase
+profitability through automation. Low cost, fast responses and
+high-quality support were identified as priorities.
+
+The client mentioned a friend's use of a product recorded as
+``Wordpush''. The product name and its relevance to this project require
+confirmation.
+
+\section{Proposed customer support
+system}\label{proposed-customer-support-system}
+
+The client wants an AI chatbot that can answer customer queries and
+provide useful advice. The desired experience is natural and human-like,
+maintaining the customer's sense that support is available. Whether this
+refers only to conversational style or also to how the system identifies
+itself requires clarification.
+
+The system is expected to provide support 24 hours a day. Text, audio
+and video were mentioned as desired interaction formats, although the
+specific functionality and delivery phase for each format were not
+established.
+
+Frequently received support queries include:
+
+\begin{itemize}
+\tightlist
+\item
+  Which filament can be used with a printer.
+\item
+  A printer failing to power on.
+\item
+  A printer failing to print correctly.
+\end{itemize}
+
+Fallback to a technician was identified as a requirement. The conditions
+for escalation and the process for transferring a customer to a
+technician remain to be defined.
+
+\section{Intended delivery phases and staffing
+outcomes}\label{intended-delivery-phases-and-staffing-outcomes}
+
+\subsection{Phase one --- Initial
+deployment}\label{phase-one-initial-deployment}
+
+The client intends to deploy the automated support system and reduce
+support staffing from 50 to 10, representing an 80\% reduction. The
+stated target is to have 10 support staff remaining by the end of the
+year.
+
+The exact deployment date and the time available for a pilot and
+assessment before the staffing change were not recorded.
+
+\subsection{Phase two --- Full support
+replacement}\label{phase-two-full-support-replacement}
+
+After the initial system has been deployed, the client eventually
+intends to replace the remaining 10 support staff. This represents an
+eventual 100\% reduction in support staffing.
+
+No deadline was recorded for phase two. The role of technician fallback
+under this future operating model requires clarification, including
+whether technicians are separate from the support staff being replaced.
+
+\section{Items requiring
+confirmation}\label{items-requiring-confirmation}
+
+\begin{itemize}
+\tightlist
+\item
+  Confirm the client's name, meeting date and attendees.
+\item
+  Confirm the initial delivery scope, including which of text, audio and
+  video are required in phase one and how the system will serve
+  customers who currently telephone support.
+\item
+  Confirm the deployment deadline and the calendar year intended by the
+  end-of-year staffing target.
+\item
+  Confirm the project budget and whether it includes ongoing operating
+  costs; no budget confirmation was recorded in these meeting notes.
+\item
+  Define measurable targets for response speed, answer quality, query
+  resolution and operating cost.
+\item
+  Confirm the languages and regional coverage required for
+  international, round-the-clock support.
+\item
+  Identify the support documentation and historical queries available to
+  develop and evaluate the system.
+\item
+  Define technician escalation criteria, availability and handover
+  arrangements for each phase.
+\item
+  Confirm the intended presentation of the chatbot to customers,
+  including how it identifies itself as an automated system.
+\item
+  Establish who will approve the system and who will maintain it after
+  deployment.
+\end{itemize}
+
+\section{Follow-up actions}\label{follow-up-actions}
+
+No action owners or deadlines were recorded. The clarification items
+above should be assigned to named owners and resolved before the
+delivery scope and acceptance criteria are finalised.
+
+\end{document}
