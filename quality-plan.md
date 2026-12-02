@@ -7,7 +7,7 @@ The purpose of the project is to develop a customer support chatbot to reduce th
 ## Glossary of terms
 
 | Term                          | Definition                                                                                                                                                                 |
-|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Quality assurance (QA)        | Planned activities, such as requirements reviews and agreed development practices, used to prevent quality problems.                                                       |
 | Quality control (QC)          | Checks on the delivered work, such as reviews and testing, used to identify defects and confirm that requirements are met.                                                 |
 | Quality requirement           | A measurable expectation for the chatbot, such as answer accuracy, response time, reliability or accessibility.                                                            |
@@ -54,3 +54,15 @@ The team will test individual components, text and voice conversations, handover
 ## Project risks
 
 The main risks are wrong answers, exposed customer data, provider outages, overspending and late delivery. The team will check these risks regularly, test answers and access controls, keep alternative support available, track spending and allow extra time for unexpected problems.
+
+## System Qualities
+
+Usability - The chatbot is made to be easy for anybody to use no matter if the user might be impared in some aspect, to allow them ease of use when navigating the chatbot
+
+Accuracy - This is wether or not the chatbot has met the criteria of the clients demands and how accurate the implementation of said specifications in our architecture and prototypes, our chatbot has met all the criteria the client has set out and more to ensure the client is happy with the final product
+
+Scalibility - The chatbot can be scalable to to a certain extent, we can increase our database size to allow more customers and use the same chatbot for mulitple clients, but as for features, there are a finite amount of those we can add
+
+Availability -  Out chatbot is always availble no matter the time and or place, as long as the user has access to the website of out client and a vaild means of verification, even if they don't, they can still have access to the chatbot if they are enquiring about the website or any of the pre-generated enquries
+
+Reliability - This is important as we need the chatbot to be reilable in order to meet the client requirements, if the chatbot isn't reliable then there would be an increase of support staff having to be employed thus not being within scope.
