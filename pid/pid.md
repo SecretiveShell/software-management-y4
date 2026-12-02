@@ -132,7 +132,9 @@ The chart uses a placeholder start date to show relative days across five weeks;
 5) support request volume is sufficiently low that generative AI is not prohibitively expensive and scaling is not a huge architectural concern.
 
 ## Responsibilities
-RACI MATRIX SCREENSHOT
+RACI Matrix screenshot:
+
+![alt text](image-1.png)
 
 ## Acceptance Criteria
 
