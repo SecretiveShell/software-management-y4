@@ -3,7 +3,7 @@
 ## Risk Register
 
 | RiskID | Risk Description                                                                                              | Probability | Impact | Category                     | Response                                                                                                                  |
-|--------|---------------------------------------------------------------------------------------------------------------|-------------|--------|------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| ------ | ------------------------------------------------------------------------------------------------------------- | ----------- | ------ | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | 1      | Team might not operate well and achieve the goal                                                              | Medium      | Medium | Team                         | Ensure workplace professionalism standards                                                                                |
 | 2      | Risk of not meeting customer requirements                                                                     | Medium      | High   | Requirements                 | Ensure client is involved in many stages of development                                                                   |
 | 3      | Risk of poor customer communication                                                                           | Low         | High   | Communication                | Ask clarifying questions with clear answers                                                                               |
@@ -38,7 +38,7 @@
 
 ## Risk Map
 
-![Risk map showing risk IDs by probability and impact](diagrams/risk-map.svg)
+![Risk map showing risk IDs by probability and impact](risk-map.svg)
 
 ## RAID Log
 
