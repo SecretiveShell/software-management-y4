@@ -26,7 +26,11 @@ All parties should avoid deceptive financial practices, such as double billing o
 
 When making professional judgements throughout the project, we should be honest about the capabilities and limitations of the chatbot and ensure that the decisions being made do not compromise the security, accessibility or quality of the final product for the purpose of reducing costs.
 
-## Management - Jake
+## Management
+
+Those responsible for managing the project have an ethical obligation to ensure that estimates regarding costs, timescales, staffing, quality and expected outcomes are realistic. Management should ensure that all team members are aware of the relevant professional standards and that the project is managed in accordance with these.
+
+No member of the team should be asked to undertake any action that would breach the Code of Ethics for the purpose of reducing costs or meeting deadlines. All team members should be encouraged to raise ethical concerns without the risk of being punished, and any reported violations of the Code or organisational policies should be investigated through a fair and appropriate process.
 
 ## Profession
 
@@ -36,7 +40,11 @@ We also have a responsibility to promote public knowledge of the software engine
 
 All members of the development team should take responsibility for identifying, correcting and reporting errors within the software. This is particularly important for the chatbot as incorrect technical advice could cause further problems for customers. Any significant violations of the Code of Ethics should be reported to the appropriate authorities rather than being ignored for the purpose of meeting deadlines or reducing costs.
 
-## Colleagues - Jake
+## Colleagues
+
+Throughout the project, we have an ethical responsibility to encourage all members of the team to adhere to the Code of Ethics and support one another in their professional development. We should share our knowledge and ensure that all team members are aware of current standards and working practices, particularly when developing and implementing the AI chatbot.
+
+All members of the team should receive full credit for the work they have contributed to the project. We should treat colleagues fairly and ensure that our actions do not negatively impact their career or professional development in an unfair manner.
 
 ## Self
 
