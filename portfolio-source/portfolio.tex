@@ -84,9 +84,9 @@ The goal of the project is to create a chatbot that answers customer
 support queries at a lower cost than human employees. Jon Jones wants to
 reduce customer support operating costs.
 
-\subsection{Scope}\label{scope}
+\section{Scope}\label{scope}
 
-\subsubsection{Goals}\label{goals}
+\subsection{Goals}\label{goals}
 
 \begin{itemize}
 \tightlist
@@ -109,7 +109,7 @@ reduce customer support operating costs.
   prefer cost and time over quality
 \end{itemize}
 
-\subsubsection{Out of Scope}\label{out-of-scope}
+\subsection{Out of Scope}\label{out-of-scope}
 
 \begin{itemize}
 \tightlist
@@ -122,92 +122,9 @@ reduce customer support operating costs.
   client
 \end{itemize}
 
-\subsection{Client Questions}\label{client-questions}
+\section{Development}\label{development}
 
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi})}
-\tightlist
-\item
-  What interaction formats do we want (text, audio, etc.)?
-\item
-  Does the £15,000 budget include operating costs?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    If so, how should it be split?
-  \end{itemize}
-\item
-  What is the deadline for deploying the chatbot to production?
-\item
-  Which support queries and systems should it cover?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    What support content is available?
-  \end{itemize}
-\item
-  What are the current support costs and resolution times?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    How will we measure success (metrics)?
-  \end{itemize}
-\item
-  Who will approve the chatbot?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    Who will maintain it after deployment?
-  \end{itemize}
-\item
-  What is the current volume of incoming client calls?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    Do you have a list of FAQs?
-  \end{itemize}
-\item
-  What kind of outcomes are expected?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    Have we missed any requirements?
-  \end{itemize}
-\item
-  Do you want to handle human fallback?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    If so, do you have any strict criteria or process in mind for this?
-  \item
-    Do you have an organisational topology diagram we can use to
-    implement routing?
-  \end{itemize}
-\item
-  Do you have a dataset of past support interactions we can use to train
-  the model and evaluate the overall performance of the system?
-\item
-  Are you planning to host this on prem or outsource the hosting to
-  someone else?
-
-  \begin{itemize}
-  \tightlist
-  \item
-    Do you have any exisitng infrastructure or technology stack in
-    place?
-  \end{itemize}
-\end{enumerate}
-
-\subsection{Development}\label{development}
-
-\subsubsection{Team and staffing cost}\label{team-and-staffing-cost}
+\subsection{Team and staffing cost}\label{team-and-staffing-cost}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
@@ -248,7 +165,7 @@ SQL data & 2 & £269.23 \\
 
 \endgroup
 
-\subsubsection{Budget}\label{budget}
+\subsection{Budget}\label{budget}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
@@ -272,7 +189,7 @@ The remaining budget covers hosting, model usage, other project costs
 and contingency. Staffing costs are derived from annual salaries, not
 employer charge-out rates.
 
-\subsubsection{Five-week schedule}\label{five-week-schedule}
+\subsection{Five-week schedule}\label{five-week-schedule}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
@@ -298,29 +215,37 @@ Deliverable
 
 \endgroup
 
-\begin{Shaded}
-\begin{Highlighting}[]
-\NormalTok{gantt}
-\NormalTok{    title Five{-}week project schedule}
-\NormalTok{    dateFormat YYYY{-}MM{-}DD}
-\NormalTok{    axisFormat Day \%j}
-\NormalTok{    tickInterval 1week}
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\textbf{Five-week project schedule}\par\medskip
+\begingroup
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.5}
+\newcommand{\schedulebar}{\textcolor{RoyalBlue}{\rule{0.85cm}{8pt}}}
+\begin{tabular}{@{}p{0.49\linewidth}ccccc@{}}
+\toprule
+Activity & W1 & W2 & W3 & W4 & W5 \\
+\midrule
+Agree scope, sources, access rules and test questions
+  & \schedulebar & & & & \\
+Build chatbot and web interface
+  & & \schedulebar & \schedulebar & & \\
+Evaluate answers and fix critical failures
+  & & & & \schedulebar & \\
+Pilot with users and hand over
+  & & & & & \schedulebar \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{minipage}
+\end{center}
 
-\NormalTok{    section Week 1}
-\NormalTok{    Agree scope, sources, access rules and test questions :scope, 2026{-}01{-}01, 7d}
-\NormalTok{    section Weeks 2–3}
-\NormalTok{    Build chatbot and web interface                     :build, after scope, 14d}
-\NormalTok{    section Week 4}
-\NormalTok{    Evaluate answers and fix critical failures          :evaluate, after build, 7d}
-\NormalTok{    section Week 5}
-\NormalTok{    Pilot with users and hand over                      :handover, after evaluate, 7d}
-\end{Highlighting}
-\end{Shaded}
+The chart shows relative weeks; the actual start date is to be agreed
+with the client.
 
-The chart uses a placeholder start date to show relative days across
-five weeks; the actual start date is to be agreed with the client.
-
-\subsection{Risk}\label{risk}
+\section{Risk}\label{risk}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi})}
@@ -408,7 +333,7 @@ five weeks; the actual start date is to be agreed with the client.
   \end{itemize}
 \end{enumerate}
 
-\subsection{Assumptions}\label{assumptions}
+\section{Assumptions}\label{assumptions}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi})}
@@ -427,11 +352,9 @@ five weeks; the actual start date is to be agreed with the client.
   concern.
 \end{enumerate}
 
-\subsection{Responsibilities}\label{responsibilities}
-
-RACI Matrix screenshot:
-
 \begin{landscape}
+
+\section{RACI Matrix}\label{raci-matrix}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.34}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.08}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.09}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.11}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.11}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.09}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.08}}>{\raggedright\arraybackslash}p{(\linewidth-14\tabcolsep)*\real{0.1}}@{}}\toprule
@@ -470,7 +393,7 @@ Client handover and supporting documentation & 1.6.2 & C &  & R & C &  & A \\
 \end{landscape}
 
 
-\subsection{Acceptance Criteria}\label{acceptance-criteria}
+\section{Acceptance Criteria}\label{acceptance-criteria}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi})}
@@ -749,7 +672,7 @@ page}\label{direct-customers-to-an-faq-page}
 \begin{itemize}
 \tightlist
 \item
-  Opportunity cost of \textgreater\textasciitilde£800k
+  Opportunity cost in excess of £1m
 \end{itemize}
 
 \section{Selected Option}\label{selected-option}
@@ -1054,8 +977,6 @@ Cumulative & -20,837.31 & 78,350.79 & 574,090.89 & 1,466,382.98 & 2,490,859.08 &
   Create AI assistant and embedded AI messages
 \item
   Create chat message entry
-\item
-\item
 \end{itemize}
 
 \section{Table}\label{table}
@@ -2802,8 +2723,7 @@ available, track spending and allow extra time for unexpected problems.
 \subsection{Video answer}
 \begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wireframe-video.png}\end{center}
 \end{landscape}
-\section{Design Reference}
-\url{https://www.figma.com/design/O314U99aRMM3hxPU1oXbZr/John-Jones-Printers?node-id=0-1}
+
 \chapter{Ethics}\label{ethics}
 
 \section{Public}\label{public}
@@ -2908,32 +2828,6 @@ All members of the team should avoid influencing others to breach the
 Code of Ethics, regardless of the financial or time constraints of the
 project.
 
-\chapter{Meeting Plan}\label{meeting-plan}
-
-PM: 2, 3, 5, 6 web dev: 1, 7, 9 Placement student (Developer): 4, 8, 10,
-11
-
-\section{Flow}\label{flow}
-
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi})}
-\tightlist
-\item
-  Introductions/hand shakes
-\item
-  ``We know that you want a chatbot, but can you tell us what you were
-  visualising in your mind?''
-\item
-  ask follow up questions not already answered (see
-  \hyperref[client-questions]{Client Questions})
-\item
-  speak about expected timeline
-\end{enumerate}
-
-\section{Summary}\label{summary-1}
-
-\section{Notes}\label{notes}
-
 \chapter{Meeting Minutes}\label{meeting-minutes}
 
 \section{Meeting details}\label{meeting-details}
@@ -2941,20 +2835,15 @@ PM: 2, 3, 5, 6 web dev: 1, 7, 9 Placement student (Developer): 4, 8, 10,
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Client:} Name to be confirmed; recorded in the original notes
-  as ``Johnathon Johnes''.
+  \textbf{Client:} Johnathon Johnes
 \item
-  \textbf{Meeting date:} Not recorded.
+  \textbf{Meeting date:} 30/09/2026
 \item
-  \textbf{Attendees:} Not recorded.
+  \textbf{Attendees:} Jake Barwell, Ali Abbas, Labib Ali Miah and Johnathon Johnes (client).
 \item
   \textbf{Purpose:} Discuss the client's objectives and expectations for
   an automated customer support system.
 \end{itemize}
-
-These notes summarise the client's stated intentions. They do not
-constitute an agreed delivery scope or a commitment to achieve the
-proposed staffing reductions.
 
 \section{Business context and
 objectives}\label{business-context-and-objectives}
@@ -3023,17 +2912,11 @@ After the initial system has been deployed, the client eventually
 intends to replace the remaining 10 support staff. This represents an
 eventual 100\% reduction in support staffing.
 
-No deadline was recorded for phase two. The role of technician fallback
-under this future operating model requires clarification, including
-whether technicians are separate from the support staff being replaced.
-
 \section{Items requiring
 confirmation}\label{items-requiring-confirmation}
 
 \begin{itemize}
 \tightlist
-\item
-  Confirm the client's name, meeting date and attendees.
 \item
   Confirm the initial delivery scope, including which of text, audio and
   video are required in phase one and how the system will serve
@@ -3064,10 +2947,89 @@ confirmation}\label{items-requiring-confirmation}
   deployment.
 \end{itemize}
 
-\section{Follow-up actions}\label{follow-up-actions}
+\appendix
 
-No action owners or deadlines were recorded. The clarification items
-above should be assigned to named owners and resolved before the
-delivery scope and acceptance criteria are finalised.
+\chapter{Client Questions}\label{client-questions}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\tightlist
+\item
+  What interaction formats do we want (text, audio, etc.)?
+\item
+  Does the £15,000 budget include operating costs?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If so, how should it be split?
+  \end{itemize}
+\item
+  What is the deadline for deploying the chatbot to production?
+\item
+  Which support queries and systems should it cover?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    What support content is available?
+  \end{itemize}
+\item
+  What are the current support costs and resolution times?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    How will we measure success (metrics)?
+  \end{itemize}
+\item
+  Who will approve the chatbot?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Who will maintain it after deployment?
+  \end{itemize}
+\item
+  What is the current volume of incoming client calls?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Do you have a list of FAQs?
+  \end{itemize}
+\item
+  What kind of outcomes are expected?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Have we missed any requirements?
+  \end{itemize}
+\item
+  Do you want to handle human fallback?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If so, do you have any strict criteria or process in mind for this?
+  \item
+    Do you have an organisational topology diagram we can use to
+    implement routing?
+  \end{itemize}
+\item
+  Do you have a dataset of past support interactions we can use to train
+  the model and evaluate the overall performance of the system?
+\item
+  Are you planning to host this on prem or outsource the hosting to
+  someone else?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Do you have any exisitng infrastructure or technology stack in
+    place?
+  \end{itemize}
+\end{enumerate}
 
 \end{document}
