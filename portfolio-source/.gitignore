@@ -2,8 +2,14 @@
 *.log
 *.out
 *.toc
+*.bbl
+*.bbl-SAVE-ERROR
+*.bcf
+*.bcf-SAVE-ERROR
+*.blg
+*.run.xml
 *.xdv
 *.synctex.gz
 portfolio.pdf
-portfolio.fdb_latexmk
-portfolio.fls
+*.fdb_latexmk
+*.fls

@@ -33,6 +33,11 @@
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \usepackage{pdflscape}
 \setcounter{tocdepth}{1}
+\usepackage[british]{babel}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa]{biblatex}
+\addbibresource{references.bib}
+\usepackage{setspace}
 \usepackage{bookmark}
 \usepackage{xurl}
 \urlstyle{same}
@@ -2509,59 +2514,59 @@ The main risks are wrong answers, exposed customer data, provider outages, overs
 
 \section{Public}\label{public}
 
-The project has a negative ethical impact on customers by sacrificing human connection and the high specificity of technical support for a potenitally lower quality automated system. The customers might be exposed to additional privacy risks or find the system harder to access, so we have an ethical resposibility to ensure the accessibility and security of the final implementation.
+The project has a negative ethical impact on customers by sacrificing human connection and the high specificity of technical support for a potenitally lower quality automated system~\parencite[on these risks, see][\enquote{Societal impact} section]{data-ai-ethics}. The customers might be exposed to additional privacy risks or find the system harder to access, so we have an ethical resposibility to ensure the accessibility and security of the final implementation~\parencite{gds-accessibility,ico-ai-security}.
 
 There are some instances however where we can deliver on our ethical contract with more success, by providing faster turn around times for support inquiries for a more global audience.
 
 \section{Employer (John Jones)}\label{employer-john-jones}
 
-During the rollout of this project, John Jones will have an ethical obligation to his existing staff during the layoff process. Since layoffs can cause significant financial hardship and put staff at risk of poverty or destitution, loose health insurance benefits and other dependencies, special care must be taken to handle this responsibility in an ethical manner. It is important that John Jones will provide staff with a notice period and support seeking alternative employment, and that staff have financial support such as unemployment benefits and redundancy pay available if required.
+During the rollout of this project, John Jones will have an ethical obligation to his existing staff during the layoff process. Since layoffs can cause significant financial hardship and put staff at risk of poverty or destitution, loose health insurance benefits and other dependencies, special care must be taken to handle this responsibility in an ethical manner. It is important that John Jones will provide staff with a notice period~\parencite{acas-notice} and support seeking alternative employment, and that staff have financial support such as unemployment benefits and redundancy pay available if required~\parencite{gov-redundancy}.
 
-Outside of the duty of care to employees, John Jones also has an ethical responsbility to customers to maintain and support the ongoing operations of the chatbot by ensuring the technical responses are accurate and up to date, that data is secure and that there is no discrimination.
+Outside of the duty of care to employees, John Jones also has an ethical responsbility to customers to maintain and support the ongoing operations of the chatbot by ensuring the technical responses are accurate and up to date, that data is secure and that there is no discrimination~\parencite[Principle 5]{ai-playbook}.
 
-If John Jones moves to a more international market, there is risk that the english only chatbot will cause indirect cultural discrimination though its inaccessibility to foreign speakers.
+If John Jones moves to a more international market, there is risk that the english only chatbot will cause indirect cultural discrimination though its inaccessibility to foreign speakers~\parencite[for guidance on language barriers, see][]{gds-inclusion}.
 
 \section{Product}\label{product}
 
-The project has an ethical obligation to ensure the product meets the acceptance criteria agreed for an acceptable cost. The chatbot should only answer the questions that it is capable of answering and not assume anything. The chatbot should ensure adequate: testing, debugging, documentation and review of software. When taking into consideration the future ethical impact of the software, we should ensure the chatbot is maintaniable.
+The project has an ethical obligation to ensure the product meets the acceptance criteria agreed for an acceptable cost. The chatbot should only answer the questions that it is capable of answering and not assume anything~\parencite[Principles 1 and 4]{ai-playbook}. The chatbot should ensure adequate: testing, debugging, documentation and review of software. When taking into consideration the future ethical impact of the software, we should ensure the chatbot is maintaniable~\parencite[clauses 3.01, 3.10--3.12 and 3.15]{se-code}.
 
 \section{Judgement}\label{judgement}
 
-All parties involved in the project have an ethical responsibility to support and maintain human values when making decisions. We should maintain professional objectivity and ensure that decisions are not influenced solely by the financial benefits of the project, but also take into consideration the impact on both customers and existing employees.
+All parties involved in the project have an ethical responsibility to support and maintain human values when making decisions. We should maintain professional objectivity and ensure that decisions are not influenced solely by the financial benefits of the project, but also take into consideration the impact on both customers and existing employees~\parencite[clauses 1.02, 4.01 and 4.03]{se-code}.
 
-All parties should avoid deceptive financial practices, such as double billing or misrepresenting the costs and expected financial benefits of the project. It is also important that any conflicts of interest that can't reasonably be avoided are disclosed to all relevant parties.
+All parties should avoid deceptive financial practices, such as double billing or misrepresenting the costs and expected financial benefits of the project. It is also important that any conflicts of interest that can't reasonably be avoided are disclosed to all relevant parties~\parencite[clauses 4.04--4.05]{se-code}.
 
-When making professional judgements throughout the project, we should be honest about the capabilities and limitations of the chatbot and ensure that the decisions being made do not compromise the security, accessibility or quality of the final product for the purpose of reducing costs.
+When making professional judgements throughout the project, we should be honest about the capabilities and limitations of the chatbot and ensure that the decisions being made do not compromise the security, accessibility or quality of the final product for the purpose of reducing costs~\parencite[clauses 1.03 and 6.07]{se-code}.
 
 \section{Management}\label{management}
 
-The management team should give John Jones realistic estimates of the cost of developing and running the chatbot, including AI API usage, maintenance and the support staff still needed for enquiries it cannot resolve. Any proposed savings should account for these ongoing costs. Reductions in support staff should not be promised before testing shows which customer enquiries the chatbot can handle accurately and how often human support is still required.
+The management team should give John Jones realistic estimates of the cost of developing and running the chatbot, including AI API usage, maintenance and the support staff still needed for enquiries it cannot resolve. Any proposed savings should account for these ongoing costs. Reductions in support staff should not be promised before testing shows which customer enquiries the chatbot can handle accurately and how often human support is still required~\parencites[clause 5.05]{se-code}[\enquote{Limitations of AI} and \enquote{User research for AI} sections]{ai-playbook}.
 
-Management should ensure that all team members understand their responsibilities and the relevant professional standards and organisational policies. Work should be allocated fairly, taking account of each person's skills and the support they need. Enough time should be provided for testing, documentation and reviewing the accuracy of the chatbot's responses, even when there is pressure to reduce costs or meet deadlines.
+Management should ensure that all team members understand their responsibilities and the relevant professional standards and organisational policies. Work should be allocated fairly, taking account of each person's skills and the support they need. Enough time should be provided for testing, documentation and reviewing the accuracy of the chatbot's responses, even when there is pressure to reduce costs or meet deadlines~\parencite[clauses 3.10--3.11 and 5.02--5.04]{se-code}.
 
-No member of the team should be asked to act against the Code of Ethics. Team members should be able to raise concerns about issues such as customer privacy, inaccurate technical advice or unrealistic deadlines without being punished. Any reported breach of the Code or organisational policies should be investigated fairly, giving those involved an opportunity to explain their actions.
+No member of the team should be asked to act against the Code of Ethics. Team members should be able to raise concerns about issues such as customer privacy, inaccurate technical advice or unrealistic deadlines without being punished. Any reported breach of the Code or organisational policies should be investigated fairly, giving those involved an opportunity to explain their actions~\parencite[clauses 5.10--5.12]{se-code}.
 
 \section{Profession}\label{profession}
 
-Throughout the project, we have an ethical responsibility to create a working environment that encourages all members of the team to act ethically and support one another. We should ensure that decisions are made in the best interests of the project and its stakeholders rather than promoting our own personal interests.
+Throughout the project, we have an ethical responsibility to create a working environment that encourages all members of the team to act ethically and support one another. We should ensure that decisions are made in the best interests of the project and its stakeholders rather than promoting our own personal interests~\parencite[clauses 6.01, 6.04--6.05]{se-code}.
 
-We also have a responsibility to promote public knowledge of the software engineering profession by being transparent about the capabilities and limitations of the AI chatbot, ensuring that customers have a realistic understanding of the technology.
+We also have a responsibility to promote public knowledge of the software engineering profession by being transparent about the capabilities and limitations of the AI chatbot, ensuring that customers have a realistic understanding of the technology~\parencite[clauses 6.02 and 6.07]{se-code}.
 
-All members of the development team should take responsibility for identifying, correcting and reporting errors within the software. This is particularly important for the chatbot as incorrect technical advice could cause further problems for customers. Any significant violations of the Code of Ethics should be reported to the appropriate authorities rather than being ignored for the purpose of meeting deadlines or reducing costs.
+All members of the development team should take responsibility for identifying, correcting and reporting errors within the software~\parencite[clause 6.08]{se-code}. This is particularly important for the chatbot as incorrect technical advice could cause further problems for customers. Any significant violations of the Code of Ethics should be reported to the appropriate authorities rather than being ignored for the purpose of meeting deadlines or reducing costs.
 
 \section{Colleagues}\label{colleagues}
 
-Throughout the project, we have an ethical responsibility to treat colleagues fairly and encourage one another to follow the Code of Ethics. We should share relevant knowledge, documentation and working practices so that all team members can contribute effectively. For the chatbot project, this includes helping colleagues understand how responses are generated, how customer information should be handled and when an enquiry should be passed to a human member of staff.
+Throughout the project, we have an ethical responsibility to treat colleagues fairly and encourage one another to follow the Code of Ethics. We should share relevant knowledge, documentation and working practices so that all team members can contribute effectively. For the chatbot project, this includes helping colleagues understand how responses are generated, how customer information should be handled and when an enquiry should be passed to a human member of staff~\parencite[clauses 7.01 and 7.06]{se-code}.
 
-We should support colleagues in developing their skills and ask for help when a task is outside our own expertise. Reviews of code, testing and project documents should provide constructive feedback based on the work itself. If a colleague identifies an inaccurate chatbot response or a weakness in the system, we should help investigate and resolve the issue without unfairly blaming them for raising it.
+We should support colleagues in developing their skills and ask for help when a task is outside our own expertise. Reviews of code, testing and project documents should provide constructive feedback based on the work itself. If a colleague identifies an inaccurate chatbot response or a weakness in the system, we should help investigate and resolve the issue without unfairly blaming them for raising it~\parencite[clauses 7.02, 7.04--7.05 and 7.08]{se-code}.
 
-All team members should receive full credit for their contributions to the project. We should acknowledge the work of others in shared documents and presentations, and avoid taking credit for work we did not complete. We should not unfairly damage a colleague's reputation or career prospects by withholding information, misrepresenting their contribution or excluding them from opportunities to learn.
+All team members should receive full credit for their contributions to the project. We should acknowledge the work of others in shared documents and presentations, and avoid taking credit for work we did not complete. We should not unfairly damage a colleague's reputation or career prospects by withholding information, misrepresenting their contribution or excluding them from opportunities to learn~\parencite[clauses 7.03 and 7.07]{se-code}.
 
 \section{Self}\label{self}
 
-Throughout the project, we have an ethical responsibility to further our knowledge of recent developments in AI and relevant professional standards. We should improve our ability to develop safe, reliable and useful software whilst ensuring that the documentation is accurate and informative to support the future maintenance of the chatbot.
+Throughout the project, we have an ethical responsibility to further our knowledge of recent developments in AI and relevant professional standards. We should improve our ability to develop safe, reliable and useful software whilst ensuring that the documentation is accurate and informative to support the future maintenance of the chatbot~\parencite[clauses 8.01--8.05]{se-code}.
 
-All members of the team should avoid influencing others to breach the Code of Ethics, regardless of the financial or time constraints of the project.
+All members of the team should avoid influencing others to breach the Code of Ethics, regardless of the financial or time constraints of the project~\parencite[clause 8.08]{se-code}.
 
 \chapter{Meeting Minutes}\label{meeting-minutes}
 
@@ -2650,6 +2655,11 @@ After the initial system has been deployed, the client eventually intends to rep
   Establish who will approve the system and who will maintain it after
   deployment.
 \end{itemize}
+
+\begingroup
+\doublespacing
+\printbibliography[heading=bibintoc,title={References}]
+\endgroup
 
 \appendix
 
