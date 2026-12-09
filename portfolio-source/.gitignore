@@ -5,3 +5,5 @@
 *.xdv
 *.synctex.gz
 portfolio.pdf
+portfolio.fdb_latexmk
+portfolio.fls
