@@ -18,11 +18,10 @@
 - Create a human escalation feature
 - Create AI assistant and embedded AI messages
 - Create chat message entry
-- 
-- 
 
 
-## Table
+
+## Tasks Table
 
 | No. | Predecessor        | Activity                                                | Days |
 |-----|--------------------|---------------------------------------------------------|------|
