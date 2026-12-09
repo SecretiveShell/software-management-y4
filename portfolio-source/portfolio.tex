@@ -483,7 +483,7 @@ The five-year cost is \textbf{£185,740.90}. The IT administrator accounts for a
 
 \subsection{Benefits}\label{benefits}
 
-Savings are measured against the current 50-person team at £12.71 per hour, 8 hours per day, 5 days per week and 52 weeks per year (approximately £26,437 per employee per year). The headcount reduction is phased over the appraisal period:
+Savings are measured against the current 50-person team at £12.71 per hour (the April 2026 National Living Wage for workers aged 21 and over~\parencite[\enquote{Current rates} section]{gov-wage-rates}), 8 hours per day, 5 days per week and 52 weeks per year (approximately £26,437 per employee per year). The headcount reduction is phased over the appraisal period:
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
@@ -554,6 +554,8 @@ The project recovers its start-up cost during Year 1, approximately three months
 \subsection{Assumptions and
 sensitivity}\label{assumptions-and-sensitivity}
 
+HM Treasury recommends allowing for optimism bias in estimated costs, benefits and duration, using evidence from similar projects~\parencite{hmt-optimism-bias}.
+
 \begin{itemize}
 \tightlist
 \item
@@ -562,16 +564,15 @@ sensitivity}\label{assumptions-and-sensitivity}
   not realised.
 \item
   Redundancy, severance and recruitment costs are not included in the
-  model. These would reduce the net benefit; office, equipment and other
-  overhead savings are also excluded, which offsets this to some extent.
+  model, which will reduce the net benefit. Office, equipment and other
+  overhead savings are also excluded, which will partially offset this.
 \item
-  The IT administrator is the largest recurring cost. If the role is
-  absorbed by existing staff, annual operating costs fall from around
-  £33,000 to around £3,800.
+  If John Jones already have an IT support team, annual operating costs 
+  fall from around £33,000 to around £3,800 as we can exclude that cost.
 \item
-  AI inference cost is highly insensitive to volume at the modelled
-  scale; even a tenfold increase in usage would add less than £700 per
-  year.
+  AI inference cost is highly insensitive to volume at the current scale,
+  and inference prices for comparable model performance fell substantially 
+  between 2022 and 2024~\parencite[\enquote{6. AI models become increasingly cheaper to use} section]{stanford-inference-costs}.
 \item
   Revenue from improved retention or upselling is not included, so the
   benefit case is limited to direct cost savings.
@@ -635,7 +636,7 @@ page}\label{direct-customers-to-an-faq-page}
 
 \section{Selected Option}\label{selected-option}
 
-Our client has decided to create an AI powered chatbot because it provides higher quality responses, has a lower operating margin and allows us to maintain an inhouse support system rather than outsourcing to another company, improving our resilience and reducing external dependencies.
+Our client has decided to create an AI powered chatbot because it provides higher quality responses, has a lower development margin and allows us to maintain an inhouse support system rather than outsourcing to another company, improving our resilience and reducing external dependencies.
 
 \section{Force Field}\label{force-field}
 
@@ -658,25 +659,25 @@ Once the project has been completed, the impacts will be:
 \begin{itemize}
 \tightlist
 \item
-  Working environment The working environment will change significantly
+  The working environment will change significantly
   as the number of staff will be reduced, so the remaining staff will
   work closer together and the culture inside may start to feel as a
   family.
 \item
-  Financially From a financial aspect, there will be a significant
+  From a financial aspect, there will be a significant
   amount of money saved, which means that John Jones can use that money
   in other areas to improve the business. One way could be to raise the
   salary's of the remaining staff to give them more responsibility, make
   them work harder and have more disposable income for them to enjoy.
 \item
-  Quality The quality of the customer service delivered will change in
+  The quality of the customer service delivered will change in
   the positive. This is because any common, simple questions can be
   answered quickly and with a very trained answer. If there are any
   other more complicated questions they can be answered by the few
   experts that still remain, meaning again they will get quality
   answers.
 \item
-  Efficiency The efficiency of the answers delivered once the project is
+  The efficiency of the answers delivered once the project is
   complete will improve because the chatbot will have the answers ready
   because of all the training that it has been through and can help a
   customer understand in the optimal way. Whereas if it was a random
@@ -684,7 +685,7 @@ Once the project has been completed, the impacts will be:
   areas than others, so may not necessarily answer all the questions
   well.
 \item
-  Customer satisfaction The customer satisfaction will definitely be
+  The customer satisfaction will definitely be
   impacted because there will be some people that just want to get
   straight to the point, meaning they will be more satisfied that the
   chatbot can quickly answer their questions. However, there will be
@@ -692,7 +693,7 @@ Once the project has been completed, the impacts will be:
   appreciate speaking with a human. This is not an issue as John Jones
   is not as concerned about this part.
 \item
-  Workload on remaining staff The workload on the remaining staff will
+  The workload on the remaining staff will
   be impacted. It will decrease because the chatbot can be used as a
   filter to only pass on the few complex questions, meaning that the
   staff won't have to deal with passing over questions to certain
@@ -800,6 +801,8 @@ Cumulative & -20,837.31 & 78,350.79 & 574,090.89 & 1,466,382.98 & 2,490,859.08 &
 
 
 \chapter{MoSCoW Analysis}\label{moscow-analysis}
+
+The categories below use the MoSCoW prioritisation method\parencite{abc-moscow}.
 
 \section{Must}\label{must}
 
@@ -1141,7 +1144,7 @@ Protection}\label{security-and-data-protection}
 
 \textbf{Derivation:} Based on the project's security requirements, the types of customer information being processed and applicable data protection obligations.
 
-\textbf{Quality/Completion Criteria:} The agreed security controls have been implemented and tested, customer information is handled appropriately, and identified critical security issues are resolved before deployment.
+\textbf{Quality/Completion Criteria:} The agreed security controls have been implemented and tested, customer information is handled appropriately, and identified critical security issues are resolved before deployment~\parencite[\enquote{Secure your infrastructure} and \enquote{Release AI responsibly} sections]{ncsc-ai-deployment}.
 
 \subsection{16. Usage and Cost
 Monitoring}\label{usage-and-cost-monitoring}
@@ -1446,6 +1449,8 @@ Transition & 0.4 & 0.5 & 1 & \$1346 \\
 \chapter{Risk Management}\label{risk-management}
 
 \section{Risk Register}\label{risk-register}
+
+The Orange Book provides guidance on assessing risk likelihood and consequences and reviewing the effectiveness of controls~\parencite[Annex 5]{hmt-orange-book}.
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
@@ -2376,7 +2381,7 @@ The project manager keeps the work on schedule, the web developer leads developm
 
 \section{Quality requirements}\label{quality-requirements}
 
-The chatbot must give accurate answers, pass enquiries it cannot handle to human support, and protect customer information. Before acceptance testing, the team and client will agree how accurate and fast it needs to be, how much downtime is acceptable, and what accessibility requirements it must meet.
+The chatbot must give accurate answers, pass enquiries it cannot handle to human support, and protect customer information. Before acceptance testing, the team and client will agree how accurate and fast it needs to be, how much downtime is acceptable, and what accessibility requirements it must meet~\parencite[principle 1]{home-office-testing}.
 
 \section{Quality management
 responsibilities}\label{quality-management-responsibilities}
@@ -2390,7 +2395,7 @@ Team members will review each other's code and check the chatbot's behaviour and
 
 \section{Testing}\label{testing}
 
-The team will test individual components, text and voice conversations, handovers to human support, accessibility and security, including what happens with invalid inputs, heavy usage or service outages. They will repeat relevant tests after changes, and the client and a sample of users will try agreed support scenarios before release.
+The team will test individual components, text and voice conversations, handovers to human support, accessibility and security, including what happens with invalid inputs, heavy usage or service outages. They will repeat relevant tests after changes~\parencite[\enquote{Follow a secure by design approach to updates} section]{ncsc-ai-maintenance}, and the client and a sample of users will try agreed support scenarios before release~\parencite[principles 2--5]{home-office-testing}.
 
 \section{Project risks}\label{project-risks}
 
