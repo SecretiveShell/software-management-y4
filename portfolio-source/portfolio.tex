@@ -32,6 +32,8 @@
 \setlength{\emergencystretch}{3em}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \usepackage{pdflscape}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
 \setcounter{tocdepth}{1}
 \usepackage[british]{babel}
 \usepackage{csquotes}
@@ -1393,7 +1395,7 @@ Effort adjustment factor & 0.16 \\
 Size exponent & 0.9365 \\
 Schedule exponent & 0.285 \\
 Software maintenance & Off \\
-Monte Carlo & Off \\
+Monte Carlo & On \\
 Automatic calculation & On \\
 \bottomrule\end{tabular}
 \end{center}
@@ -1442,7 +1444,10 @@ Transition & 0.4 & 0.5 & 1 & \$1346 \\
 
 \clearpage
 \subsection{Software effort distribution and confidence levels}
-\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{cocomo-original-chart.png}\end{center}
+
+The charts below show the software effort distribution and confidence levels calculated using Monte Carlo simulation.
+
+\input{cocomo-effort-charts.tex}
 
 \begin{landscape}
 
