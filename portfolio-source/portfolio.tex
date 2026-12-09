@@ -2339,24 +2339,13 @@ Defect & A fault that causes the system to behave incorrectly or fail to
 meet an agreed requirement. \\
 Test case & A defined input, set of steps and expected result used to
 check a specific behaviour or requirement. \\
-Regression testing & Repeating relevant tests after a change to check
-that existing functionality still works. \\
 User acceptance testing (UAT) & Testing by the client or representative
 users to confirm that the chatbot meets the agreed business needs. \\
-Load testing & Testing the chatbot under expected and increased demand
-to assess response times, stability and capacity. \\
-Answer accuracy & The proportion of evaluated answers judged correct
-against agreed support information and marking criteria. \\
-Hallucination & An AI-generated statement that presents invented or
-unsupported information as fact. \\
 Human escalation & Passing an enquiry to a human support worker when the
 chatbot cannot resolve it reliably or the enquiry requires human
 judgement. \\
 Fallback & An alternative support route, such as an independent FAQ page
 or human support, when the chatbot is unavailable or cannot help. \\
-Response time & The elapsed time between a user submitting an enquiry
-and the chatbot returning a response; tests must specify whether this
-means the first output or the complete answer. \\
 Availability & The proportion of an agreed measurement period during
 which the chatbot is operational and accessible. \\
 Accessibility & The extent to which people with different abilities and
@@ -2413,20 +2402,20 @@ The main risks are wrong answers, exposed customer data, provider outages, overs
   \begin{itemize}
   \tightlist
   \item
-    we will used a fixed set of evaluation prompts and validate the
+    We will use a fixed set of evaluation prompts and validate that the
     responses are accurate
   \item
-    we will require this dataset to be built in advance, and a
+    We will require this dataset to be built in advance, and a
     functional deployed staging environment
   \item
-    this will validate the requirement that the chatbot provides high
+    This will validate the requirement that the chatbot provides high
     quality customer support by checking if questions are answered
     properly
   \item
-    this goal must be completed before delivery of the system to the
+    This goal must be completed before delivery of the system to the
     client
   \item
-    the TDA is resposible for architecting a system capable of providing
+    The technical design authority is responsible for architecting a system capable of providing
     the required level of customer support
   \end{itemize}
 \item
@@ -2435,7 +2424,7 @@ The main risks are wrong answers, exposed customer data, provider outages, overs
   \begin{itemize}
   \tightlist
   \item
-    we will evaluate the API integration
+    We will evaluate the API integration
   \end{itemize}
 \end{enumerate}
 
