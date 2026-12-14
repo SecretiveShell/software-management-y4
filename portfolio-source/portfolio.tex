@@ -55,6 +55,8 @@
   pdfcreator={LaTeX via pandoc}}
 
 
+\input{raid-entry.tex}
+
 \begin{document}
 \begin{titlepage}
 \thispagestyle{empty}
@@ -1735,623 +1737,669 @@ Open risks ordered by RPN; high-impact risks still need independent review.
 19 & Risk of not meeting customer requirements & 45 \\
 44 & Risk of misunderstanding customer requirements & 45 \\
 \end{longtable}\endgroup
+\clearpage
 \section{Complete RAID Log}
-\subsection*{Item 1 — Issue}
-\textbf{Description:} Hardware cost increases due to AI
-
-\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Higher procurement costs may exceed the hardware budget or reduce available equipment.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Certain
-
-\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 15
-
-\textbf{Response:} Proposed: refresh supplier quotes, review essential hardware needs and agree a procurement contingency.
-
-\medskip\hrule\medskip
-\subsection*{Item 2 — Dependency}
-\textbf{Description:} Server hosting provider
-
-\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Hosting service is required to deploy and operate the chatbot.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: confirm hosting requirements, service availability, access and an alternative deployment option.
-
-\medskip\hrule\medskip
-\subsection*{Item 3 — Issue}
-\textbf{Description:} Placement student is not always available due to uni work
-
-\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Reduced developer availability limits capacity and may delay milestones.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Certain
-
-\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 15
-
-\textbf{Response:} Proposed: plan work around university commitments and reassign time-critical tasks when necessary.
-
-\medskip\hrule\medskip
-\subsection*{Item 4 — Dependency}
-\textbf{Description:} AI inference provider
-
-\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Inference service is required to generate chatbot responses.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: confirm API access, service limits, billing and a tested fallback provider.
-
-\medskip\hrule\medskip
-\subsection*{Item 5 — Assumption}
-\textbf{Description:} AI inference provider will remain available for the duration of the project
-
-\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} An inference outage would interrupt chatbot responses and require failover.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: monitor provider availability and test failover to an alternative provider.
-
-\medskip\hrule\medskip
-\subsection*{Item 6 — Dependency}
-\textbf{Description:} Reliable client communication
-
-\textbf{Category:} Communication\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Delayed or unclear client decisions may block development and acceptance.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
-
-\textbf{Response:} Proposed: agree a client contact, response times, decision log and escalation route.
-
-\medskip\hrule\medskip
-\subsection*{Item 7 — Assumption}
-\textbf{Description:} server host is reliable and will not have major outages during the deployment of the project
-
-\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Hosting outages may make the chatbot unavailable and delay deployment.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: monitor uptime and test backup and recovery procedures.
-
-\medskip\hrule\medskip
-\subsection*{Item 9 — Issue}
-\textbf{Description:} Placement student's skill and experience gaps require on-the-job training by the web developer, reducing development capacity and potentially delaying delivery.
-
-\textbf{Category:} Skills and expertise\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Training consumes senior developer capacity and may delay delivery or introduce defects.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Certain
-
-\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 25
-
-\textbf{Response:} Proposed: schedule mentoring, assign work to demonstrated skills and account for training time.
-
-\medskip\hrule\medskip
-\subsection*{Item 10 — Assumption}
-\textbf{Description:} AI inference provider will continue to expose a compatible API for the duration of the project
-
-\textbf{Category:} API compatibility\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} API incompatibility may break integrations and require unplanned changes.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
-
-\textbf{Response:} Proposed: pin supported API versions and run integration checks before provider changes.
-
-\medskip\hrule\medskip
-\subsection*{Item 12 — Assumption}
-\textbf{Description:} Software team will not have a major illness during the development portion of the project - there will be no large scale socioeconomic changes during the duration of the project (covid pandemic, long term power grid instability)
-
-\textbf{Category:} Business continuity\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Staff absence or wider disruption may reduce capacity and interrupt delivery.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 24
-
-\textbf{Response:} Proposed: review staffing contingency, share project knowledge and retain schedule buffer.
-
-\medskip\hrule\medskip
-\subsection*{Item 13 — Assumption}
-\textbf{Description:}  customer will be available to provide timely input and feedback during development
-
-\textbf{Category:} Communication\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Late client feedback may cause rework and delay acceptance.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: schedule regular feedback sessions and agree approval deadlines.
-
-\medskip\hrule\medskip
-\subsection*{Item 14 — Assumption}
-\textbf{Description:} no sudden legislative changes will impact the project
-
-\textbf{Category:} Compliance\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Changed legal requirements may require redesign, additional controls or increased costs.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: review relevant requirements at design and release checkpoints; escalate changes for assessment.
-
-\medskip\hrule\medskip
-\subsection*{Item 15 — Assumption}
-\textbf{Description:}  our developer staff will not seek to terminate their employment until the project has completed
-
-\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Staff departures may remove project knowledge and reduce delivery capacity.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: document the system, share critical knowledge and prepare handover arrangements.
-
-\medskip\hrule\medskip
-\subsection*{Item 16 — Assumption}
-\textbf{Description:} the client follows through on their commitment to provide seed data, and that seed data is in a computationally readable format
-
-\textbf{Category:} Data quality\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Late or unreadable seed data may block ingestion, testing and useful responses.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 30
-
-\textbf{Response:} Proposed: agree the data owner, delivery date, file format and ingestion acceptance checks.
-
-\medskip\hrule\medskip
-\subsection*{Item 17 — Assumption}
-\textbf{Description:} change management cost of £5,000 for the initial rollout/training, then £1,000/year refresher/process overhead to deploy
-
-\textbf{Category:} Change management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Underestimated training and rollout costs may exceed the change-management budget.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
-
-\textbf{Response:} Proposed: validate the cost estimate with the client and confirm rollout and refresher-training scope.
-
-\medskip\hrule\medskip
-\subsection*{Item 18 — Risk}
-\textbf{Description:} Team might not operate well and achieve the goal
-
-\textbf{Category:} Team\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Poor collaboration may cause rework, missed tasks and failure to deliver agreed outcomes.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
-
-\textbf{Response:} Ensure workplace professionalism standards
-
-\medskip\hrule\medskip
-\subsection*{Item 19 — Risk}
-\textbf{Description:} Risk of not meeting customer requirements
-
-\textbf{Category:} Requirements\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Unmet acceptance criteria may cause rejection, rework or project cancellation.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 45
-
-\textbf{Response:} Ensure client is involved in many stages of development
-
-\medskip\hrule\medskip
-\subsection*{Item 20 — Risk}
-\textbf{Description:} Risk of poor customer communication
-
-\textbf{Category:} Communication\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Misunderstood or delayed client decisions may produce incorrect requirements and rework.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
-
-\textbf{Response:} Ask clarifying questions with clear answers
-
-\medskip\hrule\medskip
-\subsection*{Item 21 — Risk}
-\textbf{Description:} Risk of budget overrun
-
-\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Expenditure may exceed approved funding, forcing scope reductions or additional funding.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
-
-\textbf{Response:} Allocate finanical buffer of 20\% of budget
-
-\medskip\hrule\medskip
-\subsection*{Item 22 — Risk}
-\textbf{Description:} Risk of external inference provider outage (openai)
-
-\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Inference outages may prevent the chatbot from answering users.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 30
-
-\textbf{Response:} Have a failover openai api compatible provider
-
-\medskip\hrule\medskip
-\subsection*{Item 23 — Risk}
-\textbf{Description:} Risk of poor quality answers to client questions
-
-\textbf{Category:} Quality\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Incorrect or unhelpful answers may reduce user trust and increase manual support work.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 36
-
-\textbf{Response:} A/B testing with common issues
-
-\medskip\hrule\medskip
-\subsection*{Item 24 — Risk}
-\textbf{Description:} Risk of poor quality initial seed data when constructing the answers
-
-\textbf{Category:} Data quality\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Poor source data may cause inaccurate, incomplete or misleading chatbot answers.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
-
-\textbf{Response:} Filter low quality data when building the system, augment data with external LLM
-
-\medskip\hrule\medskip
-\subsection*{Item 25 — Risk}
-\textbf{Description:} Risk of missing project delivery deadline
-
-\textbf{Category:} Schedule\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Late delivery may delay client benefits and breach agreed milestones.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 12
-
-\textbf{Response:} Allocate buffer for unexpected delays
-
-\medskip\hrule\medskip
-\subsection*{Item 26 — Risk}
-\textbf{Description:} Risk of artifact delivery and deployment issues or incompatibilities
-
-\textbf{Category:} Deployment\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Incompatible deployment artifacts may prevent installation or interrupt rollout.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 12
-
-\textbf{Response:} Use a standardised delivery mechanism (OCI containers)
-
-\medskip\hrule\medskip
-\subsection*{Item 27 — Risk}
-\textbf{Description:} Security weaknesses or vulnerabilities in the delivered application may expose client data or compromise the service.
-
-\textbf{Category:} Security\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Application vulnerabilities may expose confidential data or allow unauthorised access.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 60
-
-\textbf{Response:} Keep security-critical libraries up to date; consider security during design and apply separation of concerns to limit impact.
-
-\medskip\hrule\medskip
-\subsection*{Item 28 — Risk}
-\textbf{Description:} Risk of underestimating the scale of load on the platform
-
-\textbf{Category:} Performance and scalability\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Unexpected demand may increase latency, errors and service outages.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 27
-
-\textbf{Response:} Load test with an additional margin of RPS, and ensure the platform can scale horizontally across nodes
-
-\medskip\hrule\medskip
-\subsection*{Item 29 — Risk}
-\textbf{Description:} Scope creep and changing or previously hidden customer requirements may add features and rework during development.
-
-\textbf{Category:} Scope / Requirements\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Additional requirements may increase cost, rework and delivery time.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} High
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 60
-
-\textbf{Response:} Create and sign a formal project brief with explicit scope.
-
-\medskip\hrule\medskip
-\subsection*{Item 30 — Risk}
-\textbf{Description:} Risk of missing tooling required to develop project (vscode, neovim etc)
-
-\textbf{Category:} Development tooling\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Missing development tools may block implementation or create inconsistent environments.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 1\quad\textbf{RPN:} 10
-
-\textbf{Response:} Ensure required tools are installed on the developer's computer prior to development
-
-\medskip\hrule\medskip
-\subsection*{Item 31 — Risk}
-\textbf{Description:} Risk of misallocating work amongst team members
-
-\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Uneven or unsuitable assignments may create bottlenecks and reduce delivery quality.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 20
-
-\textbf{Response:} Ensure all developers have a similar amount of story points and have work that fits their expertise
-
-\medskip\hrule\medskip
-\subsection*{Item 32 — Risk}
-\textbf{Description:} Risk of openai increasing costs of inference
-
-\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Higher inference prices may increase operating costs and reduce affordability.
-
-\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 4
-
-\textbf{Response:} Utilise an alternative inference provider/model
-
-\medskip\hrule\medskip
-\subsection*{Item 33 — Risk}
-\textbf{Description:} Risk of server host increasing price of VPS instances (hetzner)
-
-\textbf{Category:} Financial\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Higher hosting prices may increase recurring operating costs.
-
-\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 4
-
-\textbf{Response:} Utilise an alternative hosting provider
-
-\medskip\hrule\medskip
-\subsection*{Item 34 — Risk}
-\textbf{Description:} Risk of outage with external 3rd party VPS provider (hetzner)
-
-\textbf{Category:} Third-party dependency\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Hosting outages may make the application and its data inaccessible.
-
-\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 6
-
-\textbf{Response:} Utilise uptime monitoring such as uptime kuma to detect and respond to outages
-
-\medskip\hrule\medskip
-\subsection*{Item 35 — Risk}
-\textbf{Description:} Risk of potential GDPR violations if people supply personal data
-
-\textbf{Category:} Compliance\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Improper personal-data handling may require remediation and undermine user trust.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 40
-
-\textbf{Response:} Consider GDPR compliance during design and ensure we have a legal contact on the website
-
-\medskip\hrule\medskip
-\subsection*{Item 36 — Risk}
-\textbf{Description:} Risk of failing to meet accessibility standards
-
-\textbf{Category:} Accessibility\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Inaccessible interfaces may prevent some users from using the chatbot.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 18
-
-\textbf{Response:} Consider accesibility during design and use lighthouse testing
-
-\medskip\hrule\medskip
-\subsection*{Item 37 — Risk}
-\textbf{Description:} Risk of biased or unrepresentative user testing results
-
-\textbf{Category:} Quality assurance\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Unrepresentative tests may conceal usability and quality problems until release.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 18
-
-\textbf{Response:} Use random samples of users when testing, and ensure a diverse representative sample
-
-\medskip\hrule\medskip
-\subsection*{Item 38 — Risk}
-\textbf{Description:} Risk of poor database backup implementation
-
-\textbf{Category:} Data protection and recovery\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Unusable backups may prevent restoration of lost or corrupted data.
-
-\textbf{Impact rating:} Low\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 12
-
-\textbf{Response:} Test the backup recovery plan in a staging environment and prior to launch of the application
-
-\medskip\hrule\medskip
-\subsection*{Item 39 — Risk}
-\textbf{Description:} Risk of poor disaster recovery plan
-
-\textbf{Category:} Business continuity\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} An ineffective recovery plan may prolong outages and increase data loss.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 40
-
-\textbf{Response:} Test disaster recovery plan with simulated outages
-
-\medskip\hrule\medskip
-\subsection*{Item 40 — Risk}
-\textbf{Description:} Risk of poor software visibility and observability
-
-\textbf{Category:} Operations\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Missing telemetry may prevent detection and diagnosis of failures and poor answers.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} High
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 80
-
-\textbf{Response:} Create grafana dashboards and utilise them during development
-
-\medskip\hrule\medskip
-\subsection*{Item 41 — Risk}
-\textbf{Description:} Team members might be unavailable do to ilness or external obligations
-
-\textbf{Category:} Resource management\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Unexpected absence may reduce capacity and delay milestones.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 24
-
-\textbf{Response:} Reallocate work to other team members and utilise the buffer zone
-
-\medskip\hrule\medskip
-\subsection*{Item 42 — Risk}
-\textbf{Description:} Staff might lack skills in chosen tech stack (we have placement student as an eng)
-
-\textbf{Category:} Skills and expertise\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Skills gaps may slow development, introduce defects and increase training effort.
-
-\textbf{Impact rating:} Low\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 6
-
-\textbf{Response:} Chose a tech stack we are familiar with
-
-\medskip\hrule\medskip
-\subsection*{Item 43 — Risk}
-\textbf{Description:} Estimations might be inaccurate
-
-\textbf{Category:} Planning and estimation\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Inaccurate estimates may produce unrealistic schedules and budget overruns.
-
-\textbf{Impact rating:} Medium\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 2\quad\textbf{RPN:} 12
-
-\textbf{Response:} Utilise the allocated buffer zone to account for any inaccuracies, and use proven estimation models like COCOMO
-
-\medskip\hrule\medskip
-\subsection*{Item 44 — Risk}
-\textbf{Description:} Risk of misunderstanding customer requirements
-
-\textbf{Category:} Requirements\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Incorrect interpretation of requirements may produce unsuitable functionality and rework.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Medium
-
-\textbf{Detection difficulty (1–5):} 3\quad\textbf{RPN:} 45
-
-\textbf{Response:} Create a signed project brief with scope
-
-\medskip\hrule\medskip
-\subsection*{Item 46 — Risk}
-\textbf{Description:} Risk of supply chain attacks on critical dependencies
-
-\textbf{Category:} Security\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} Compromised dependencies may introduce malicious code or expose client data.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Very Low
-
-\textbf{Detection difficulty (1–5):} 5\quad\textbf{RPN:} 25
-
-\textbf{Response:} Only use dependencies with large commerical backing and published > 1 week ago
-
-\medskip\hrule\medskip
-\subsection*{Item 48 — Risk}
-\textbf{Description:} Risk of vulnerability in the underlying VPS software
-
-\textbf{Category:} Security\quad\textbf{Owner:} Unassigned\quad\textbf{Status:} Open
-
-\textbf{Impact:} VPS vulnerabilities may allow host compromise, service disruption or data exposure.
-
-\textbf{Impact rating:} High\quad\textbf{Probability:} Low
-
-\textbf{Detection difficulty (1–5):} 4\quad\textbf{RPN:} 40
-
-\textbf{Response:} Ensure the VPS operating system is up to date when setting up the server, and use rootless docker deployments
-
-\medskip\hrule\medskip
+\label{complete-raid-log}
+
+\raiditem{
+  id={1},
+  type={Issue},
+  description={Hardware cost increases due to AI},
+  category={Financial},
+  owner={Unassigned},
+  status={Open},
+  impact={Higher procurement costs may exceed the hardware budget or reduce available equipment.},
+  rating={Medium},
+  probability={Certain},
+  detection={1},
+  rpn={15},
+  response={Proposed: refresh supplier quotes, review essential hardware needs and agree a procurement contingency.}
+}
+
+\raiditem{
+  id={2},
+  type={Dependency},
+  description={Server hosting provider},
+  category={Third-party dependency},
+  owner={Unassigned},
+  status={Open},
+  impact={Hosting service is required to deploy and operate the chatbot.},
+  rating={High},
+  probability={Low},
+  detection={3},
+  rpn={30},
+  response={Proposed: confirm hosting requirements, service availability, access and an alternative deployment option.}
+}
+
+\raiditem{
+  id={3},
+  type={Issue},
+  description={Placement student is not always available due to uni work},
+  category={Resource management},
+  owner={Unassigned},
+  status={Open},
+  impact={Reduced developer availability limits capacity and may delay milestones.},
+  rating={Medium},
+  probability={Certain},
+  detection={1},
+  rpn={15},
+  response={Proposed: plan work around university commitments and reassign time-critical tasks when necessary.}
+}
+
+\raiditem{
+  id={4},
+  type={Dependency},
+  description={AI inference provider},
+  category={Third-party dependency},
+  owner={Unassigned},
+  status={Open},
+  impact={Inference service is required to generate chatbot responses.},
+  rating={High},
+  probability={Low},
+  detection={3},
+  rpn={30},
+  response={Proposed: confirm API access, service limits, billing and a tested fallback provider.}
+}
+
+\raiditem{
+  id={5},
+  type={Assumption},
+  description={AI inference provider will remain available for the duration of the project},
+  category={Third-party dependency},
+  owner={Unassigned},
+  status={Open},
+  impact={An inference outage would interrupt chatbot responses and require failover.},
+  rating={High},
+  probability={Low},
+  detection={3},
+  rpn={30},
+  response={Proposed: monitor provider availability and test failover to an alternative provider.}
+}
+
+\raiditem{
+  id={6},
+  type={Dependency},
+  description={Reliable client communication},
+  category={Communication},
+  owner={Unassigned},
+  status={Open},
+  impact={Delayed or unclear client decisions may block development and acceptance.},
+  rating={High},
+  probability={Low},
+  detection={2},
+  rpn={20},
+  response={Proposed: agree a client contact, response times, decision log and escalation route.}
+}
+
+\raiditem{
+  id={7},
+  type={Assumption},
+  description={server host is reliable and will not have major outages during the deployment of the project},
+  category={Third-party dependency},
+  owner={Unassigned},
+  status={Open},
+  impact={Hosting outages may make the chatbot unavailable and delay deployment.},
+  rating={High},
+  probability={Low},
+  detection={3},
+  rpn={30},
+  response={Proposed: monitor uptime and test backup and recovery procedures.}
+}
+
+\raiditem{
+  id={9},
+  type={Issue},
+  description={Placement student's skill and experience gaps require on-the-job training by the web developer, reducing development capacity and potentially delaying delivery.},
+  category={Skills and expertise},
+  owner={Unassigned},
+  status={Open},
+  impact={Training consumes senior developer capacity and may delay delivery or introduce defects.},
+  rating={High},
+  probability={Certain},
+  detection={1},
+  rpn={25},
+  response={Proposed: schedule mentoring, assign work to demonstrated skills and account for training time.}
+}
+
+\raiditem{
+  id={10},
+  type={Assumption},
+  description={AI inference provider will continue to expose a compatible API for the duration of the project},
+  category={API compatibility},
+  owner={Unassigned},
+  status={Open},
+  impact={API incompatibility may break integrations and require unplanned changes.},
+  rating={High},
+  probability={Low},
+  detection={2},
+  rpn={20},
+  response={Proposed: pin supported API versions and run integration checks before provider changes.}
+}
+
+\raiditem{
+  id={12},
+  type={Assumption},
+  description={Software team will not have a major illness during the development portion of the project - there will be no large scale socioeconomic changes during the duration of the project (covid pandemic, long term power grid instability)},
+  category={Business continuity},
+  owner={Unassigned},
+  status={Open},
+  impact={Staff absence or wider disruption may reduce capacity and interrupt delivery.},
+  rating={Medium},
+  probability={Low},
+  detection={4},
+  rpn={24},
+  response={Proposed: review staffing contingency, share project knowledge and retain schedule buffer.}
+}
+
+\raiditem{
+  id={13},
+  type={Assumption},
+  description={customer will be available to provide timely input and feedback during development},
+  category={Communication},
+  owner={Unassigned},
+  status={Open},
+  impact={Late client feedback may cause rework and delay acceptance.},
+  rating={High},
+  probability={Medium},
+  detection={2},
+  rpn={30},
+  response={Proposed: schedule regular feedback sessions and agree approval deadlines.}
+}
+
+\raiditem{
+  id={14},
+  type={Assumption},
+  description={no sudden legislative changes will impact the project},
+  category={Compliance},
+  owner={Unassigned},
+  status={Open},
+  impact={Changed legal requirements may require redesign, additional controls or increased costs.},
+  rating={High},
+  probability={Low},
+  detection={3},
+  rpn={30},
+  response={Proposed: review relevant requirements at design and release checkpoints; escalate changes for assessment.}
+}
+
+\raiditem{
+  id={15},
+  type={Assumption},
+  description={our developer staff will not seek to terminate their employment until the project has completed},
+  category={Resource management},
+  owner={Unassigned},
+  status={Open},
+  impact={Staff departures may remove project knowledge and reduce delivery capacity.},
+  rating={High},
+  probability={Low},
+  detection={3},
+  rpn={30},
+  response={Proposed: document the system, share critical knowledge and prepare handover arrangements.}
+}
+
+\raiditem{
+  id={16},
+  type={Assumption},
+  description={the client follows through on their commitment to provide seed data, and that seed data is in a computationally readable format},
+  category={Data quality},
+  owner={Unassigned},
+  status={Open},
+  impact={Late or unreadable seed data may block ingestion, testing and useful responses.},
+  rating={High},
+  probability={Medium},
+  detection={2},
+  rpn={30},
+  response={Proposed: agree the data owner, delivery date, file format and ingestion acceptance checks.}
+}
+
+\raiditem{
+  id={17},
+  type={Assumption},
+  description={change management cost of £5,000 for the initial rollout/training, then £1,000/year refresher/process overhead to deploy},
+  category={Change management},
+  owner={Unassigned},
+  status={Open},
+  impact={Underestimated training and rollout costs may exceed the change-management budget.},
+  rating={Medium},
+  probability={Medium},
+  detection={3},
+  rpn={27},
+  response={Proposed: validate the cost estimate with the client and confirm rollout and refresher-training scope.}
+}
+
+\raiditem{
+  id={18},
+  type={Risk},
+  description={Team might not operate well and achieve the goal},
+  category={Team},
+  owner={Unassigned},
+  status={Open},
+  impact={Poor collaboration may cause rework, missed tasks and failure to deliver agreed outcomes.},
+  rating={Medium},
+  probability={Medium},
+  detection={3},
+  rpn={27},
+  response={Ensure workplace professionalism standards}
+}
+
+\raiditem{
+  id={19},
+  type={Risk},
+  description={Risk of not meeting customer requirements},
+  category={Requirements},
+  owner={Unassigned},
+  status={Open},
+  impact={Unmet acceptance criteria may cause rejection, rework or project cancellation.},
+  rating={High},
+  probability={Medium},
+  detection={3},
+  rpn={45},
+  response={Ensure client is involved in many stages of development}
+}
+
+\raiditem{
+  id={20},
+  type={Risk},
+  description={Risk of poor customer communication},
+  category={Communication},
+  owner={Unassigned},
+  status={Open},
+  impact={Misunderstood or delayed client decisions may produce incorrect requirements and rework.},
+  rating={High},
+  probability={Low},
+  detection={2},
+  rpn={20},
+  response={Ask clarifying questions with clear answers}
+}
+
+\raiditem{
+  id={21},
+  type={Risk},
+  description={Risk of budget overrun},
+  category={Financial},
+  owner={Unassigned},
+  status={Open},
+  impact={Expenditure may exceed approved funding, forcing scope reductions or additional funding.},
+  rating={High},
+  probability={Low},
+  detection={2},
+  rpn={20},
+  response={Allocate finanical buffer of 20\% of budget}
+}
+
+\raiditem{
+  id={22},
+  type={Risk},
+  description={Risk of external inference provider outage (openai)},
+  category={Third-party dependency},
+  owner={Unassigned},
+  status={Open},
+  impact={Inference outages may prevent the chatbot from answering users.},
+  rating={High},
+  probability={Low},
+  detection={3},
+  rpn={30},
+  response={Have a failover openai api compatible provider}
+}
+
+\raiditem{
+  id={23},
+  type={Risk},
+  description={Risk of poor quality answers to client questions},
+  category={Quality},
+  owner={Unassigned},
+  status={Open},
+  impact={Incorrect or unhelpful answers may reduce user trust and increase manual support work.},
+  rating={Medium},
+  probability={Medium},
+  detection={4},
+  rpn={36},
+  response={A/B testing with common issues}
+}
+
+\raiditem{
+  id={24},
+  type={Risk},
+  description={Risk of poor quality initial seed data when constructing the answers},
+  category={Data quality},
+  owner={Unassigned},
+  status={Open},
+  impact={Poor source data may cause inaccurate, incomplete or misleading chatbot answers.},
+  rating={Medium},
+  probability={Medium},
+  detection={3},
+  rpn={27},
+  response={Filter low quality data when building the system, augment data with external LLM}
+}
+
+\raiditem{
+  id={25},
+  type={Risk},
+  description={Risk of missing project delivery deadline},
+  category={Schedule},
+  owner={Unassigned},
+  status={Open},
+  impact={Late delivery may delay client benefits and breach agreed milestones.},
+  rating={Medium},
+  probability={Low},
+  detection={2},
+  rpn={12},
+  response={Allocate buffer for unexpected delays}
+}
+
+\raiditem{
+  id={26},
+  type={Risk},
+  description={Risk of artifact delivery and deployment issues or incompatibilities},
+  category={Deployment},
+  owner={Unassigned},
+  status={Open},
+  impact={Incompatible deployment artifacts may prevent installation or interrupt rollout.},
+  rating={Medium},
+  probability={Low},
+  detection={2},
+  rpn={12},
+  response={Use a standardised delivery mechanism (OCI containers)}
+}
+
+\raiditem{
+  id={27},
+  type={Risk},
+  description={Security weaknesses or vulnerabilities in the delivered application may expose client data or compromise the service.},
+  category={Security},
+  owner={Unassigned},
+  status={Open},
+  impact={Application vulnerabilities may expose confidential data or allow unauthorised access.},
+  rating={High},
+  probability={Medium},
+  detection={4},
+  rpn={60},
+  response={Keep security-critical libraries up to date; consider security during design and apply separation of concerns to limit impact.}
+}
+
+\raiditem{
+  id={28},
+  type={Risk},
+  description={Risk of underestimating the scale of load on the platform},
+  category={Performance and scalability},
+  owner={Unassigned},
+  status={Open},
+  impact={Unexpected demand may increase latency, errors and service outages.},
+  rating={Medium},
+  probability={Medium},
+  detection={3},
+  rpn={27},
+  response={Load test with an additional margin of RPS, and ensure the platform can scale horizontally across nodes}
+}
+
+\raiditem{
+  id={29},
+  type={Risk},
+  description={Scope creep and changing or previously hidden customer requirements may add features and rework during development.},
+  category={Scope / Requirements},
+  owner={Unassigned},
+  status={Open},
+  impact={Additional requirements may increase cost, rework and delivery time.},
+  rating={High},
+  probability={High},
+  detection={3},
+  rpn={60},
+  response={Create and sign a formal project brief with explicit scope.}
+}
+
+\raiditem{
+  id={30},
+  type={Risk},
+  description={Risk of missing tooling required to develop project (vscode, neovim etc)},
+  category={Development tooling},
+  owner={Unassigned},
+  status={Open},
+  impact={Missing development tools may block implementation or create inconsistent environments.},
+  rating={High},
+  probability={Low},
+  detection={1},
+  rpn={10},
+  response={Ensure required tools are installed on the developer's computer prior to development}
+}
+
+\raiditem{
+  id={31},
+  type={Risk},
+  description={Risk of misallocating work amongst team members},
+  category={Resource management},
+  owner={Unassigned},
+  status={Open},
+  impact={Uneven or unsuitable assignments may create bottlenecks and reduce delivery quality.},
+  rating={High},
+  probability={Low},
+  detection={2},
+  rpn={20},
+  response={Ensure all developers have a similar amount of story points and have work that fits their expertise}
+}
+
+\raiditem{
+  id={32},
+  type={Risk},
+  description={Risk of openai increasing costs of inference},
+  category={Financial},
+  owner={Unassigned},
+  status={Open},
+  impact={Higher inference prices may increase operating costs and reduce affordability.},
+  rating={Low},
+  probability={Low},
+  detection={2},
+  rpn={4},
+  response={Utilise an alternative inference provider/model}
+}
+
+\raiditem{
+  id={33},
+  type={Risk},
+  description={Risk of server host increasing price of VPS instances (hetzner)},
+  category={Financial},
+  owner={Unassigned},
+  status={Open},
+  impact={Higher hosting prices may increase recurring operating costs.},
+  rating={Low},
+  probability={Low},
+  detection={2},
+  rpn={4},
+  response={Utilise an alternative hosting provider}
+}
+
+\raiditem{
+  id={34},
+  type={Risk},
+  description={Risk of outage with external 3rd party VPS provider (hetzner)},
+  category={Third-party dependency},
+  owner={Unassigned},
+  status={Open},
+  impact={Hosting outages may make the application and its data inaccessible.},
+  rating={Low},
+  probability={Low},
+  detection={3},
+  rpn={6},
+  response={Utilise uptime monitoring such as uptime kuma to detect and respond to outages}
+}
+
+\raiditem{
+  id={35},
+  type={Risk},
+  description={Risk of potential GDPR violations if people supply personal data},
+  category={Compliance},
+  owner={Unassigned},
+  status={Open},
+  impact={Improper personal-data handling may require remediation and undermine user trust.},
+  rating={High},
+  probability={Low},
+  detection={4},
+  rpn={40},
+  response={Consider GDPR compliance during design and ensure we have a legal contact on the website}
+}
+
+\raiditem{
+  id={36},
+  type={Risk},
+  description={Risk of failing to meet accessibility standards},
+  category={Accessibility},
+  owner={Unassigned},
+  status={Open},
+  impact={Inaccessible interfaces may prevent some users from using the chatbot.},
+  rating={Medium},
+  probability={Low},
+  detection={3},
+  rpn={18},
+  response={Consider accesibility during design and use lighthouse testing}
+}
+
+\raiditem{
+  id={37},
+  type={Risk},
+  description={Risk of biased or unrepresentative user testing results},
+  category={Quality assurance},
+  owner={Unassigned},
+  status={Open},
+  impact={Unrepresentative tests may conceal usability and quality problems until release.},
+  rating={Medium},
+  probability={Low},
+  detection={3},
+  rpn={18},
+  response={Use random samples of users when testing, and ensure a diverse representative sample}
+}
+
+\raiditem{
+  id={38},
+  type={Risk},
+  description={Risk of poor database backup implementation},
+  category={Data protection and recovery},
+  owner={Unassigned},
+  status={Open},
+  impact={Unusable backups may prevent restoration of lost or corrupted data.},
+  rating={Low},
+  probability={Medium},
+  detection={4},
+  rpn={12},
+  response={Test the backup recovery plan in a staging environment and prior to launch of the application}
+}
+
+\raiditem{
+  id={39},
+  type={Risk},
+  description={Risk of poor disaster recovery plan},
+  category={Business continuity},
+  owner={Unassigned},
+  status={Open},
+  impact={An ineffective recovery plan may prolong outages and increase data loss.},
+  rating={High},
+  probability={Low},
+  detection={4},
+  rpn={40},
+  response={Test disaster recovery plan with simulated outages}
+}
+
+\raiditem{
+  id={40},
+  type={Risk},
+  description={Risk of poor software visibility and observability},
+  category={Operations},
+  owner={Unassigned},
+  status={Open},
+  impact={Missing telemetry may prevent detection and diagnosis of failures and poor answers.},
+  rating={High},
+  probability={High},
+  detection={4},
+  rpn={80},
+  response={Create grafana dashboards and utilise them during development}
+}
+
+\raiditem{
+  id={41},
+  type={Risk},
+  description={Team members might be unavailable do to ilness or external obligations},
+  category={Resource management},
+  owner={Unassigned},
+  status={Open},
+  impact={Unexpected absence may reduce capacity and delay milestones.},
+  rating={Medium},
+  probability={Low},
+  detection={4},
+  rpn={24},
+  response={Reallocate work to other team members and utilise the buffer zone}
+}
+
+\raiditem{
+  id={42},
+  type={Risk},
+  description={Staff might lack skills in chosen tech stack (we have placement student as an eng)},
+  category={Skills and expertise},
+  owner={Unassigned},
+  status={Open},
+  impact={Skills gaps may slow development, introduce defects and increase training effort.},
+  rating={Low},
+  probability={Low},
+  detection={3},
+  rpn={6},
+  response={Chose a tech stack we are familiar with}
+}
+
+\raiditem{
+  id={43},
+  type={Risk},
+  description={Estimations might be inaccurate},
+  category={Planning and estimation},
+  owner={Unassigned},
+  status={Open},
+  impact={Inaccurate estimates may produce unrealistic schedules and budget overruns.},
+  rating={Medium},
+  probability={Low},
+  detection={2},
+  rpn={12},
+  response={Utilise the allocated buffer zone to account for any inaccuracies, and use proven estimation models like COCOMO}
+}
+
+\raiditem{
+  id={44},
+  type={Risk},
+  description={Risk of misunderstanding customer requirements},
+  category={Requirements},
+  owner={Unassigned},
+  status={Open},
+  impact={Incorrect interpretation of requirements may produce unsuitable functionality and rework.},
+  rating={High},
+  probability={Medium},
+  detection={3},
+  rpn={45},
+  response={Create a signed project brief with scope}
+}
+
+\raiditem{
+  id={46},
+  type={Risk},
+  description={Risk of supply chain attacks on critical dependencies},
+  category={Security},
+  owner={Unassigned},
+  status={Open},
+  impact={Compromised dependencies may introduce malicious code or expose client data.},
+  rating={High},
+  probability={Very Low},
+  detection={5},
+  rpn={25},
+  response={Only use dependencies with large commerical backing and published > 1 week ago}
+}
+
+\raiditem{
+  id={48},
+  type={Risk},
+  description={Risk of vulnerability in the underlying VPS software},
+  category={Security},
+  owner={Unassigned},
+  status={Open},
+  impact={VPS vulnerabilities may allow host compromise, service disruption or data exposure.},
+  rating={High},
+  probability={Low},
+  detection={4},
+  rpn={40},
+  response={Ensure the VPS operating system is up to date when setting up the server, and use rootless docker deployments}
+}
 
 \chapter{Quality Plan}\label{quality-plan}
 
@@ -2830,5 +2878,12 @@ portfolio.
 \textbf{Labib Ali Miah}
 
 Date agreed: 14 December 2026
+
+\chapter{Use of AI Declaration}\label{use-of-ai-declaration}
+
+No AI generated content was used in the submission materials. 
+We used AI as a conversation partner to challenge ideas, 
+and we glanced at the AI Overview on the Google search results page. 
+There was also some chatGPT usage, to act as a reference for latex syntax.
 
 \end{document}
