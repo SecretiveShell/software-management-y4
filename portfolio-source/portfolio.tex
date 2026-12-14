@@ -32,7 +32,14 @@
 \setlength{\emergencystretch}{3em}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 \usepackage{pdflscape}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
 \setcounter{tocdepth}{1}
+\usepackage[british]{babel}
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa]{biblatex}
+\addbibresource{references.bib}
+\usepackage{setspace}
 \usepackage{bookmark}
 \usepackage{xurl}
 \urlstyle{same}
@@ -485,7 +492,7 @@ The five-year cost is \textbf{£185,740.90}. The IT administrator accounts for a
 
 \subsection{Benefits}\label{benefits}
 
-Savings are measured against the current 50-person team at £12.71 per hour, 8 hours per day, 5 days per week and 52 weeks per year (approximately £26,437 per employee per year). The headcount reduction is phased over the appraisal period:
+Savings are measured against the current 50-person team at £12.71 per hour (the April 2026 National Living Wage for workers aged 21 and over~\parencite[\enquote{Current rates} section]{gov-wage-rates}), 8 hours per day, 5 days per week and 52 weeks per year (approximately £26,437 per employee per year). The headcount reduction is phased over the appraisal period:
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
@@ -556,6 +563,8 @@ The project recovers its start-up cost during Year 1, approximately three months
 \subsection{Assumptions and
 sensitivity}\label{assumptions-and-sensitivity}
 
+HM Treasury recommends allowing for optimism bias in estimated costs, benefits and duration, using evidence from similar projects~\parencite{hmt-optimism-bias}.
+
 \begin{itemize}
 \tightlist
 \item
@@ -564,16 +573,15 @@ sensitivity}\label{assumptions-and-sensitivity}
   not realised.
 \item
   Redundancy, severance and recruitment costs are not included in the
-  model. These would reduce the net benefit; office, equipment and other
-  overhead savings are also excluded, which offsets this to some extent.
+  model, which will reduce the net benefit. Office, equipment and other
+  overhead savings are also excluded, which will partially offset this.
 \item
-  The IT administrator is the largest recurring cost. If the role is
-  absorbed by existing staff, annual operating costs fall from around
-  £33,000 to around £3,800.
+  If John Jones already have an IT support team, annual operating costs 
+  fall from around £33,000 to around £3,800 as we can exclude that cost.
 \item
-  AI inference cost is highly insensitive to volume at the modelled
-  scale; even a tenfold increase in usage would add less than £700 per
-  year.
+  AI inference cost is highly insensitive to volume at the current scale,
+  and inference prices for comparable model performance fell substantially 
+  between 2022 and 2024~\parencite[\enquote{6. AI models become increasingly cheaper to use} section]{stanford-inference-costs}.
 \item
   Revenue from improved retention or upselling is not included, so the
   benefit case is limited to direct cost savings.
@@ -637,7 +645,7 @@ page}\label{direct-customers-to-an-faq-page}
 
 \section{Selected Option}\label{selected-option}
 
-Our client has decided to create an AI powered chatbot because it provides higher quality responses, has a lower operating margin and allows us to maintain an inhouse support system rather than outsourcing to another company, improving our resilience and reducing external dependencies.
+Our client has decided to create an AI powered chatbot because it provides higher quality responses, has a lower development margin and allows us to maintain an inhouse support system rather than outsourcing to another company, improving our resilience and reducing external dependencies.
 
 \section{Force Field}\label{force-field}
 
@@ -660,25 +668,25 @@ Once the project has been completed, the impacts will be:
 \begin{itemize}
 \tightlist
 \item
-  Working environment The working environment will change significantly
+  The working environment will change significantly
   as the number of staff will be reduced, so the remaining staff will
   work closer together and the culture inside may start to feel as a
   family.
 \item
-  Financially From a financial aspect, there will be a significant
+  From a financial aspect, there will be a significant
   amount of money saved, which means that John Jones can use that money
   in other areas to improve the business. One way could be to raise the
   salary's of the remaining staff to give them more responsibility, make
   them work harder and have more disposable income for them to enjoy.
 \item
-  Quality The quality of the customer service delivered will change in
+  The quality of the customer service delivered will change in
   the positive. This is because any common, simple questions can be
   answered quickly and with a very trained answer. If there are any
   other more complicated questions they can be answered by the few
   experts that still remain, meaning again they will get quality
   answers.
 \item
-  Efficiency The efficiency of the answers delivered once the project is
+  The efficiency of the answers delivered once the project is
   complete will improve because the chatbot will have the answers ready
   because of all the training that it has been through and can help a
   customer understand in the optimal way. Whereas if it was a random
@@ -686,7 +694,7 @@ Once the project has been completed, the impacts will be:
   areas than others, so may not necessarily answer all the questions
   well.
 \item
-  Customer satisfaction The customer satisfaction will definitely be
+  The customer satisfaction will definitely be
   impacted because there will be some people that just want to get
   straight to the point, meaning they will be more satisfied that the
   chatbot can quickly answer their questions. However, there will be
@@ -694,7 +702,7 @@ Once the project has been completed, the impacts will be:
   appreciate speaking with a human. This is not an issue as John Jones
   is not as concerned about this part.
 \item
-  Workload on remaining staff The workload on the remaining staff will
+  The workload on the remaining staff will
   be impacted. It will decrease because the chatbot can be used as a
   filter to only pass on the few complex questions, meaning that the
   staff won't have to deal with passing over questions to certain
@@ -808,6 +816,8 @@ Cumulative & -20,837.31 & 78,350.79 & 574,090.89 & 1,466,382.98 & 2,490,859.08 &
 
 
 \chapter{MoSCoW Analysis}\label{moscow-analysis}
+
+The categories below use the MoSCoW prioritisation method\parencite{abc-moscow}.
 
 \section{Must}\label{must}
 
@@ -1149,7 +1159,7 @@ Protection}\label{security-and-data-protection}
 
 \textbf{Derivation:} Based on the project's security requirements, the types of customer information being processed and applicable data protection obligations.
 
-\textbf{Quality/Completion Criteria:} The agreed security controls have been implemented and tested, customer information is handled appropriately, and identified critical security issues are resolved before deployment.
+\textbf{Quality/Completion Criteria:} The agreed security controls have been implemented and tested, customer information is handled appropriately, and identified critical security issues are resolved before deployment~\parencite[\enquote{Secure your infrastructure} and \enquote{Release AI responsibly} sections]{ncsc-ai-deployment}.
 
 \subsection{16. Usage and Cost
 Monitoring}\label{usage-and-cost-monitoring}
@@ -1398,7 +1408,7 @@ Effort adjustment factor & 0.16 \\
 Size exponent & 0.9365 \\
 Schedule exponent & 0.285 \\
 Software maintenance & Off \\
-Monte Carlo & Off \\
+Monte Carlo & On \\
 Automatic calculation & On \\
 \bottomrule\end{tabular}
 \end{center}
@@ -1447,7 +1457,10 @@ Transition & 0.4 & 0.5 & 1 & \$1346 \\
 
 \clearpage
 \subsection{Software effort distribution and confidence levels}
-\begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{cocomo-original-chart.png}\end{center}
+
+The charts below show the software effort distribution and confidence levels calculated using Monte Carlo simulation.
+
+\input{cocomo-effort-charts.tex}
 
 \begin{landscape}
 
@@ -1455,15 +1468,18 @@ Transition & 0.4 & 0.5 & 1 & \$1346 \\
 
 \section{Risk Register}\label{risk-register}
 
+The Orange Book provides guidance on assessing risk likelihood and consequences and reviewing the effectiveness of controls~\parencite[Annex 5]{hmt-orange-book}.
+
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
 {\def\LTcaptype{none} \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.055}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.300}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.085}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.070}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.120}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.370}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.045}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.270}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.085}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.065}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.110}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.330}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.095}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 RiskID
@@ -1477,97 +1493,99 @@ Impact
 Category
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Response
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Owner
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
 1 & Team might not operate well and achieve the goal & Medium & Medium &
-Team & Ensure workplace professionalism standards \\
+Team & Ensure workplace professionalism standards & Web Dev \\
 2 & Risk of not meeting customer requirements & Medium & High &
 Requirements & Ensure client is involved in many stages of
-development \\
+development & Business Analyst \\
 3 & Risk of poor customer communication & Low & High & Communication &
-Ask clarifying questions with clear answers \\
+Ask clarifying questions with clear answers & Business Analyst \\
 4 & Risk of budget overrun & Low & High & Financial & Allocate finanical
-buffer of 20\% of budget \\
+buffer of 20\% of budget & Business Analyst \\
 5 & Risk of external inference provider outage (openai) & Low & High &
 Third-party dependency & Have a failover openai api compatible
-provider \\
+provider & Web Dev \\
 6 & Risk of poor quality answers to client questions & Medium & Medium &
-Quality & A/B testing with common issues \\
+Quality & A/B testing with common issues & Business Analyst \\
 7 & Risk of poor quality initial seed data when constructing the answers
 & Medium & Medium & Data quality & Filter low quality data when building
-the system, augment data with external LLM \\
+the system, augment data with external LLM & Business Analyst \\
 8 & Risk of missing project delivery deadline & Low & Medium & Schedule
-& Allocate buffer for unexpected delays \\
+& Allocate buffer for unexpected delays & Business Analyst \\
 9 & Risk of artifact delivery and deployment issues or incompatibilities
 & Low & Medium & Deployment & Use a standardised delivery mechanism (OCI
-containers) \\
+containers) & Web Dev \\
 10 & Risk of potential security concerns & Medium & High & Security &
 Ensure we use up to date libraries for security critical code paths and
-consider security during design \\
+consider security during design & TDA \\
 11 & Risk of underestimating the scale of load on the platform & Medium
 & Medium & Performance and scalability & Load test with an additional
 margin of RPS, and ensure the platform can scale horizontally across
-nodes \\
+nodes & TDA \\
 12 & Risk of scope creep and additional features during development &
 Medium & Medium & Scope & Create and sign a formal project brief with a
-strict scope \\
+strict scope & TDA \\
 13 & Risk of missing tooling required to develop project (vscode, neovim
 etc) & Low & High & Development tooling & Ensure required tools are
-installed on the developer's computer prior to development \\
+installed on the developer's computer prior to development & TDA \\
 14 & Risk of misallocating work amongst team members & Low & High &
 Resource management & Ensure all developers have a similar amount of
-story points and have work that fits their expertise \\
+story points and have work that fits their expertise & Business Analyst \\
 15 & Risk of openai increasing costs of inference & Low & Low &
-Financial & Utilise an alternative inference provider/model \\
+Financial & Utilise an alternative inference provider/model & Business Analyst \\
 16 & Risk of server host increasing price of VPS instances (hetzner) &
-Low & Low & Financial & Utilise an alternative hosting provider \\
+Low & Low & Financial & Utilise an alternative hosting provider & Business Analyst \\
 17 & Risk of outage with external 3rd party VPS provider (hetzner) & Low
 & Low & Third-party dependency & Utilise uptime monitoring such as
-uptime kuma to detect and respond to outages \\
+uptime kuma to detect and respond to outages & Business Analyst \\
 18 & Risk of potential GDPR violations if people supply personal data &
 Low & High & Compliance & Consider GDPR compliance during design and
-ensure we have a legal contact on the website \\
+ensure we have a legal contact on the website & TDA \\
 19 & Risk of failing to meet accessibility standards & Low & Medium &
 Accessibility & Consider accesibility during design and use lighthouse
-testing \\
+testing & TDA \\
 20 & Risk of biased or unrepresentative user testing results & Low &
 Medium & Quality assurance & Use random samples of users when testing,
-and ensure a diverse representative sample \\
+and ensure a diverse representative sample & TDA \\
 21 & Risk of poor database backup implementation & Medium & Low & Data
 protection and recovery & Test the backup recovery plan in a staging
-environment and prior to launch of the application \\
+environment and prior to launch of the application & SQL DBA \\
 22 & Risk of poor disaster recovery plan & Low & High & Business
-continuity & Test disaster recovery plan with simulated outages \\
+continuity & Test disaster recovery plan with simulated outages & TDA \\
 23 & Risk of poor software visibility and observability & High & High &
 Operations & Create grafana dashboards and utilise them during
-development \\
+development & Web Dev \\
 24 & Team members might be unavailable do to ilness or external
 obligations & Low & Medium & Resource management & Reallocate work to
-other team members and utilise the buffer zone \\
+other team members and utilise the buffer zone & Business Analyst \\
 25 & Staff might lack skills in chosen tech stack (we have placement
 student as an eng) & Low & Low & Skills and expertise & Chose a tech
-stack we are familiar with \\
+stack we are familiar with & Web Dev \\
 26 & Estimations might be inaccurate & Low & Medium & Planning and
 estimation & Utilise the allocated buffer zone to account for any
-inaccuracies, and use proven estimation models like COCOMO \\
+inaccuracies, and use proven estimation models like COCOMO & Business Analyst \\
 27 & Risk of misunderstanding customer requirements & Medium & High &
-Requirements & Create a signed project brief with scope \\
+Requirements & Create a signed project brief with scope & Business Analyst \\
 28 & Risk of customer requirments changing as the project developes
 (hidden requirements or incorrect assumptions) & High & High &
-Requirements & Create a signed project brief with scope \\
+Requirements & Create a signed project brief with scope & Business Analyst \\
 29 & Risk of supply chain attacks on critical dependencies & Very Low &
 High & Security & Only use dependencies with large commerical backing
-and published \textgreater{} 1 week ago \\
+and published \textgreater{} 1 week ago & TDA \\
 30 & Risk of software vulnerability in the final artifact & Medium &
 Medium & Security & Consider security during design and use best
 practices during development such as seperation of concerns to reduce
-impact \\
+impact & TDA \\
 31 & Risk of vulnerability in the underlying VPS software & Low & High &
 Security & Ensure the VPS operating system is up to date when setting up
-the server, and use rootless docker deployments \\
+the server, and use rootless docker deployments & TDA \\
 \end{longtable}
 }
 
@@ -2384,7 +2402,7 @@ The project manager keeps the work on schedule, the web developer leads developm
 
 \section{Quality requirements}\label{quality-requirements}
 
-The chatbot must give accurate answers, pass enquiries it cannot handle to human support, and protect customer information. Before acceptance testing, the team and client will agree how accurate and fast it needs to be, how much downtime is acceptable, and what accessibility requirements it must meet.
+The chatbot must give accurate answers, pass enquiries it cannot handle to human support, and protect customer information. Before acceptance testing, the team and client will agree how accurate and fast it needs to be, how much downtime is acceptable, and what accessibility requirements it must meet~\parencite[principle 1]{home-office-testing}.
 
 \section{Quality management
 responsibilities}\label{quality-management-responsibilities}
@@ -2398,7 +2416,7 @@ Team members will review each other's code and check the chatbot's behaviour and
 
 \section{Testing}\label{testing}
 
-The team will test individual components, text and voice conversations, handovers to human support, accessibility and security, including what happens with invalid inputs, heavy usage or service outages. They will repeat relevant tests after changes, and the client and a sample of users will try agreed support scenarios before release.
+The team will test individual components, text and voice conversations, handovers to human support, accessibility and security, including what happens with invalid inputs, heavy usage or service outages. They will repeat relevant tests after changes~\parencite[\enquote{Follow a secure by design approach to updates} section]{ncsc-ai-maintenance}, and the client and a sample of users will try agreed support scenarios before release~\parencite[principles 2--5]{home-office-testing}.
 
 \section{Project risks}\label{project-risks}
 
@@ -2522,59 +2540,59 @@ The main risks are wrong answers, exposed customer data, provider outages, overs
 
 \section{Public}\label{public}
 
-The project has a negative ethical impact on customers by sacrificing human connection and the high specificity of technical support for a potenitally lower quality automated system. The customers might be exposed to additional privacy risks or find the system harder to access, so we have an ethical resposibility to ensure the accessibility and security of the final implementation.
+The project has a negative ethical impact on customers by sacrificing human connection and the high specificity of technical support for a potenitally lower quality automated system~\parencite[on these risks, see][\enquote{Societal impact} section]{data-ai-ethics}. The customers might be exposed to additional privacy risks or find the system harder to access, so we have an ethical resposibility to ensure the accessibility and security of the final implementation~\parencite{gds-accessibility,ico-ai-security}.
 
 There are some instances however where we can deliver on our ethical contract with more success, by providing faster turn around times for support inquiries for a more global audience.
 
 \section{Employer (John Jones)}\label{employer-john-jones}
 
-During the rollout of this project, John Jones will have an ethical obligation to his existing staff during the layoff process. Since layoffs can cause significant financial hardship and put staff at risk of poverty or destitution, loose health insurance benefits and other dependencies, special care must be taken to handle this responsibility in an ethical manner. It is important that John Jones will provide staff with a notice period and support seeking alternative employment, and that staff have financial support such as unemployment benefits and redundancy pay available if required.
+During the rollout of this project, John Jones will have an ethical obligation to his existing staff during the layoff process. Since layoffs can cause significant financial hardship and put staff at risk of poverty or destitution, loose health insurance benefits and other dependencies, special care must be taken to handle this responsibility in an ethical manner. It is important that John Jones will provide staff with a notice period~\parencite{acas-notice} and support seeking alternative employment, and that staff have financial support such as unemployment benefits and redundancy pay available if required~\parencite{gov-redundancy}.
 
-Outside of the duty of care to employees, John Jones also has an ethical responsbility to customers to maintain and support the ongoing operations of the chatbot by ensuring the technical responses are accurate and up to date, that data is secure and that there is no discrimination.
+Outside of the duty of care to employees, John Jones also has an ethical responsbility to customers to maintain and support the ongoing operations of the chatbot by ensuring the technical responses are accurate and up to date, that data is secure and that there is no discrimination~\parencite[Principle 5]{ai-playbook}.
 
-If John Jones moves to a more international market, there is risk that the english only chatbot will cause indirect cultural discrimination though its inaccessibility to foreign speakers.
+If John Jones moves to a more international market, there is risk that the english only chatbot will cause indirect cultural discrimination though its inaccessibility to foreign speakers~\parencite[for guidance on language barriers, see][]{gds-inclusion}.
 
 \section{Product}\label{product}
 
-The project has an ethical obligation to ensure the product meets the acceptance criteria agreed for an acceptable cost. The chatbot should only answer the questions that it is capable of answering and not assume anything. The chatbot should ensure adequate: testing, debugging, documentation and review of software. When taking into consideration the future ethical impact of the software, we should ensure the chatbot is maintaniable.
+The project has an ethical obligation to ensure the product meets the acceptance criteria agreed for an acceptable cost. The chatbot should only answer the questions that it is capable of answering and not assume anything~\parencite[Principles 1 and 4]{ai-playbook}. The chatbot should ensure adequate: testing, debugging, documentation and review of software. When taking into consideration the future ethical impact of the software, we should ensure the chatbot is maintaniable~\parencite[clauses 3.01, 3.10--3.12 and 3.15]{se-code}.
 
 \section{Judgement}\label{judgement}
 
-All parties involved in the project have an ethical responsibility to support and maintain human values when making decisions. We should maintain professional objectivity and ensure that decisions are not influenced solely by the financial benefits of the project, but also take into consideration the impact on both customers and existing employees.
+All parties involved in the project have an ethical responsibility to support and maintain human values when making decisions. We should maintain professional objectivity and ensure that decisions are not influenced solely by the financial benefits of the project, but also take into consideration the impact on both customers and existing employees~\parencite[clauses 1.02, 4.01 and 4.03]{se-code}.
 
-All parties should avoid deceptive financial practices, such as double billing or misrepresenting the costs and expected financial benefits of the project. It is also important that any conflicts of interest that can't reasonably be avoided are disclosed to all relevant parties.
+All parties should avoid deceptive financial practices, such as double billing or misrepresenting the costs and expected financial benefits of the project. It is also important that any conflicts of interest that can't reasonably be avoided are disclosed to all relevant parties~\parencite[clauses 4.04--4.05]{se-code}.
 
-When making professional judgements throughout the project, we should be honest about the capabilities and limitations of the chatbot and ensure that the decisions being made do not compromise the security, accessibility or quality of the final product for the purpose of reducing costs.
+When making professional judgements throughout the project, we should be honest about the capabilities and limitations of the chatbot and ensure that the decisions being made do not compromise the security, accessibility or quality of the final product for the purpose of reducing costs~\parencite[clauses 1.03 and 6.07]{se-code}.
 
 \section{Management}\label{management}
 
-The management team should give John Jones realistic estimates of the cost of developing and running the chatbot, including AI API usage, maintenance and the support staff still needed for enquiries it cannot resolve. Any proposed savings should account for these ongoing costs. Reductions in support staff should not be promised before testing shows which customer enquiries the chatbot can handle accurately and how often human support is still required.
+The management team should give John Jones realistic estimates of the cost of developing and running the chatbot, including AI API usage, maintenance and the support staff still needed for enquiries it cannot resolve. Any proposed savings should account for these ongoing costs. Reductions in support staff should not be promised before testing shows which customer enquiries the chatbot can handle accurately and how often human support is still required~\parencites[clause 5.05]{se-code}[\enquote{Limitations of AI} and \enquote{User research for AI} sections]{ai-playbook}.
 
-Management should ensure that all team members understand their responsibilities and the relevant professional standards and organisational policies. Work should be allocated fairly, taking account of each person's skills and the support they need. Enough time should be provided for testing, documentation and reviewing the accuracy of the chatbot's responses, even when there is pressure to reduce costs or meet deadlines.
+Management should ensure that all team members understand their responsibilities and the relevant professional standards and organisational policies. Work should be allocated fairly, taking account of each person's skills and the support they need. Enough time should be provided for testing, documentation and reviewing the accuracy of the chatbot's responses, even when there is pressure to reduce costs or meet deadlines~\parencite[clauses 3.10--3.11 and 5.02--5.04]{se-code}.
 
-No member of the team should be asked to act against the Code of Ethics. Team members should be able to raise concerns about issues such as customer privacy, inaccurate technical advice or unrealistic deadlines without being punished. Any reported breach of the Code or organisational policies should be investigated fairly, giving those involved an opportunity to explain their actions.
+No member of the team should be asked to act against the Code of Ethics. Team members should be able to raise concerns about issues such as customer privacy, inaccurate technical advice or unrealistic deadlines without being punished. Any reported breach of the Code or organisational policies should be investigated fairly, giving those involved an opportunity to explain their actions~\parencite[clauses 5.10--5.12]{se-code}.
 
 \section{Profession}\label{profession}
 
-Throughout the project, we have an ethical responsibility to create a working environment that encourages all members of the team to act ethically and support one another. We should ensure that decisions are made in the best interests of the project and its stakeholders rather than promoting our own personal interests.
+Throughout the project, we have an ethical responsibility to create a working environment that encourages all members of the team to act ethically and support one another. We should ensure that decisions are made in the best interests of the project and its stakeholders rather than promoting our own personal interests~\parencite[clauses 6.01, 6.04--6.05]{se-code}.
 
-We also have a responsibility to promote public knowledge of the software engineering profession by being transparent about the capabilities and limitations of the AI chatbot, ensuring that customers have a realistic understanding of the technology.
+We also have a responsibility to promote public knowledge of the software engineering profession by being transparent about the capabilities and limitations of the AI chatbot, ensuring that customers have a realistic understanding of the technology~\parencite[clauses 6.02 and 6.07]{se-code}.
 
-All members of the development team should take responsibility for identifying, correcting and reporting errors within the software. This is particularly important for the chatbot as incorrect technical advice could cause further problems for customers. Any significant violations of the Code of Ethics should be reported to the appropriate authorities rather than being ignored for the purpose of meeting deadlines or reducing costs.
+All members of the development team should take responsibility for identifying, correcting and reporting errors within the software~\parencite[clause 6.08]{se-code}. This is particularly important for the chatbot as incorrect technical advice could cause further problems for customers. Any significant violations of the Code of Ethics should be reported to the appropriate authorities rather than being ignored for the purpose of meeting deadlines or reducing costs.
 
 \section{Colleagues}\label{colleagues}
 
-Throughout the project, we have an ethical responsibility to treat colleagues fairly and encourage one another to follow the Code of Ethics. We should share relevant knowledge, documentation and working practices so that all team members can contribute effectively. For the chatbot project, this includes helping colleagues understand how responses are generated, how customer information should be handled and when an enquiry should be passed to a human member of staff.
+Throughout the project, we have an ethical responsibility to treat colleagues fairly and encourage one another to follow the Code of Ethics. We should share relevant knowledge, documentation and working practices so that all team members can contribute effectively. For the chatbot project, this includes helping colleagues understand how responses are generated, how customer information should be handled and when an enquiry should be passed to a human member of staff~\parencite[clauses 7.01 and 7.06]{se-code}.
 
-We should support colleagues in developing their skills and ask for help when a task is outside our own expertise. Reviews of code, testing and project documents should provide constructive feedback based on the work itself. If a colleague identifies an inaccurate chatbot response or a weakness in the system, we should help investigate and resolve the issue without unfairly blaming them for raising it.
+We should support colleagues in developing their skills and ask for help when a task is outside our own expertise. Reviews of code, testing and project documents should provide constructive feedback based on the work itself. If a colleague identifies an inaccurate chatbot response or a weakness in the system, we should help investigate and resolve the issue without unfairly blaming them for raising it~\parencite[clauses 7.02, 7.04--7.05 and 7.08]{se-code}.
 
-All team members should receive full credit for their contributions to the project. We should acknowledge the work of others in shared documents and presentations, and avoid taking credit for work we did not complete. We should not unfairly damage a colleague's reputation or career prospects by withholding information, misrepresenting their contribution or excluding them from opportunities to learn.
+All team members should receive full credit for their contributions to the project. We should acknowledge the work of others in shared documents and presentations, and avoid taking credit for work we did not complete. We should not unfairly damage a colleague's reputation or career prospects by withholding information, misrepresenting their contribution or excluding them from opportunities to learn~\parencite[clauses 7.03 and 7.07]{se-code}.
 
 \section{Self}\label{self}
 
-Throughout the project, we have an ethical responsibility to further our knowledge of recent developments in AI and relevant professional standards. We should improve our ability to develop safe, reliable and useful software whilst ensuring that the documentation is accurate and informative to support the future maintenance of the chatbot.
+Throughout the project, we have an ethical responsibility to further our knowledge of recent developments in AI and relevant professional standards. We should improve our ability to develop safe, reliable and useful software whilst ensuring that the documentation is accurate and informative to support the future maintenance of the chatbot~\parencite[clauses 8.01--8.05]{se-code}.
 
-All members of the team should avoid influencing others to breach the Code of Ethics, regardless of the financial or time constraints of the project.
+All members of the team should avoid influencing others to breach the Code of Ethics, regardless of the financial or time constraints of the project~\parencite[clause 8.08]{se-code}.
 
 \chapter{Meeting Minutes}\label{meeting-minutes}
 
@@ -2600,16 +2618,14 @@ The client currently has 50 support staff and operates internationally, providin
 
 The client expressed dissatisfaction with the current staffing arrangements and wants to reduce support costs and increase profitability through automation. Low cost, fast responses and high-quality support were identified as priorities.
 
-The client mentioned a friend's use of a product recorded as ``Wordpush''. The product name and its relevance to this project require confirmation.
+The client mentioned a friend's use of a product called ``Wordpush'' to achieve a similar goal.
 
 \section{Proposed customer support
 system}\label{proposed-customer-support-system}
 
-The client wants an AI chatbot that can answer customer queries and provide useful advice. The desired experience is natural and human-like, maintaining the customer's sense that support is available. Whether this refers only to conversational style or also to how the system identifies itself requires clarification.
+The client wants an AI chatbot that can answer customer queries and provide useful advice in place of a human support agent. The system is expected to provide support 24/7 using text, audio and video formats.
 
-The system is expected to provide support 24 hours a day. Text, audio and video were mentioned as desired interaction formats, although the specific functionality and delivery phase for each format were not established.
-
-Frequently received support queries include:
+A subset of frequently received support queries include:
 
 \begin{itemize}
 \tightlist
@@ -2621,25 +2637,18 @@ Frequently received support queries include:
   A printer failing to print correctly.
 \end{itemize}
 
-Fallback to a technician was identified as a requirement. The conditions for escalation and the process for transferring a customer to a technician remain to be defined.
-
 \section{Intended delivery phases and staffing
 outcomes}\label{intended-delivery-phases-and-staffing-outcomes}
 
-\subsection{Phase one --- Initial
-deployment}\label{phase-one-initial-deployment}
+\subsection{Initial deployment}\label{initial-deployment}
 
-The client intends to deploy the automated support system and reduce support staffing from 50 to 10, representing an 80\% reduction. The stated target is to have 10 support staff remaining by the end of the year.
+The client intends to deploy the automated support system and reduce support staffing from 50 to 10 (80\% reduction). The stated target is to have 10 support staff remaining by the end of the year.
 
-The exact deployment date and the time available for a pilot and assessment before the staffing change were not recorded.
+\subsection{Full support replacement}\label{full-support-replacement}
 
-\subsection{Phase two --- Full support
-replacement}\label{phase-two-full-support-replacement}
+After the initial system has been deployed, the client eventually intends to replace the remaining 10 support staff (100\% reduction) and have no human fallback. This will be a follow up project if this project is successfull.
 
-After the initial system has been deployed, the client eventually intends to replace the remaining 10 support staff. This represents an eventual 100\% reduction in support staffing.
-
-\section{Items requiring
-confirmation}\label{items-requiring-confirmation}
+\section{Items requiring confirmation}\label{items-requiring-confirmation}
 
 \begin{itemize}
 \tightlist
@@ -2672,6 +2681,11 @@ confirmation}\label{items-requiring-confirmation}
   Establish who will approve the system and who will maintain it after
   deployment.
 \end{itemize}
+
+\begingroup
+\doublespacing
+\printbibliography[heading=bibintoc,title={References}]
+\endgroup
 
 \appendix
 

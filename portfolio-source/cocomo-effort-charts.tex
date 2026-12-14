@@ -1,0 +1,43 @@
+% Values transcribed from cocomo-original-chart.png, also embedded in
+% cocomo/COCOMO CHART.xlsx. Exact bin boundaries / raw simulations unavailable.
+\begingroup
+\definecolor{effortblue}{HTML}{315C78}
+\pgfplotsset{effortchart/.style={
+  width=.94\linewidth,height=6.2cm,
+  axis lines=left,axis line style={black!45},
+  tick style={black!40},tick label style={font=\small},
+  label style={font=\small},title style={font=\normalsize\bfseries},
+  ymajorgrids=true,grid style={black!10},
+  scaled ticks=false,enlarge x limits=.12,
+  nodes near coords,nodes near coords style={font=\small,text=effortblue},
+  every axis plot/.append style={fill=effortblue,draw=none}
+}}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[effortchart,
+  title={Software effort distribution},
+  ybar,bar width=30pt,ymin=0,ymax=430,
+  ylabel={Number of iterations},
+  xlabel={Effort range (person-months)},
+  xtick={1,2,3,4,5,6},
+  xticklabels={2--2,2--3,3--3,3--4,4--4,4--5},
+  ytick={0,100,200,300,400}]
+\addplot coordinates {(1,22) (2,104) (3,299) (4,378) (5,151) (6,42)};
+\end{axis}
+\end{tikzpicture}
+
+\vspace{1em}
+\begin{tikzpicture}
+\begin{axis}[effortchart,
+  title={Software effort confidence levels},
+  ybar,bar width=18pt,ymin=0,ymax=5.8,
+  ylabel={Effort (person-months)},
+  xlabel={Confidence level},
+  xtick={10,20,30,40,50,60,70,80,90,100},
+  xticklabels={10\%,20\%,30\%,40\%,50\%,60\%,70\%,80\%,90\%,100\%},
+  ytick={0,1,2,3,4,5},enlarge x limits=.07]
+\addplot coordinates {(10,3) (20,3) (30,3) (40,3) (50,3) (60,3) (70,4) (80,4) (90,4) (100,5)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\endgroup
