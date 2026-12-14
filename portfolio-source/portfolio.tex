@@ -43,6 +43,7 @@
 \usepackage{bookmark}
 \usepackage{xurl}
 \urlstyle{same}
+
 \hypersetup{
   pdftitle={John Jones Chatbot Project Proposal: Project Management Portfolio},
   pdfauthor={Jake Barwell, Ali Abbas and Labib Ali Miah},
@@ -1217,9 +1218,9 @@ Handover}\label{documentation-and-client-handover}
 \begin{center}\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{wbs.png}\end{center}
 \end{landscape}
 
-\section{Work Packages}\label{work-packages}
-
 \begin{landscape}
+
+\section{Work Packages}\label{work-packages}
 
 \begingroup\small\setlength{\tabcolsep}{3pt}
 
@@ -1304,14 +1305,33 @@ Business Analyst & Client \\
 
 \endgroup
 
+\clearpage
 \section{Gantt Chart}\label{gantt-chart}
 
-\begin{figure}
+\begin{minipage}{\linewidth}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio,alt={Project Gantt chart}]{project-gantt.pdf}}
+\includegraphics[width=\linewidth,height=0.78\textheight,keepaspectratio,alt={Project Gantt chart}]{project-gantt.pdf}
+\makeatletter\def\@captype{figure}\makeatother
 \caption{Project Gantt chart}
-\end{figure}
+\end{minipage}
+\clearpage
 
+\subsection{Working calendar}\label{working-calendar}
+
+For this project the staff will work from 0900 to 1800 with a 1 hour lunch break.
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Days} & \textbf{Working hours} & \textbf{Non-working time} \\
+\midrule
+Monday--Friday & 09:00--13:00 and 14:00--18:00 & Lunch: 13:00--14:00 \\
+Saturday--Sunday & None & All day \\
+\bottomrule
+\end{tabular}
+\endgroup
 
 \subsection{Resource assignments}\label{resource-assignments}
 
@@ -2771,5 +2791,44 @@ After the initial system has been deployed, the client eventually intends to rep
     place?
   \end{itemize}
 \end{enumerate}
+
+\chapter{Group Peer Assessment}\label{group-peer-assessment}
+
+\textbf{Module:} Management of IT Projects (55-604612)\\
+\textbf{Project:} Chatbot\\
+\textbf{Group:} Group 13
+
+\begingroup
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.3}
+\begin{longtable}{@{}
+  >{\raggedright\arraybackslash}p{0.18\linewidth}
+  >{\raggedright\arraybackslash}p{0.16\linewidth}
+  >{\raggedright\arraybackslash}p{0.43\linewidth}
+  >{\raggedright\arraybackslash}p{\dimexpr0.23\linewidth-6\tabcolsep\relax}@{}}
+\toprule
+\textbf{Member} & \textbf{Student ID} & \textbf{reason for assessment} & \textbf{Agreed share (\%)} \\
+\midrule
+Jake Barwell & c3022054 & Jake has helped the team complete the work by taking initiative to organise working sessions outside of the classroom and completing tasks assigned to him to a high quality. & \(33.\overline{3}\%\) \\[8mm]
+Ali Abbas & c4016309 & Ali has been a great help to the team by doing lots of work and keeping the team motivated, as well as keeping the focus on the mark scheme and ensuring we reach the criteria & \(33.\overline{3}\%\) \\[8mm]
+Labib Ali Miah & c4006364 & Labib has helped form core ideas and informed the direction of the project. He has helped refine our artifacts and acted as a quality control, reviewing material with a second pair of eyes. & \(33.\overline{3}\%\) \\[8mm]
+\midrule
+\textbf{Total} & & & \textbf{100\%} \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\section*{Group agreement}
+
+We have reviewed the contributions recorded above and agree that the
+percentages fairly represent each member's contribution to the group
+portfolio.
+
+\textbf{Jake Barwell}\\[2mm]
+\textbf{Ali Abbas}\\[2mm]
+\textbf{Labib Ali Miah}
+
+Date agreed: 14 December 2026
 
 \end{document}
