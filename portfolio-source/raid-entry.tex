@@ -1,0 +1,40 @@
+% Render one complete RAID entry. Braces around values protect commas.
+% Usage: \raiditem{id={1},type={Risk},description={...},category={...},
+%   owner={...},status={Open},impact={...},rating={High},probability={Low},
+%   detection={3},rpn={30},response={...}}
+\pgfkeys{
+  /raid/.is family, /raid,
+  id/.initial={}, type/.initial={}, description/.initial={},
+  category/.initial={}, owner/.initial={}, status/.initial={},
+  impact/.initial={}, rating/.initial={}, probability/.initial={},
+  detection/.initial={}, rpn/.initial={}, response/.initial={}
+}
+\newcommand{\raidfield}[1]{\pgfkeysvalueof{/raid/#1}}
+
+% Academic register: serif text, run-in headings, and natural-height entries.
+\newcommand{\raiditem}[1]{%
+  \par\addvspace{12pt}%
+  \begingroup
+  \pgfkeys{/raid/.cd,id={},type={},description={},category={},owner={},
+    status={},impact={},rating={},probability={},detection={},rpn={},response={},#1}%
+  \noindent\begin{minipage}{\linewidth}
+    \normalfont\normalsize
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{4pt}
+    \textbf{Item \raidfield{id} (\raidfield{type}).}\enspace
+    \raidfield{description}\par
+    {\small
+      \textit{Category:} \raidfield{category};\enspace
+      \textit{Owner:} \raidfield{owner};\enspace
+      \textit{Status:} \raidfield{status}.\par
+      \textit{Impact rating:} \raidfield{rating};\enspace
+      \textit{Probability:} \raidfield{probability};\enspace
+      \textit{Detection (1--5):} \raidfield{detection};\enspace
+      \textit{RPN:} \raidfield{rpn}.\par
+    }
+    \textit{Impact.}\enspace\raidfield{impact}\par
+    \textit{Response.}\enspace\raidfield{response}\par
+  \end{minipage}\par
+  \endgroup
+  \addvspace{12pt}%
+}
